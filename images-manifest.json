@@ -419,6 +419,16 @@
   "thumb": "/img/thumb/yahoo-headquarters-1b1638.jpg",
   "width": 700
  },
+ "https://upload.wikimedia.org/wikipedia/commons/8/84/Former_Borders_Books_store_-_geograph.org.uk_-_1708512.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Former_Borders_Books_store_-_geograph.org.uk_-_1708512.jpg",
+  "ext": "jpg",
+  "file": "/img/former-borders-books-store-geograph-org-uk-1708512-9a7f48.jpg",
+  "height": 389,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/former-borders-books-store-geograph-org-uk-1708512-9a7f48.jpg",
+  "width": 640
+ },
  "https://upload.wikimedia.org/wikipedia/commons/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
   "ext": "jpg",
@@ -1279,6 +1289,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/cd-sammlung-0a8a5e.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Former_Waldenbooks_at_the_Blue_Hen_Corporate_Center_and_Mall.jpg/1280px-Former_Waldenbooks_at_the_Blue_Hen_Corporate_Center_and_Mall.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Former_Waldenbooks_at_the_Blue_Hen_Corporate_Center_and_Mall.jpg",
+  "ext": "jpg",
+  "file": "/img/former-waldenbooks-at-the-blue-hen-corporate-center-and-mall-b3062e.jpg",
+  "height": 960,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/former-waldenbooks-at-the-blue-hen-corporate-center-and-mall-b3062e.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/HyperCard_v2.3.jpg/960px-HyperCard_v2.3.jpg": {
