@@ -1,12 +1,12 @@
-# Link report, 2026-11-23
+# Link report, 2026-11-30
 
-234 posts, 934 internal body links, 1468 distinct external URLs.
+236 posts, 940 internal body links, 1521 distinct external URLs.
 
 ## Broken internal links
 
 None.
 
-## Posts with fewer than two inbound body links (61)
+## Posts with fewer than two inbound body links (63)
 
 - 0 inbound: aol-youve-got-mail-voice-elwood-edwards
 - 0 inbound: boston-market-locations-left
@@ -22,6 +22,7 @@ None.
 - 0 inbound: philips-cd-i-worth-today
 - 0 inbound: rainforest-cafe-locations-left
 - 0 inbound: sears-wish-book-archive-old-catalogs
+- 0 inbound: silly-bandz-worth-anything
 - 0 inbound: skymall-still-around-who-owns-it
 - 0 inbound: sony-aibo-robot-dog-today
 - 0 inbound: t-mobile-sidekick-danger-hiptop
@@ -55,6 +56,7 @@ None.
 - 1 inbound: payphones-left-united-states
 - 1 inbound: sega-nomad-handheld-genesis
 - 1 inbound: sony-memory-stick-still-made
+- 1 inbound: tickle-me-elmo-worth-1996-original
 - 1 inbound: virgin-megastore-stores-left
 - 1 inbound: what-happened-to-arcades-golden-age-gaming
 - 1 inbound: what-happened-to-craigslist-ugliest-website-worth-billions
@@ -70,15 +72,13 @@ None.
 - 1 inbound: winzip-price-shareware-cost
 - 1 inbound: y2k-bug-what-actually-happened
 
-## Dead external links (79)
+## Dead external links (73)
 
-- 502 https://aimgroup.com/2025/03/12/craigslist-revenue-drops-once-more-rival-mercari-unable-to-pull-in-front/  (in what-happened-to-craigslist-ugliest-website-worth-billions)
 - ERR [Errno -2] Name or service not known https://altaba.gcs-web.com/news-releases/news-release-details/yahoo-introduces-yahoo-answers-beta-service-enables-people-tap  (in does-yahoo-answers-still-exist)
 - ERR [Errno -2] Name or service not known https://altaba.gcs-web.com/node/28766/html  (in broadcast-com-yahoo-billion-dollar-deal)
 - ERR The read operation timed out https://corporate.comcast.com/news-information/news-feed/att-broadband-to-merge-with-comcast-corporation-in-72-billion-transaction  (in what-happened-to-excite-at-home-broadband)
 - ERR The read operation timed out https://corporate.comcast.com/news-information/news-feed/att-reaches-at-home-litigation-settlement  (in what-happened-to-excite-at-home-broadband)
 - ERR The read operation timed out https://corporate.comcast.com/news-information/news-feed/comcast-agrees-to-purchase-techtv  (in what-happened-to-techtv-screen-savers-channel)
-- 404 https://escargot.chat/stats  (in what-happened-to-msn-messenger)
 - ERR [Errno -5] No address associated with hostname https://m.lasvegassun.com/news/2005/jul/13/ebbers-sentenced-to-25-years-in-worldcom-fraud-cas/  (in worldcom-fraud-who-owns-mci-now)
 - ERR [Errno -3] Temporary failure in name resolution https://markinton.com/trademark/startac-85954173  (in motorola-startac-price-1996)
 - 503 https://money.cnn.com/1998/01/07/companies/rainforest/  (in rainforest-cafe-locations-left)
@@ -100,10 +100,8 @@ None.
 - 503 https://money.cnn.com/2015/12/07/media/skymall-returns-from-bankruptcy/index.html  (in skymall-still-around-who-owns-it)
 - 503 https://money.cnn.com/galleries/2010/technology/1003/gallery.dot_com_busts/7.html  (in flooz-com-internet-currency-collapse)
 - 503 https://money.cnn.com/magazines/fortune/fortune_archive/1995/06/12/203837/index.htm  (in packard-bell-computer-brand-today)
-- 404 https://nina.chat/connect/icq/  (in what-happened-to-icq-instant-messenger)
-- ERR Remote end closed connection without response https://obsoletemedia.org/iomega-zip-750/  (in what-happened-to-iomega-zip-drives)
+- 503 https://patents.google.com/patent/US4542291A/en  (in what-happened-to-nintendo-power-glove)
 - ERR The read operation timed out https://serenescreen.com/about.html  (in what-happened-to-screensavers-flying-toasters)
-- ERR Remote end closed connection without response https://shmuplations.com/yokoi/  (in buy-working-game-boy-2026, what-happened-to-game-boy-nintendo-handheld)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=atari+2600  (in who-owns-atari-now)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=atari+lynx  (in what-happened-to-atari-lynx-handheld)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=cd-i  (in philips-cd-i-worth-today)
@@ -117,14 +115,12 @@ None.
 - 404 https://support.google.com/glass-enterprise/customer/answer/13417888  (in why-google-glass-actually-failed)
 - ERR [Errno -2] Name or service not known https://www.businessinsider.in/Microsoft-had-a-secret-genius-reason-for-making-an-encyclopedia-in-the-nineties/articleshow/49824616.cms  (in what-happened-to-microsoft-encarta)
 - ERR [Errno -2] Name or service not known https://www.businessinsider.in/sears-will-not-be-printing-its-iconic-holiday-wish-book-one-year-after-bringing-it-back-from-the-dead-take-a-look-at-the-catalogs-through-the-years-/articleshow/66381614.cms  (in sears-wish-book-archive-old-catalogs)
-- 404 https://www.c-span.org/program/senate-committee/video-game-violence/129470  (in what-happened-to-sega-cd-add-on)
 - ERR The read operation timed out https://www.callofduty.com/blog/2026/08/call-of-duty-modern-warfare-4-nintendo-switch-2-beta  (in microsoft-tried-buy-nintendo)
 - ERR The read operation timed out https://www.cbc.ca/news/science/betamax-death-sony-1.3312556  (in betamax-vs-vhs-format-war)
-- 503 https://www.gog.com/blog/the-gog-preservation-program/  (in run-90s-pc-games-windows-11)
-- 503 https://www.gog.com/pressroom/making-games-live-forever-together/  (in run-90s-pc-games-windows-11)
+- ERR The read operation timed out https://www.citybiz.co/article/933390/toysrus-expands-to-more-than-160-u-s-stores-plans-grand-central-terminal-opening-in-new-york/  (in is-toys-r-us-still-in-business)
+- 404 https://www.federalregister.gov/documents/2018/03/15/2018-05201-modernization-of-payphone-compensation-rules  (in payphones-left-united-states)
 - ERR The read operation timed out https://www.itv.com/news/update/2012-06-13/greatly-saddened-habbo-hotel-ceo-suspends-chats-following-accusations/  (in is-habbo-hotel-still-around)
-- ERR timed out https://www.mediaplaynews.com/big-box-retailers-grapple-with-abandoned-redbox-kiosks-dvd-movies/  (in is-redbox-still-around-kiosks)
-- ERR timed out https://www.mediaplaynews.com/dvdinbox-carries-on-the-rental-by-mail-legacy-of-netflix/  (in netflix-dvd-mail-service-shutdown)
+- ERR The read operation timed out https://www.nasdaq.com/press-release/capital-one-completes-acquisition-discover-2025-05-18  (in who-owns-sears-now-stores-left)
 - ERR The read operation timed out https://www.npr.org/2018/12/11/675529798/with-52-5-million-users-data-exposed-on-google-google-quickens-shutdown  (in why-google-plus-actually-failed)
 - ERR The read operation timed out https://www.npr.org/2023/12/15/1219737658/why-do-doctors-still-use-pagers  (in pagers-still-used-today)
 - ERR The read operation timed out https://www.npr.org/2025/08/12/nx-s1-5499539/aol-dial-up-ending  (in dial-up-modem-sound-explained, dialup-speed-then-vs-now)
