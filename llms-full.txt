@@ -19689,14 +19689,14 @@ BlackBerry shut down the services behind BlackBerry OS 7.1 and earlier, BlackBer
 
 URL: https://404memoryfound.com/posts/what-happened-to-digg-social-news.html
 Author: Theo Lindqvist (404 Memory Found)
-Published: 2026-03-27  Updated: 2026-11-10
+Published: 2026-03-27  Updated: 2026-11-30
 Topics: Internet Culture, Business Blunders
 
-**Summary:** Digg still exists in November 2026, but not as a voting community. It runs in alpha at di.gg as an AI news aggregator owned by founder Kevin Rose and Reddit co-founder Alexis Ohanian, who bought the site in March 2025, and Rose has said it will move back to digg.com when it is ready. Their Reddit-style relaunch opened to the public on January 14, 2026 and was shut down two months later after a flood of automated accounts.
+**Summary:** Digg still exists in November 2026, but not as a voting community. It runs at digg.com as a news aggregator across seven topics, owned by founder Kevin Rose and Reddit co-founder Alexis Ohanian, who bought the site in March 2025. Their Reddit-style relaunch opened to the public on January 14, 2026 and was shut down two months later after a flood of automated accounts. Digg turns 22 on December 5, 2026.
 
 **Key facts:**
 - Launched: December 5, 2004, by Kevin Rose and three co-founders
-- Status today: Live in alpha at di.gg as an AI news aggregator, since May 2026
+- Status today: Live at digg.com as a news aggregator with seven topics, November 2026
 - Owner today: Kevin Rose and Alexis Ohanian, who bought Digg in March 2025
 - Peak valuation: $164 million in 2008, per Forbes
 - Sold for: $500,000 to Betaworks in July 2012
@@ -19711,6 +19711,14 @@ The effect on publishers was immediate. A front page slot could send hundreds of
 
 That mechanic also created the problem that would define the rest of the company's history. The value of Digg sat entirely in the judgment of the people using it. The software was replaceable. The crowd was not, and the crowd had no contract with the company.
 
+## How old is Digg?
+
+Digg turns 22 on December 5, 2026; it went live at digg.com on December 5, 2004. As of November 30, 2026, the company had announced nothing to mark the date.
+
+The birthday finds Digg back on its own address. The aggregator that opened in alpha at di.gg in May 2026 now runs at digg.com under the line "News, before it trends", and on September 28, 2026 the company added six topics to Technology: Gaming, Entertainment, World & Business, Science, Sports and AI.
+
+"The idea behind Digg hasn't changed," the company wrote in that September 2026 blog post. Readers can still digg a story, but each one now starts from the outlets and X accounts already discussing it. How a site that once let anyone pick the front page got here starts with one deal that never closed.
+
 ## Did Google really try to buy Digg for $200 million?
 
 Yes, and the popular version of the story has the ending backwards. TechCrunch reported in July 2008 that Google and Digg were in final negotiations, past the term sheet stage, at a price of "around $200 million". Days later, on July 26, 2008, the same outlet reported that Google had walked away during due diligence.
@@ -19721,25 +19729,17 @@ The difference matters, because the myth that Rose rejected a fortune out of arr
 
 Digg raised a venture round instead. Forbes later reported that the 2008 financing valued the company at $164 million, a figure it never came close to again.
 
-## What did the Digg v4 redesign break in 2010?
+## The 2010 redesign that cost Digg 5.6 million visitors in a month
 
-On August 25, 2010, Digg launched version 4. The redesign dropped the bury button, reweighted the algorithm toward major publishers, and gave brands and outlets automatic feeds into the site.
+On August 25, 2010, Digg launched version 4. The redesign dropped the bury button, reweighted the algorithm toward major publishers, and gave brands and outlets automatic feeds into the site. Burying was how the community rejected spam, so removing it took away the only lever ordinary members had.
 
-Users read that as a transfer of power. Burying was how the community rejected spam and headline bait, so removing it took away the only lever ordinary members had. Publisher feeds took the front page, the one thing members had controlled since 2004.
+The protest was unusually literal. Members submitted Reddit links to Digg and voted them to the top, so Digg's own front page pointed at its competitor for days. The episode got its own name, the Digg Revolt.
 
-The protest that followed was unusually literal. Members began submitting Reddit links to Digg and voting them to the top, so that Digg's own front page pointed at its competitor for days. The episode got its own name on the site, the Digg Revolt.
+TechCrunch, citing comScore in October 2010, put Digg's worldwide unique visitors at 18.4 million in August 2010 and 12.8 million in September. Page views fell from 155 million to 46 million over the same stretch.
 
-The numbers arrived a month later. TechCrunch, citing comScore in October 2010, put Digg's worldwide unique visitors at 18.4 million in August 2010 and 12.8 million in September, a loss of 5.6 million people in a single month. Page views fell harder over the same stretch, from 155 million to 46 million. Nothing about the product had broken. The audience had decided the site was no longer theirs.
+The advertising case left with the audience. On July 12, 2012, Forbes reported that Digg, which had raised roughly $45 million from investors including Greylock Partners, had been sold to the New York investment studio Betaworks for $500,000. Betaworks ran it as a small human-curated links page for six years, TechCrunch reported in April 2018 that BuySellAds had taken a majority stake, and the brand later passed to the publisher Money Group.
 
-## How did a $164 million company sell for $500,000?
-
-Once the front page lost its regulars, the advertising case went with them. Digg had raised roughly $45 million from investors including Greylock Partners, and that money was now funding a company whose traffic moved in one direction.
-
-On July 12, 2012, Forbes reported that Digg had been sold to the New York investment studio Betaworks for $500,000, under a headline noting the site had once been worth $164 million. The company was taken apart rather than sold whole: the brand and the code went one way, and most of the staff went another.
-
-Betaworks rebuilt Digg as a small editorial aggregator, a human-curated links page with a handful of staff rather than a voting platform. It ran that way for six years. TechCrunch reported in April 2018 that the advertising technology company BuySellAds had acquired a majority stake, with Betaworks and earlier shareholders keeping a holding, and the brand later passed to the publisher Money Group.
-
-For most of the next seven years Digg was a working website that almost nobody argued about. The brand outlived the community by more than a decade, which is roughly what happened to MySpace after Facebook (https://404memoryfound.com/posts/rise-and-fall-of-myspace.html).
+The brand outlived the community by more than a decade, which is roughly what happened to MySpace after Facebook (https://404memoryfound.com/posts/rise-and-fall-of-myspace.html). Then its founder bought it back.
 
 ## Who owns Digg today?
 
@@ -19749,7 +19749,7 @@ The pairing was the part everyone noticed. Ohanian co-founded Reddit, the site t
 
 The rebuilt Digg ran invite-only through most of 2025 and reached about 67,000 accounts before opening to everyone on January 14, 2026. It shipped as a mobile-first app with paid moderation tools, public moderation logs and former Reddit moderators hired as advisers.
 
-That version is gone. What Digg runs in November 2026 is the third design in two years: an aggregator that ranks news rather than hosting communities. It launched in alpha at di.gg in May 2026, and Rose has said it will move back to digg.com when the company is ready, with no date given. Nothing newer has been announced since.
+That version is gone. What Digg runs in November 2026 is the third design in two years: an aggregator that ranks news rather than hosting communities. It launched in alpha at di.gg in May 2026 and has since moved back to digg.com, as Rose promised. Rose also took the chief executive title, Engadget reported in May 2026.
 
 ## Why did the 2026 relaunch collapse in two months?
 
@@ -19765,7 +19765,7 @@ Rose returned full time in April 2026 and shipped the AI aggregator the followin
 
 ### Is Digg still around?
 
-Yes. Digg is still running in November 2026 as an AI news aggregator, live in alpha at di.gg since May 2026, with Rose saying it will move back to digg.com when it is ready. The Reddit-style version of Digg that opened to the public on January 14, 2026 was shut down on March 14, 2026.
+Yes. Digg is still running in November 2026 as a news aggregator at digg.com, ranking stories across seven topics from Technology to Sports. It began as an AI-only alpha at di.gg in May 2026, after the Reddit-style version of Digg that opened to the public on January 14, 2026 was shut down on March 14, 2026.
 
 ### Who owns Digg now?
 
@@ -19781,6 +19781,9 @@ Digg lost its audience after the version 4 redesign of August 25, 2010 removed t
 - Forbes: Digg, Once Worth $164 Million, Sold To Betaworks For $500K (July 2012): https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/
 - Engadget: Digg shuts down for a hard reset because it was flooded with bots (March 2026): https://www.engadget.com/social-media/digg-shuts-down-for-a-hard-reset-because-it-was-flooded-with-bots-153848094.html
 - TechCrunch: Digg tries again, this time as an AI news aggregator (May 2026): https://techcrunch.com/2026/05/11/digg-tries-again-this-time-as-an-ai-news-aggregator/
+- Engadget: Digg is back again, this time to aggregate AI news (May 2026): https://www.engadget.com/2170484/digg-ai-news-aggregator/
+- Digg blog: Same Signal. Six New Topics. (September 2026): https://digg.com/blog/six-new-topics
+- Digg: News, before it trends (homepage, November 2026): https://digg.com/
 
 ---
 

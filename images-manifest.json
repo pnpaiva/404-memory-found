@@ -319,6 +319,16 @@
   "thumb": "/img/thumb/apple-ibook-clamshell-2317667422-dc8811.jpg",
   "width": 640
  },
+ "https://upload.wikimedia.org/wikipedia/commons/6/6a/Digg_team_-_Portrait_-_TNW_Conference_2008_-_Day_1_%282385437791%29.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Digg_team_-_Portrait_-_TNW_Conference_2008_-_Day_1_%282385437791%29.jpg",
+  "ext": "jpg",
+  "file": "/img/digg-team-portrait-tnw-conference-2008-day-1-2385437791-a545ad.jpg",
+  "height": 831,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/digg-team-portrait-tnw-conference-2008-day-1-2385437791-a545ad.jpg",
+  "width": 841
+ },
  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anbernic_RG40XX.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Anbernic_RG40XX.jpg",
   "ext": "jpg",
