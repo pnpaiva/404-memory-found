@@ -21289,98 +21289,125 @@ Google Maps passed MapQuest in January 2009, when comScore measured 42.2 million
 
 ---
 
-# Does Hotmail Still Exist? Outlook.com Runs It Now
+# Does Hotmail Still Exist? Hotmail.ca, Signups and Recovery
 
 URL: https://404memoryfound.com/posts/why-everyone-had-hotmail-account.html
 Author: Dana Reyes (404 Memory Found)
-Published: 2026-03-23  Updated: 2026-11-07
+Published: 2026-03-23  Updated: 2026-12-01
 Topics: Internet Culture, Software & Apps
 
-**Summary:** Hotmail still exists, but only as an address. Microsoft bought the service on December 31, 1997, announced Outlook.com on July 31, 2012 and finished moving more than 300 million accounts across on May 2, 2013, when the Hotmail name was retired. Every @hotmail.com address still sends and receives mail in 2026 through Outlook.com, on 15 GB of free mailbox storage.
+**Summary:** Yes, Hotmail still exists as an address: every old @hotmail.com, @hotmail.ca and @hotmail.co.uk address still sends and receives mail inside Outlook.com, which Microsoft has run since retiring the Hotmail name on May 2, 2013. Microsoft has owned Hotmail since December 31, 1997, and a new account can still pick @hotmail.com, though a Microsoft community advisor wrote in August 2025 that country endings such as .ca are no longer offered.
 
 **Key facts:**
 - Launched: July 4, 1996, by Sabeer Bhatia and Jack Smith
 - Owner today: Microsoft, since December 31, 1997
-- Status today: Brand retired May 2, 2013; @hotmail.com addresses still work on Outlook.com
-- Price today: Free; a Microsoft 365 subscription raises the mailbox from 15 GB to 100 GB
+- Status today: Brand retired May 2, 2013; Hotmail addresses still work on Outlook.com
+- New addresses: @hotmail.com yes; @hotmail.ca and other country endings not offered (August 2025)
 - Free storage: 15 GB mailbox plus 5 GB Microsoft cloud storage
 
-## What did email look like before Hotmail?
+## Can you still make a new Hotmail account in 2026?
 
-Before 1996, an email address came bundled with whoever sold the internet connection, and it died the day the subscriber switched providers. AOL (https://404memoryfound.com/posts/does-aol-still-exist-today.html) members wrote from @aol.com, CompuServe (https://404memoryfound.com/posts/what-happened-to-compuserve-online-service.html) members from a string of digits, students from .edu accounts that expired at graduation.
+Yes. A brand-new @hotmail.com address can still be created, but not on any page with Hotmail in its name. The route runs through Outlook.com, where Microsoft's own help pages tell new users to "go to outlook.com and select Create free account."
 
-Mail also lived in exactly one place. It was read in a program installed on a single computer and configured for a single provider's servers. A friend's PC, a library terminal or an office machine could not reach the inbox at all.
+- Step 1: Open outlook.com and choose Create free account.
 
-Sabeer Bhatia and Jack Smith, two engineers in Silicon Valley, were blocked by a workplace firewall from reaching their personal mail during the day. Their fix was to move the inbox into the web browser, so any machine with a browser and a connection could open it. The service launched on July 4, 1996, a date chosen to advertise independence from the internet providers, and the name was a pun: HoTMaiL, with the letters of HTML buried inside it, as TechSpot's history of the service records. Eudora (https://404memoryfound.com/posts/what-happened-to-eudora-email-client.html) and the other desktop mail clients suddenly had a rival that needed no installation and no setup wizard.
+- Step 2: Type the name you want, then switch the ending in the domain menu from @outlook.com, the default, to @hotmail.com.
 
-## Who owns Hotmail today?
+- Step 3: Finish the password and verification screens.
+
+- Step 4: Add a recovery phone number or second email right away, because without one the recovery form described below is the only way back in.
+
+404 Memory Found checked these steps against Microsoft's help pages and its community forum in December 2026 rather than by opening a fresh account. The most recent statement on the domain list came from independent advisor Brian Tillman on Microsoft Q&A in August 2025: "if you want to create a new account, only hotmail.com and outlook.com are available no matter where you live."
+
+The same answer adds a limit that trips up existing users: only outlook.com is offered when adding an alias to an account you already have. So a fresh @hotmail.com address means a fresh account, and it leaves the question Canadian and British readers ask most: what became of the country versions?
+
+## Does Hotmail.ca still exist, and what about hotmail.co.uk?
+
+Existing @hotmail.ca, @hotmail.co.uk and other country addresses still work. When Microsoft finished its switch on May 2, 2013, it said it had upgraded "all Hotmail customers" to Outlook.com, and a country address signs in at outlook.com the same way an @hotmail.com one does.
+
+New country addresses are another matter. By the August 2025 answer on Microsoft Q&A, a person signing up in Toronto or Manchester gets the same two choices as one in Ohio, @hotmail.com or @outlook.com, and no @hotmail.ca or @hotmail.co.uk option.
+
+The older Microsoft endings follow the same pattern. The same advisor noted that free accounts "also use msn.com and live.com," and those addresses still send and receive, which is why "is live.com still active" gets the Hotmail answer: an old address yes, a new one no.
+
+Keeping the address is the easy part. What an old address can still do in 2026 has changed more than its name did.
+
+## What still works on an old Hotmail address in 2026?
+
+FeatureWorks in 2026?The catch
+
+Sign-in at outlook.comYesThe account must be signed in to at least once every two years
+Sending and receivingYesStops when the 15 GB mailbox or the 5 GB cloud quota is full
+POP and IMAP in other appsYes, with modern sign-inPassword-only connections ended September 16, 2024; Outlook 2016 and 2019 LTSC cannot connect
+Automatic forwardingYesMicrosoft asks for two-step verification before turning it on
+Bigger mailboxYes, paidA Microsoft 365 subscription raises the mailbox from 15 GB to 100 GB
+
+The POP and IMAP change broke the most old setups. Microsoft's notice put it bluntly: "Basic Authentication is an outdated industry standard." A Hotmail account added years ago to an older Outlook or a phone mail app stopped syncing on September 16, 2024.
+
+The fix is to remove the account and add it again as an Outlook.com account in an app that supports Microsoft's modern sign-in. Microsoft names current Outlook for Windows, Apple Mail and Mozilla Thunderbird among them.
+
+Storage is the other wall. A free account gets 15 GB for mail, contacts and calendar items plus 5 GB of cloud storage shared with OneDrive, according to Microsoft's storage documentation, and the smaller quota tends to fill first. All of this assumes you can still get in, which is where most people searching for an old Hotmail account are stuck.
+
+## How do you recover an old Hotmail account?
+
+Start at the normal sign-in page and choose Forgot password, which sends a code to the recovery phone or email on file. When neither exists anymore, Microsoft's account recovery form is the remaining route.
+
+- Fill it in on a computer or phone you used with the account before, from a place you usually used it, as Microsoft's recovery guide advises.
+
+- Give a working email address you can read now. Microsoft says it will "review your answers and respond within 24 hours" at that address.
+
+- List every old password you remember, including any saved in a browser or password manager, and as much as you can about Microsoft services you used with the account.
+
+- If the answer is no, try again with more detail. Microsoft allows up to two attempts per day.
+
+One case has no fix. If two-step verification was on and every backup method is gone, Microsoft's recovery page says simply: "we cannot help you, sorry."
+
+Time is the other enemy. Microsoft's account activity policy says you must sign in "at least once in a two-year period" to keep an account active; one that goes longer is closed, unless it holds an active subscription, an unspent balance or another listed exception. An address that belonged to a closed account cannot be handed to a new one, so a Hotmail handle left alone since 2019 is, in most cases, gone for good. Which raises the question people ask once they are back in: who actually runs the service now?
+
+## The six weeks 300 million Hotmail inboxes became Outlook.com
 
 Microsoft owns Hotmail, and has since December 31, 1997. What disappeared was the name, not the mail.
 
-Microsoft announced Outlook.com on July 31, 2012 and spent the following months moving Hotmail users onto it. The switch finished on May 2, 2013, when Microsoft program manager Dick Craddock wrote that "we've completed upgrading all Hotmail customers to Outlook.com," in a post reported by GeekWire that day. Microsoft put the job at more than 300 million active accounts and 150 petabytes of mail in about six weeks, and said Outlook.com then held roughly 400 million active accounts, 125 million of them reaching mail on a phone.
+Microsoft announced Outlook.com on July 31, 2012 and spent the following months moving Hotmail users onto it. The switch finished on May 2, 2013, when Microsoft program manager Dick Craddock wrote that "we've completed upgrading all Hotmail customers to Outlook.com," as GeekWire reported that day.
 
-Nothing was deleted along the way. An @hotmail.com address sends and receives exactly as it did, it simply does so through Outlook.com, behind a Microsoft account sign-in. The domain survives as a suffix rather than as a product.
+Microsoft put the job at more than 300 million active accounts and 150 petabytes of mail in about six weeks, and said Outlook.com then held roughly 400 million active accounts. Nothing was deleted along the way; the domain simply survived as a suffix rather than a product.
 
-So Hotmail was not shut down, sold off or discontinued, which is what most people typing the question expect to hear. It was absorbed. The company that bought it in 1997 still runs it in 2026, under a different name, on the same domain, for a user base far larger than the one it acquired.
+So Hotmail was never shut down, sold off or discontinued, which is what most people typing the question expect to hear. Microsoft fought to keep every one of those addresses, and the reason goes back to a single line of text from 1996.
 
-## How did a footer make Hotmail the world's largest email service?
+## How a one-line footer built Hotmail before Microsoft bought it
 
-Hotmail had no advertising budget. Its investors at Draper Fisher Jurvetson proposed a substitute: attach a line of promotion to the bottom of every message a Hotmail user sent. The footer read "Get your free e-mail at Hotmail," and it rode along under every birthday note, every argument and every forwarded joke.
+Before 1996, an email address came from whoever sold the internet connection: AOL members (https://404memoryfound.com/posts/does-aol-still-exist-today.html) wrote from @aol.com, students from .edu accounts that expired at graduation. Mail was read in a program like Eudora (https://404memoryfound.com/posts/what-happened-to-eudora-email-client.html) on one computer.
 
-It worked because the audience was ideal. Anyone reading a Hotmail message was already using email and already curious about the sender. One signup produced dozens of impressions, and those impressions produced more signups. Marketers later named the pattern viral marketing, and Hotmail is the case study that every telling of the story begins with.
+Sabeer Bhatia and Jack Smith moved the inbox into the web browser and launched Hotmail on July 4, 1996, a date chosen to advertise independence from internet providers. The name was a pun, HoTMaiL, with the letters of HTML inside it, as TechSpot's history of the service records.
 
-The numbers moved fast. On December 1, 1998, Microsoft announced that MSN Hotmail had passed 30 million members and called it the world's largest email provider, two and a half years after launch. Growth of that shape, bought with one sentence in a signature instead of a media budget, is why the footer still turns up in marketing courses thirty years later.
+There was no advertising budget, so every message a user sent carried a footer: "Get your free e-mail at Hotmail." Each signup produced dozens of impressions, and marketers later used it as the textbook case of viral marketing.
 
-## Why did Microsoft buy Hotmail 18 months after launch?
-
-Microsoft announced the acquisition on December 31, 1997, when Hotmail was 18 months old. The press release described a service with "more than 9 million members worldwide" and presented the deal as a way to bolt a mass-market inbox onto The Microsoft Network.
-
-"Hotmail has been a Web-mail pioneer," said Laura Jennings, vice president of The Microsoft Network, in that announcement. Hotmail stayed in Sunnyvale, California as a wholly owned subsidiary of Microsoft reporting to her.
-
-Microsoft did not disclose the financial terms, and it never published a price. The valuations repeated since are third-party estimates rather than company figures, which is worth knowing before quoting any of them.
-
-What Microsoft bought was not really software. It was a list of names and a habit. An email address is among the hardest things on the internet to change, because changing it means telling everyone you know. Every Hotmail account was a person who would return to a Microsoft page, see Microsoft advertising, and later sign in to MSN Messenger (https://404memoryfound.com/posts/what-happened-to-msn-messenger.html) with the same credentials.
-
-## How did Gmail end Hotmail's lead in 2004?
-
-Google opened Gmail on April 1, 2004 with one gigabyte of free storage, more than 100 times what Hotmail and Yahoo (https://404memoryfound.com/posts/who-owns-yahoo-now.html) Mail offered, by TechSpot's accounting, which puts the free Hotmail mailbox of the day at 2 MB. The date was improbable enough that reporters checked whether the whole thing was a prank.
-
-Storage was the argument, and Hotmail lost it. Hotmail users spent real time deleting messages to stay under a cap measured in megabytes. Gmail asked them to stop deleting anything, then added conversation threading and Google's search on top.
-
-Hotmail answered within months by raising free storage to 250 MB, and it kept lifting the ceiling for years afterward. Answering is not the same as setting the terms, and from 2004 onward Hotmail was the incumbent rather than the pioneer.
-
-The branding did not help either. Microsoft renamed the service MSN Hotmail, then Windows Live Hotmail, finishing that rollout in 2007. Each change asked users to learn a new name for a product they had picked precisely because they never had to think about it.
-
-## What does a Hotmail address get you in 2026?
-
-A free Outlook.com account, whatever suffix it carries, comes with 15 GB of mailbox storage for mail, contacts and calendar items, plus 5 GB of Microsoft cloud storage shared with OneDrive files and mail attachments, according to Microsoft's storage documentation. The two quotas are separate, and the smaller one tends to fill first.
-
-Going over either one stops the mail. Microsoft's own support answers describe accounts over quota being blocked from sending and receiving until they are back under the limit, which is the 2026 version of the deleting ritual Gmail was supposed to end in 2004.
-
-A Microsoft 365 consumer subscription raises the mailbox to 100 GB, the largest mailbox figure Microsoft publishes for a consumer account.
-
-The one thing that cannot be recovered is an address someone walked away from. Microsoft's support answers are consistent on this: an address once attached to a Microsoft account cannot be handed to a new one, even long after that account was closed. The sk8erboi handle is either yours or gone. Email turned out to be the most durable identity the early web produced, which is roughly what the search engines of that era (https://404memoryfound.com/posts/yahoo-rejected-google.html) spent the following decade discovering.
+Microsoft announced the purchase on December 31, 1997, describing a service with "more than 9 million members worldwide." "Hotmail has been a Web-mail pioneer," said Laura Jennings, vice president of The Microsoft Network, in that release; the price was never disclosed. Those members became the sign-in base for MSN Messenger (https://404memoryfound.com/posts/what-happened-to-msn-messenger.html), and when Gmail opened on April 1, 2004 with 1 GB against Hotmail's 2 MB free mailbox, by TechSpot's count, Hotmail stopped setting the terms. Its addresses outlasted every rival brand of the era anyway: a handle made in 1996 still delivers mail in 2026.
 
 ## Frequently Asked Questions
 
-### Does Hotmail still exist in 2026?
+### Does Hotmail.ca still exist?
 
-Hotmail still exists as an email domain, though no longer as a separate product. Microsoft retired the Hotmail brand on May 2, 2013 and moved every account to Outlook.com, so an @hotmail.com address created in the 1990s still sends and receives mail in 2026 through the Outlook.com interface and a Microsoft account sign-in.
+Hotmail.ca still exists for people who already have an address on it. Microsoft moved every Hotmail customer to Outlook.com by May 2, 2013, and existing @hotmail.ca addresses sign in there like any other, but a Microsoft community advisor wrote in August 2025 that new accounts can choose only @hotmail.com or @outlook.com.
 
-### When did Hotmail shut down?
+### Can I still make a Hotmail account?
 
-Hotmail was never shut down. Microsoft announced Outlook.com on July 31, 2012 and completed the migration on May 2, 2013, reporting that it had moved more than 300 million active accounts and 150 petabytes of mail in about six weeks. The Hotmail name was retired at that point, while the @hotmail.com addresses kept working.
+A new @hotmail.com address can still be made by choosing Create free account on outlook.com and switching the domain menu from @outlook.com to @hotmail.com. The username has to be unused, and an address that belonged to a closed Microsoft account cannot be claimed again.
 
-### Who founded Hotmail and who owns it now?
+### Who owns Hotmail?
 
-Hotmail was founded by Sabeer Bhatia and Jack Smith, who launched it on July 4, 1996. Microsoft has owned it since announcing the acquisition on December 31, 1997, when the service reported more than 9 million members worldwide, and Microsoft did not disclose what it paid.
+Microsoft owns Hotmail, and has since announcing the purchase on December 31, 1997, 18 months after Sabeer Bhatia and Jack Smith launched it on July 4, 1996. Microsoft never disclosed the price, and since 2013 it has run every Hotmail address through Outlook.com.
 
 **Sources:**
 - Microsoft, "Microsoft Acquires Hotmail" (December 31, 1997): https://news.microsoft.com/source/1997/12/31/microsoft-acquires-hotmail/
-- Microsoft, "MSN Hotmail, World's Largest E-Mail Provider, Surpasses 30 Million Member Milestone" (December 1, 1998): https://news.microsoft.com/source/1998/12/01/msn-hotmail-worlds-largest-e-mail-provider-surpasses-30-million-member-milestone/
 - GeekWire, "Hotmail is officially toast, but Microsoft says Outlook.com is on fire" (May 2, 2013): https://www.geekwire.com/2013/microsoft-400m-outlook-users-hotmail-migration-125m-mobile/
-- Microsoft Support, "Microsoft storage quotas" (Outlook.com and OneDrive limits): https://support.microsoft.com/en-us/onedrive/microsoft-storage-quotas
 - TechSpot, "What Ever Happened to Hotmail?": https://www.techspot.com/article/2376-hotmail/
+- Microsoft Q&A, "Email addresses besides @outlook.com and @hotmail.com" (August 29, 2025): https://learn.microsoft.com/en-nz/answers/questions/5538789/email-adrresses-besides-@oulook-com-and-@hotmail-c
+- Microsoft Support, "How to check if your email address is a Microsoft account": https://support.microsoft.com/account-billing/how-to-check-if-your-email-address-is-a-microsoft-account-b3ba5b92-5ead-4a28-adc9-b40558bb697e
+- Microsoft Support, "Modern Authentication methods now needed to continue syncing Outlook email in non-Microsoft email apps": https://support.microsoft.com/en-US/support/known-issues/modern-authentication-methods-now-needed-to-continue-syncing-outlook-email-in-non-microsoft-email-ap
+- Microsoft Support, "Turn on or off automatic forwarding in Outlook.com": https://support.microsoft.com/en-us/outlook/turn-on-or-off-automatic-forwarding-in-outlook-com
+- Microsoft Support, "Microsoft storage quotas": https://support.microsoft.com/en-us/onedrive/microsoft-storage-quotas
+- Microsoft Support, "How to recover a Microsoft account": https://support.microsoft.com/help/17875/microsoft-account-recover
+- Microsoft Support, "Microsoft account activity policy": https://support.microsoft.com/en-us/help/4511051
 
 ---
 
