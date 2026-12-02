@@ -150,8 +150,9 @@
         "hasbro videonow value",
         "videonow discs"
       ],
-      "status": "pending",
-      "source": "serp-gap-2026-11-20"
+      "status": "published",
+      "source": "serp-gap-2026-11-20",
+      "published_slug": "hasbro-videonow-worth"
     },
     {
       "title": "Yahoo Groups Archive: Can You Still Access Old Groups?",
