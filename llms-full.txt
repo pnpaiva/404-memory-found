@@ -4,6 +4,99 @@
 
 Source: https://404memoryfound.com. Each article below carries its URL, author, publication date, last update, a direct-answer summary, key facts, the article text and its sources.
 
+# Hasbro VideoNow: What the Players and Discs Are Worth Now
+
+URL: https://404memoryfound.com/posts/hasbro-videonow-worth.html
+Author: Marcus Vale (404 Memory Found)
+Published: 2026-12-02
+Topics: Hardware, Money & Tech
+
+**Summary:** A Hasbro VideoNow is worth modest money in 2026: tested VideoNow Color and Color FX players have sold for about $19 to $40, single discs for about $8 to $20, and sealed players for roughly $40 to $100. The player launched at $49.99 in fall 2003, and the best prices go to factory-sealed units, the VideoNow Jr. and players bundled with a stack of discs.
+
+**Key facts:**
+- Launched: Fall 2003, Tiger Electronics (Hasbro), $49.99
+- Original price: $49.99 player; discs about $7.99 each (2003)
+- Typical value today: About $19 to $40 for a tested Color player (sales seen 2025 to 2026)
+- Top sale seen: About $100 for a sealed VideoNow Jr.
+- First-year sales: More than 1.2 million players and 4 million discs in 2003
+
+## What is a VideoNow worth in 2026?
+
+Most Hasbro VideoNow players sell for less than their 2003 price of $49.99. The table below collects completed sales of players and discs seen between mid 2025 and December 2026, grouped by model and condition.
+
+What you haveTypical sold pricePeriod
+VideoNow Color or Color FX, tested, no discsAbout $19 to $202025 to 2026
+VideoNow Color with one or two discsAbout $25 to $39July 2025 to 2026
+VideoNow XP, working, one discAbout $35July 2025
+Color FX bundled with seven discsAbout $702025 to 2026
+Factory-sealed VideoNow ColorAbout $40 to $732025 to 2026
+Sealed Playskool VideoNow Jr.About $1002025 to 2026
+Single disc (PVD), used or sealedAbout $8 to $202025 to 2026
+
+Untested players sold for parts sit at the bottom, with asking prices near $15. A working screen, a disc in the lid and the original box are what move a VideoNow up the table.
+
+Those numbers look small until you set them against how many were made, and the first Christmas explains why.
+
+## 1.2 million players in one Christmas: what the originals cost
+
+Hasbro announced VideoNow at Toy Fair in February 2003 for fall release at about $49.99, with discs at about $7.99 each or $14.99 for a three-pack. Its president of U.S. toys, Brian Goldner, said the goal was "creating great product that will bring tweens back to the toy aisle."
+
+It worked. Hasbro said in July 2004 that more than 1.2 million VideoNow players and more than 4 million discs had sold in 2003. The original was black and white, with 85 mm discs holding about 30 minutes of video at 15 frames per second.
+
+The VideoNow Color followed in fall 2004 at about $75, with color discs at about $8.99. "Great content at a low price drove the success of VIDEONOW," Wayne Yodzio of Toys "R" Us (https://404memoryfound.com/posts/is-toys-r-us-still-in-business.html) said in Hasbro's 2004 announcement. Millions of units in kids' backpacks is why a loose one rarely brings much now, so the real question is which version you own.
+
+## Which VideoNow is the valuable one?
+
+Tiger Electronics made five main players between 2003 and 2006, and the Now line was gone from stores by late 2007. Here is how to tell them apart.
+
+- VideoNow (2003): black and white, no backlight, small 85 mm discs.
+
+- VideoNow Color (2004): backlit color screen at 240 by 160 pixels and 107 mm discs; it also plays the older small discs.
+
+- VideoNow Jr. (2004): a Playskool preschool version with rubber corners and flexible discs of shows like Blue's Clues and Dora the Explorer .
+
+- VideoNow XP (2005): a clamshell with A and B buttons for interactive disc games.
+
+- VideoNow Color FX (2006): the Color in translucent plastic.
+
+The scarce ones are promotional: a Kool-Aid Red player offered only through Kool-Aid Kool Points, and a SpongeBob edition tied to the 2004 movie. Sealed stock and the VideoNow Jr. turn up least often, which is why they top the table, while the Color and Color FX are the most common survivors.
+
+Discs follow the same rule as players. Nickelodeon titles such as SpongeBob SquarePants were printed in the largest numbers, and that leaves the one question every owner of a shoebox of discs eventually asks.
+
+## Can you still watch VideoNow discs without a player?
+
+Yes, on a Windows PC, with some effort. A VideoNow disc is a modified audio CD: the picture is stored on the left audio channel and mono sound on the right, so a normal DVD player shows nothing.
+
+The free VideoNow Player by OctaviaOmega, hosted on itch.io, plays rips saved as WAV or CUE files, or a disc in a drive, on 64-bit Windows 10. Its developer calls it "a dedicated VideoNow player" and notes that the XP's interactive buttons do not work yet. For black and white discs, open-source tools such as PVDTools read the rips.
+
+If you would rather hold the real thing, the playback quirks are part of the charm, much like Sony's UMD movies on the PSP (https://404memoryfound.com/posts/what-happened-to-sony-psp-handheld.html) or a skipping Discman (https://404memoryfound.com/posts/what-happened-to-sony-discman-portable-cd-player.html). VideoNow came from the same Hasbro division behind the Tiger Electronics handhelds (https://404memoryfound.com/posts/tiger-electronics-handhelds-value.html), and it shares their fate: plentiful, cheap and fun to own.
+
+Where to find one today: collectors list tested players, disc lots and carrying cases on Etsy (https://www.etsy.com/search?q=videonow). Ask the seller for a photo of the screen playing a disc, because a working backlight is the difference between a $20 player and a $15 parts unit.
+
+## Frequently Asked Questions
+
+### How much did a VideoNow cost in 2003?
+
+The original Hasbro VideoNow was announced at about $49.99 for its fall 2003 launch, with discs at about $7.99 each or $14.99 for three. The VideoNow Color that followed in fall 2004 was priced at about $75.
+
+### Are VideoNow discs worth anything?
+
+Single VideoNow discs usually sell for about $8 to $20 as of 2025 and 2026, with sealed copies at the top of that range. A player bundled with a stack of discs sells better than discs alone, with one Color FX and seven discs selling for about $70.
+
+### Do VideoNow discs play in a DVD player?
+
+No. VideoNow discs are built on the audio CD format, with video hidden in one sound channel, so DVD players and ordinary media players cannot show the picture. A VideoNow player or a fan-made PC program such as the free VideoNow Player for Windows is needed.
+
+**Sources:**
+- Hasbro VideoNow announcement, Toy Fair 2003 (Toymania): https://www.toymania.com/toyshows/tf2003/full/hasbro_video.shtml
+- Hasbro Adds Color to VideoNow, July 2004 press release (Toymania): https://www.toymania.com/news/messages/4988.shtml
+- VideoNow (Wikipedia): https://en.wikipedia.org/wiki/VideoNow
+- Personal Video Disk (Museum of Obsolete Media): http://www.obsoletemedia.org/personal-video-disk/
+- VideoNow Player for Windows by OctaviaOmega (itch.io): https://octaviaomega.itch.io/videonowplayer
+- Hasbro VideoNow players, PVDs and accessories: completed sales records (eBay category, checked December 2026): https://py.ebay.com/b/Hasbro-VideoNow-Players-PVDs-Accessories/101611/bn_1928003
+
+---
+
 # Are Silly Bandz Worth Anything? A 2026 Price Check
 
 URL: https://404memoryfound.com/posts/silly-bandz-worth-anything.html
