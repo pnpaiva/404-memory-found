@@ -2124,6 +2124,16 @@
   "thumb": "/img/thumb/montgomery-ward-retail-store-at-the-wonderland-shopping-cent-7565be.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Yahoo%21_Sunnyvale_HQ_%282018%29_%2843714753101%29.jpg/1280px-Yahoo%21_Sunnyvale_HQ_%282018%29_%2843714753101%29.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Yahoo%21_Sunnyvale_HQ_%282018%29_%2843714753101%29.jpg",
+  "ext": "jpg",
+  "file": "/img/yahoo-sunnyvale-hq-2018-43714753101-487634.jpg",
+  "height": 853,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/yahoo-sunnyvale-hq-2018-43714753101-487634.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/WebTV_Launch_Units.jpg/1280px-WebTV_Launch_Units.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:WebTV_Launch_Units.jpg",
   "ext": "jpg",
