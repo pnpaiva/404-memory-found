@@ -9841,10 +9841,10 @@
     },
     {
       "id": "first-online-purchase-pizza",
-      "title": "What Was the First Thing Sold Online? PizzaNet vs a CD",
+      "title": "What Was the First Thing Ever Sold Online? Every Contender",
       "date": "2026-03-07",
-      "excerpt": "The first thing sold online was not a pizza. PizzaNet took orders in August 1994, eleven days after a Sting CD sold for $12.48.",
-      "body": "<h2>What did PizzaNet actually sell in August 1994?</h2>\n<p>PizzaNet was a pilot run out of a single Pizza Hut franchise in Santa Cruz, California. The software came from The Santa Cruz Operation, the Unix company based in the same town, and the two announced the program at SCO Forum on August 22, 1994 as a pilot that let computer users order pizza delivery from their local Pizza Hut over the internet.</p>\n<p>The form lived at pizza.net. A customer chose a size, checked off toppings, typed an address and a phone number, and submitted it. The order travelled to a Pizza Hut server in Wichita, Kansas running SCO software, and was relayed back to the Santa Cruz restaurant. Pizza Hut's own account of the launch says the first order to arrive that way was a large pepperoni, mushroom and extra cheese pizza.</p>\n<p>Two details get garbled in the retellings. PizzaNet was a web page, not a dial-up bulletin board, and using it meant having a graphical browser at a time when almost nobody did. <a href=\"/posts/what-happened-to-ncsa-mosaic-browser.html\">NCSA Mosaic</a>, released in 1993, was barely a year old.</p>\n\n<h2>How PizzaNet worked without taking a single payment</h2>\n<p>PizzaNet did not process money. There was no card field, no encryption and no merchant account behind it. The web form collected an order and a phone number, and a person at the Santa Cruz restaurant called the customer back to confirm before anyone touched dough. Payment happened at the door, in cash or on a card, the way it always had.</p>\n<p>The callback was a fraud control as much as a courtesy. An open web form with no identity check is an invitation to send forty pizzas to someone you dislike, and the staff worked that out fast.</p>\n<p>This matters for the record, because the fight over what came first is really a fight about definitions. If placing an order counts, PizzaNet is in the running. If the sale has to complete online, with the payment crossing the network, PizzaNet is not a sale at all. It is an early order form bolted onto an ordinary phone-and-cash transaction. Pizza Hut has never been shy about the claim regardless. Chief marketing officer Carrie Walsh said in a 2014 statement reported by NBC News that the company wanted to celebrate that <strong>\"before consumers could buy books, clothes, music or vacation packages via the internet, they could place an online order for a Pizza Hut pizza.\"</strong></p>\n\n<h2>Why a Sting CD beat the pizza by eleven days</h2>\n<p>On August 11, 1994, the Net Market Company of Nashua, New Hampshire ran a transaction through its online store. Phil Brandenberger, a buyer in Philadelphia, paid $12.48 plus shipping for a compact disc of Sting's album Ten Summoner's Tales, and his card number crossed the network encrypted. The New York Times covered it the next day under the headline Attention Shoppers: Internet Is Open.</p>\n<p>The line that stuck came from Daniel M. Kohn, the 21-year-old chief executive who told the paper: <strong>\"Even if the N.S.A. was listening in, they couldn't get his credit card number.\"</strong> The point was never the CD. The point was that a stranger's card details could travel over a public network without being readable in transit, which is the foundation every online store since has been built on.</p>\n<p>Eleven days later, Pizza Hut and SCO announced PizzaNet. On the ordinary reading, where a first sale means the first time money and goods changed hands through the network, the CD wins on the date and on the mechanism. The pizza is the better story, which is most of why it is the one that stuck. Retail on the web needed the encryption more than it needed the pepperoni.</p>\n\n<h2>Was anything bought or sold online before 1994?</h2>\n<p>Yes, if the definition is loosened, and it has been loosened in two directions.</p>\n<p>The oldest claim is a drug deal. In his 2005 book What the Dormouse Said, John Markoff reported that students at Stanford's artificial intelligence lab used ARPANET accounts in the early 1970s to arrange a sale of a small quantity of marijuana to counterparts at MIT. No money moved over the network. They used it to fix a meeting place, which makes it the first online negotiation rather than the first online sale.</p>\n<p>The second direction is commercial and much less romantic. Shopping over closed, subscription-only networks predates the web by a decade. <a href=\"/posts/what-happened-to-compuserve-online-service.html\">CompuServe</a> ran a shopping mall where subscribers ordered real merchandise from real retailers through a dial-up service that was not the internet. By that standard the web in 1994 did not invent online shopping. It took online shopping out of a walled garden and put it somewhere anyone with a modem and a browser could reach, which is also why 1994 produced the first banner ad ten weeks after the pizza.</p>\n\n<h2>Who owns Pizza Hut today?</h2>\n<p>Pizza Hut has two owners, and neither of them is the company that held it through almost the whole of the chain's online life. Yum! Brands began a strategic review of the brand in November 2025, agreed to sell it in two pieces on June 16, 2026, and finished the job before the autumn.</p>\n<p>Yum China Holdings bought the Pizza Hut brand in mainland China for about $1.2 billion, a deal it reported complete on August 7, 2026 in a filing with the Securities and Exchange Commission. The private equity firm LongRange Capital, founded by Bob Berlin in 2019, bought everything outside mainland China for about $1.5 billion, with a further $75 million payable to Yum! Brands as an earn-out by 2030. That purchase closed on September 1, 2026, and Eduardo Luz runs the business as interim chief executive.</p>\n<p>Add the two together and Pizza Hut sold for $2.7 billion. So the answer people are searching for in 2026 is that Pizza Hut is owned by LongRange Capital outside mainland China and by Yum China Holdings inside it, and that Yum! Brands no longer owns any of it.</p>\n\n<h2>Does PizzaNet still exist, and how is Pizza Hut doing now?</h2>\n<p>PizzaNet is gone. It ran in one city for a pilot period, and the pizza.net form stopped being how anyone ordered a pizza long before most customers had heard of it. What replaced it is the thing PizzaNet was built to test: a national ordering site, then an app, then delivery marketplaces that route orders the restaurant never takes a phone call for.</p>\n<p>The chain that ran the famous 1994 order is shrinking in its home market. Pizza Hut closed 275 restaurants in the United States during 2026 through August 18, all of them franchised locations, according to a franchise disclosure document amended on October 8, 2026 and reported by Fast Company. The same filing projects only 33 new United States franchise openings for the year. Yum! Brands had announced in February 2026 that it planned to close about 250 underperforming American locations in the first half of the year, so the closures ran ahead of the plan.</p>\n<p>Globally the brand is still large, with just under 20,000 restaurants at the end of 2025, and Yum China expects to open more than 800 Pizza Hut locations a year in mainland China in 2027 and 2028. The pattern is the one that shows up again and again in companies that got to the web early, from <a href=\"/posts/why-pets-com-failed-dot-com-bubble.html\">Pets.com</a> onward: being first online buys a line in the history books, not a permanent lead.</p>\n\n<h2>Frequently Asked Questions</h2>\n<h3>What was the first thing sold online?</h3>\n<p>The most commonly cited answer is a compact disc. On August 11, 1994, the Net Market Company sold a copy of Sting's Ten Summoner's Tales to a buyer in Philadelphia for $12.48 plus shipping, which The New York Times reported the next day as the first secure retail transaction on the internet. Pizza Hut's PizzaNet, whose first order was a large pepperoni, mushroom and extra cheese pizza, was announced eleven days later on August 22, 1994.</p>\n<h3>Was the first online purchase really a Pizza Hut pizza?</h3>\n<p>Not by the usual test. Pizza Hut's PizzaNet, launched in Santa Cruz, California in August 1994, collected orders through a web form but took no payment online, and staff phoned each customer to confirm before money changed hands at the door. The Net Market sale of a Sting CD on August 11, 1994 moved the order and the encrypted card number over the network together, which is why it is usually credited first.</p>\n<h3>Who owns Pizza Hut now?</h3>\n<p>Pizza Hut is owned by LongRange Capital, a private equity firm that completed its roughly $1.5 billion purchase of the chain from Yum! Brands on September 1, 2026, with an earn-out of up to $75 million payable to Yum! by 2030. The mainland China business went separately to Yum China Holdings for about $1.2 billion in a transaction completed on August 7, 2026, which put the total price for Pizza Hut at $2.7 billion.</p>",
+      "excerpt": "The first secure web sale was a $12.48 Sting CD on August 11, 1994. PizzaNet came 11 days later, and a 1984 Tesco teleshopping order came first of all.",
+      "body": "<h2>Which claim to the first online sale actually counts?</h2>\n<p>There are at least seven contenders for the first thing sold online, spread across 25 years, and each one wins under a different definition. The table below puts them in date order with the one question that settles most arguments: did the money itself cross the network?</p>\n<table>\n<thead><tr><th>Date</th><th>What changed hands</th><th>Network</th><th>Paid online?</th></tr></thead>\n<tbody>\n<tr><td>1971 to 1974</td><td>A small amount of marijuana, Stanford students to MIT students</td><td>ARPANET</td><td>No, the network only arranged the deal</td></tr>\n<tr><td>1979</td><td>Michael Aldrich's teleshopping demonstration</td><td>Modified TV on a phone line</td><td>No consumer sale yet</td></tr>\n<tr><td>May 1984</td><td>Groceries from Tesco for Jane Snowball, 72, of Gateshead, England</td><td>Videotex over a phone line</td><td>No, paid on delivery</td></tr>\n<tr><td>About July 1994 (the company's own later claim)</td><td>Computer equipment from the Internet Shopping Network</td><td>Internet</td><td>Disputed</td></tr>\n<tr><td>August 11, 1994</td><td>Sting's CD Ten Summoner's Tales, $12.48 plus shipping, from NetMarket</td><td>World Wide Web</td><td>Yes, encrypted card number</td></tr>\n<tr><td>August 22, 1994</td><td>A Pizza Hut pizza through PizzaNet, Santa Cruz, California</td><td>World Wide Web</td><td>No, paid at the door</td></tr>\n<tr><td>April 3, 1995</td><td>Douglas Hofstadter's Fluid Concepts and Creative Analogies, Amazon's first customer order</td><td>World Wide Web</td><td>Yes</td></tr>\n<tr><td>September 1995</td><td>A broken laser pointer, $14.83, on AuctionWeb (later eBay)</td><td>World Wide Web</td><td>No, settled by mail</td></tr>\n</tbody>\n</table>\n<p>Read that way, the strict answer is the Sting CD. It is the earliest well-documented sale where a stranger typed a card number into a web page and the purchase completed over the internet, reported in The New York Times the next morning. So why does Pizza Hut still call its pizza the first online purchase, when the CD came first?</p>\n\n<h2>Why a Sting CD beat the pizza by eleven days</h2>\n<p>NetMarket was four recent graduates working out of a house in Nashua, New Hampshire: Dan Kohn, Roger Lee, Guy H. T. Haskin and Eiji Hirai. On August 11, 1994, Phil Brandenberger, a friend of Kohn's in Philadelphia, bought Sting's Ten Summoner's Tales for $12.48 plus shipping, and his card number crossed the network scrambled by PGP encryption built into a copy of the X Mosaic browser.</p>\n<p>The New York Times ran it the next day under the headline Attention Shoppers: Internet Is Open, and Kohn, then 21, supplied the line that stuck: <strong>\"Even if the N.S.A. was listening in, they couldn't get his credit card number.\"</strong> PGP's author, Phil Zimmermann, called the sale <strong>\"an important step towards the creation of digital cash.\"</strong></p>\n<p>The point was never the CD. It was that card details could travel over a public network without being readable in transit, which every online store since has been built on. PizzaNet, announced eleven days later, did something far less ambitious, and the details of how it worked are where the pizza's claim starts to come apart.</p>\n\n<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/e/ea/NCSA_Mosaic_Browser_Screenshot.png\" alt=\"Screenshot of the NCSA Mosaic web browser for X Window systems showing a web page\"><figcaption>NCSA Mosaic for X, the browser family NetMarket's encrypted Sting sale and Pizza Hut's PizzaNet both relied on in 1994. Screenshot of a later version.</figcaption></figure>\n\n<h2>What did PizzaNet actually sell in August 1994?</h2>\n<p>PizzaNet was a pilot announced by Pizza Hut and The Santa Cruz Operation, the Unix company, on August 22, 1994 at the SCO Forum conference. Customers in the Santa Cruz area opened a web form in Mosaic, picked a size and toppings, typed an address and phone number, and sent it to a central PizzaNet server at Pizza Hut headquarters in Wichita, Kansas, which relayed it by modem to the nearest restaurant.</p>\n<p>The joint press release quoted Jon Payne, Pizza Hut's director of point-of-sale development, promising <strong>\"exciting new opportunities to offer home delivery services to our customers.\"</strong> Pizza Hut's own account says the first order was a large pepperoni, mushroom and extra cheese pizza.</p>\n<p>What PizzaNet never did was take money. There was no card field and no encryption. The release said the restaurant might phone first-time users to verify the order, and payment happened at delivery in cash or by card, exactly as it would have over the phone. Pizza Hut has never let that dent the claim: chief marketing officer Carrie Walsh said in 2014, as NBC News reported, that <strong>\"before consumers could buy books, clothes, music or vacation packages via the internet, they could place an online order for a Pizza Hut pizza.\"</strong></p>\n<p>If a web order with cash on delivery counts as the first online purchase, though, then a grandmother in northern England had beaten both of them by a decade.</p>\n\n<h2>The 72-year-old who shopped by TV remote in 1984</h2>\n<p>In May 1984, Jane Snowball, 72, of Gateshead in northeast England, ordered groceries from her local Tesco using a modified television connected over an ordinary phone line to a transaction-processing computer. The pilot ran in private homes and a sheltered housing development, and the equipment came from the English inventor Michael Aldrich, who had first demonstrated what he called teleshopping in 1979.</p>\n<p>Aldrich's archive quotes a September 1984 trade report that <strong>\"in May this year the videotex system opened for business in a private home\"</strong>. Gateshead Council marked the 25th anniversary of her order at its Civic Centre in May 2009. She paid on delivery, so like PizzaNet it was online ordering rather than online payment, and it ran on a closed system rather than the internet.</p>\n\n<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Michael_Aldrich_2010.JPG/1280px-Michael_Aldrich_2010.JPG\" alt=\"Michael Aldrich, the English inventor of teleshopping, photographed in 2010\"><figcaption>Michael Aldrich in 2010. His 1979 teleshopping system powered the Gateshead pilot where Jane Snowball placed her grocery order in May 1984.</figcaption></figure>\n\n<p>The oldest claim of all is a drug deal. John Markoff reported in his 2005 book What the Dormouse Said that students at Stanford's artificial intelligence lab used ARPANET in the early 1970s to arrange a sale of marijuana to students at MIT. No money moved over the network, which makes it the first online negotiation rather than the first online sale. Closed subscription services such as <a href=\"/posts/what-happened-to-compuserve-online-service.html\">CompuServe</a> also ran shopping malls through the 1980s. Which leaves the obvious follow-up: what did the big names sell first, once the web was open for business?</p>\n\n<h2>What were the first things sold on Amazon and eBay?</h2>\n<p>Amazon's first customer order came on April 3, 1995, months before the site opened to the public: a copy of Douglas Hofstadter's Fluid Concepts and Creative Analogies, bought by John Wainwright, an outside customer who was testing the site. Amazon later named a building on its Seattle campus after him, and the company's rocky early years are told in <a href=\"/posts/how-amazon-survived-dot-com-crash.html\">how Amazon survived the dot-com crash</a>.</p>\n<p>eBay's first sale came that September, when Pierre Omidyar listed a broken laser pointer on his new AuctionWeb site over Labor Day weekend 1995. Bidding started at $1 and it sold for $14.83 to a Canadian buyer, Mark Fraser, who came forward in 2015. The full story is in <a href=\"/posts/ebay-broken-laser-pointer-to-global-marketplace.html\">the broken laser pointer that built eBay</a>.</p>\n<p>NetMarket itself did not stay a four-person startup. CUC International bought it, paid America Online $50 million in 1997 to run NetMarket on AOL's shopping channel, and its later owner Cendant spun it off in 2001 under a company called Trilegiant. Its original website is long gone, which raises the question collectors and the curious ask most often.</p>\n\n<h2>Can you still see PizzaNet or the NetMarket page today?</h2>\n<p>PizzaNet stopped taking orders long ago, but Pizza Hut kept a copy of the page. Pizza Hut brought PizzaNet back online for the 20th anniversary in August 2014, and The History of the Web reported in July 2018 that the page was <strong>\"still up for your viewing (but not ordering)\"</strong>. Search for pizzahut.com/assets/pizzanet in the Wayback Machine if the live copy does not load.</p>\n<p>The original August 22, 1994 press release survives word for word in the Interesting People mailing list archive, and The New York Times still serves its August 12, 1994 story on the Sting sale. NetMarket's own website is a dead link, and no screenshot of the 1994 checkout page is known to be in a public archive.</p>\n<p>The chain behind the famous pizza has changed hands too. Yum! Brands sold Pizza Hut in two pieces in 2026: the mainland China business to Yum China Holdings for about $1.2 billion, completed on August 7, and the rest of the world to the private equity firm LongRange Capital for about $1.5 billion, completed on September 1. Thirty-two years after PizzaNet, the pizza owns the legend and the Sting CD owns the record.</p>\n\n<h2>Frequently Asked Questions</h2>\n<h3>What was the first thing sold online?</h3>\n<p>The first secure online sale on the web was a copy of Sting's CD Ten Summoner's Tales, sold by NetMarket of Nashua, New Hampshire to Phil Brandenberger of Philadelphia on August 11, 1994, for $12.48 plus shipping. His card number was encrypted with PGP, and The New York Times reported the sale the next day. Earlier claims, such as a 1984 grocery order in Gateshead, England, did not take payment over the network.</p>\n<h3>Was the first online purchase really a Pizza Hut pizza?</h3>\n<p>Not by the usual test. Pizza Hut's PizzaNet was announced on August 22, 1994, eleven days after the NetMarket CD sale, and it collected orders through a web form while customers paid the driver in cash or by card at the door. Pizza Hut still calls it the first online purchase because the order, a large pepperoni, mushroom and extra cheese pizza, was placed on the web.</p>\n<h3>What was the first thing ever sold on Amazon?</h3>\n<p>The first book ordered by an Amazon customer was Fluid Concepts and Creative Analogies by Douglas Hofstadter, ordered on April 3, 1995 by John Wainwright while the site was still in testing. Amazon opened to the public later in 1995 and named a building on its Seattle campus after Wainwright.</p>",
       "tags": [
         "Internet Culture",
         "Then vs Now"
@@ -9852,48 +9852,45 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pizza_Hut_Athens_OH_USA.JPG",
       "author": "dana",
       "seo": {
-        "title": "What Was the First Thing Sold Online? PizzaNet vs a Sting CD",
-        "description": "A Sting CD sold for $12.48 plus shipping on August 11, 1994, eleven days before PizzaNet was announced. How PizzaNet took orders without payment, and who won.",
+        "title": "What Was the First Thing Ever Sold Online? Every Contender",
+        "description": "A 72-year-old in Gateshead ordered groceries by TV remote in 1984, a decade before a $12.48 Sting CD. Every claimed first, dated, and the one that counts.",
         "keywords": [
           "first thing sold online",
           "first online purchase",
+          "first thing ever sold on the internet",
           "PizzaNet",
           "was the first thing sold online a pizza",
-          "who owns Pizza Hut now",
-          "first online order Pizza Hut 1994",
-          "first secure online transaction"
+          "first secure online transaction",
+          "first thing sold on Amazon",
+          "Jane Snowball first online shopper"
         ]
       },
       "linkPhrases": [
         "PizzaNet",
         "first online purchase"
       ],
-      "updated": "2026-10-29",
-      "summary": "Pizza Hut's PizzaNet went live in Santa Cruz, California in August 1994 and took a large pepperoni, mushroom and extra cheese pizza as its first order, which is why Pizza Hut still calls it the world's first online purchase. The stronger claim belongs to the Net Market Company, which sold a Sting CD for $12.48 plus shipping on August 11, 1994, in the first secure credit card sale of a physical good. PizzaNet is long gone, and Pizza Hut itself was sold for $2.7 billion in 2026.",
+      "updated": "2026-12-03",
+      "summary": "The first thing sold online with payment made over the internet was a Sting CD: NetMarket sold Ten Summoner's Tales for $12.48 plus shipping on August 11, 1994, with the card number encrypted. Pizza Hut's PizzaNet, announced eleven days later, took web orders but was paid for at the door, and a Gateshead pensioner had ordered groceries by videotex in 1984. Which one counts depends on whether the money has to cross the network.",
       "facts": [
+        {
+          "label": "First secure web sale",
+          "value": "Sting's Ten Summoner's Tales CD, $12.48 plus shipping, NetMarket, August 11, 1994"
+        },
+        {
+          "label": "Launched",
+          "value": "PizzaNet announced August 22, 1994, by Pizza Hut and The Santa Cruz Operation"
+        },
         {
           "label": "First PizzaNet order",
           "value": "A large pepperoni, mushroom and extra cheese pizza, Santa Cruz, California, 1994"
         },
         {
-          "label": "Announced",
-          "value": "August 22, 1994, by Pizza Hut and The Santa Cruz Operation"
-        },
-        {
-          "label": "Earlier claim",
-          "value": "A Sting CD sold by the Net Market Company for $12.48 plus shipping, August 11, 1994"
+          "label": "Earliest home shopper",
+          "value": "Jane Snowball, 72, Gateshead, England, groceries from Tesco by videotex, May 1984"
         },
         {
           "label": "Status today",
-          "value": "PizzaNet is gone; Pizza Hut takes orders through its own site and app"
-        },
-        {
-          "label": "Owner today",
-          "value": "LongRange Capital outside mainland China since September 1, 2026, and Yum China Holdings inside it"
-        },
-        {
-          "label": "Launched",
-          "value": "August 22, 1994, as a pilot in Santa Cruz, California"
+          "value": "PizzaNet takes no orders; Pizza Hut has been owned by LongRange Capital outside mainland China since September 1, 2026"
         }
       ],
       "sources": [
@@ -9902,29 +9899,50 @@
           "url": "https://www.nytimes.com/1994/08/12/business/attention-shoppers-internet-is-open.html"
         },
         {
-          "title": "SCO and Pizza Hut Announce Pilot Program (biz.sco.announce, August 1994)",
-          "url": "https://groups.google.com/g/biz.sco.announce/c/YSc-pXPPOig"
+          "title": "PizzaNet, the killer app: Pizza Hut and SCO press release (Interesting People list, August 22, 1994)",
+          "url": "https://seclists.org/interesting-people/1994/Aug/57"
+        },
+        {
+          "title": "NetMarket (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/NetMarket"
+        },
+        {
+          "title": "Finding Mrs Snowball (The Aldrich Archive)",
+          "url": "https://www.aldricharchive.co.uk/finding-mrs-snowball"
+        },
+        {
+          "title": "PizzaNet (The History of the Web, July 2018)",
+          "url": "https://thehistoryoftheweb.com/postscript/pizzanet/"
         },
         {
           "title": "Pizza Hut Offers Big Discount to Celebrate 20th Anniversary of the World's First Online Purchase (NBC News, 2014)",
           "url": "https://www.nbcnews.com/news/wbna53973791"
         },
         {
+          "title": "The first ecommerce transaction wasn't a Pizza Hut pizza or weed, it was a Sting CD (The Next Web, 2015)",
+          "url": "https://thenextweb.com/news/the-first-ecommerce-transaction-wasnt-a-pizza-hut-pizza-or-weed-it-was-a-sting-cd"
+        },
+        {
+          "title": "What Was the First Thing Sold on the Internet? (Smithsonian Magazine, 2015)",
+          "url": "https://www.smithsonianmag.com/smart-news/what-was-first-thing-sold-internet-180957414/"
+        },
+        {
+          "title": "Fluid Concepts and Creative Analogies (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Fluid_Concepts_and_Creative_Analogies"
+        },
+        {
           "title": "Yum China Completes the Acquisition of Ownership of the Pizza Hut Brand in Mainland China (SEC Form 8-K exhibit, August 2026)",
           "url": "https://www.sec.gov/Archives/edgar/data/0001673358/000119312526339048/yumc-ex99_1.htm"
         },
         {
-          "title": "Pizza Hut store closures update: list of doomed locations grows in 2026 (Fast Company, October 2026)",
-          "url": "https://www.fastcompany.com/91627412/pizza-hut-store-closures-2026-list-doomed-locations-grows"
-        },
-        {
-          "title": "Interesting People list: PizzaNet announcement (August 1994)",
-          "url": "https://seclists.org/interesting-people/1994/Aug/57"
+          "title": "Yum Brands completes sale of Pizza Hut to LongRange Capital (QSR Magazine, September 2026)",
+          "url": "https://www.qsrmagazine.com/news/yum-brands-completes-sale-of-pizza-hut-to-longrange-capital/"
         }
       ],
       "imageAlt": "A Pizza Hut restaurant with the chain's classic red roof and pole sign beside a road in Athens, Ohio",
       "imageCaption": "A red-roof Pizza Hut in Athens, Ohio, photographed in 2009. Pizza Hut took orders over the web through PizzaNet in 1994.",
-      "ctrRewrite": "2026-11-29"
+      "ctrRewrite": "2026-12-03",
+      "upgraded": "2026-12-03"
     },
     {
       "id": "dialup-speed-then-vs-now",
@@ -14278,8 +14296,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cable.modem.arp.500pix.jpg",
       "author": "dana",
       "seo": {
-        "title": "Is Excite@Home Still Around? AT&T Took the Network | 404 Memory Found",
-        "description": "Excite@Home is gone. It filed for Chapter 11 in September 2001 and AT&T took the network for $307 million, about one percent of its $35 billion peak.",
+        "title": "What Happened to Excite@Home and Who Owns Excite Now",
+        "description": "@Home was worth about $35 billion in 1999; AT&T took its network for $307 million in 2001. How 850,000 customers lost service overnight, and where Excite is.",
         "keywords": [
           "Excite@Home",
           "is Excite@Home still around",
@@ -14341,7 +14359,8 @@
         "@Home Network"
       ],
       "imageAlt": "An early cable modem, the kind that connected Excite@Home subscribers to broadband internet",
-      "imageCaption": "An early cable modem. At its peak Excite@Home delivered broadband to 4.1 million subscribers through boxes like this one."
+      "imageCaption": "An early cable modem. At its peak Excite@Home delivered broadband to 4.1 million subscribers through boxes like this one.",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-sega-saturn-console",
@@ -14357,8 +14376,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sega-Saturn-Console-Set-Mk1.png/960px-Sega-Saturn-Console-Set-Mk1.png",
       "author": "marcus",
       "seo": {
-        "title": "Why the Sega Saturn Failed and What It Costs Now | 404 Memory Found",
-        "description": "The Sega Saturn failed after a $399 surprise launch in May 1995 and sold 9.26 million units. A working console costs $180 to $280 in 2026.",
+        "title": "Why the Sega Saturn Failed and What It's Worth Now",
+        "description": "Sega surprise-launched the Saturn at $399 in May 1995, the day Sony priced the PlayStation at $299. The sales math, how it ended, and what one costs today.",
         "keywords": [
           "Sega Saturn",
           "why did the Sega Saturn fail",
@@ -14440,7 +14459,8 @@
       "updated": "2026-11-17",
       "imageAlt": "Sega Saturn console with controller, the Mk1 North American model",
       "imageCaption": "The Sega Saturn Mk1, surprise-launched in North America on May 11, 1995 at $399.",
-      "anniversary": "2026-11-22"
+      "anniversary": "2026-11-22",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-apple-newton",
@@ -14508,8 +14528,8 @@
         "Newton"
       ],
       "seo": {
-        "title": "Why the Apple Newton Failed and What It's Worth Now | 404 Memory Found",
-        "description": "The Apple Newton shipped in August 1993 at $699 and Steve Jobs killed it on February 27, 1998. A complete MessagePad 2100 sold for $541 in 2023.",
+        "title": "Why the Apple Newton Failed and What a MessagePad Is Worth",
+        "description": "Apple's Newton shipped at $699 in August 1993, and a $299 PalmPilot did the job better. Why Jobs killed it in 1998, how to use one now, and auction prices.",
         "keywords": [
           "Apple Newton",
           "why the Apple Newton failed",
@@ -14521,7 +14541,8 @@
           "can you still use an Apple Newton"
         ]
       },
-      "updated": "2026-10-27"
+      "updated": "2026-10-27",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "playstation-2-best-selling-console-ever",
@@ -14536,8 +14557,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/PS2-Versions.jpg/960px-PS2-Versions.jpg",
       "author": "marcus",
       "seo": {
-        "title": "Is the PS2 Still the Best-Selling Console in 2026? | 404 Memory Found",
-        "description": "Yes. The PS2 still leads at 160 million units sold, but the Nintendo Switch reached 155.92 million by mid-2026 and sits 4 million behind.",
+        "title": "PS2 Sales Total: Is It Still the Best-Selling Console?",
+        "description": "Sony confirmed 160 million PS2 consoles sold in November 2024, and the Nintendo Switch is closing in. The race in numbers, plus how to play PS2 games in 2026.",
         "keywords": [
           "PS2",
           "is the PS2 still the best selling console",
@@ -14608,7 +14629,8 @@
         }
       ],
       "imageAlt": "PlayStation 2 console models shown side by side",
-      "imageCaption": "Sony sold the PlayStation 2 in its original form from 2000 and in the slimline redesign from 2004."
+      "imageCaption": "Sony sold the PlayStation 2 in its original form from 2000 and in the slimline redesign from 2004.",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-compuserve-online-service",
@@ -14623,8 +14645,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Packard_Bell_Multimedia_D160.jpg",
       "author": "dana",
       "seo": {
-        "title": "Who Owns CompuServe Now? Yahoo Runs the Portal | 404 Memory Found",
-        "description": "CompuServe survives as a news portal owned by Yahoo. The dial-up service ended in 2009 and the forums closed on December 15, 2017.",
+        "title": "Who Owns CompuServe Now, and What Is Left of It",
+        "description": "CompuServe peaked at 3 million subscribers in April 1995 and gave the world the GIF in 1987. Who owns the name now, and when dial-up and the forums went dark.",
         "keywords": [
           "is compuserve still around",
           "who owns compuserve now",
@@ -14685,7 +14707,8 @@
       ],
       "linkPhrases": [
         "CompuServe"
-      ]
+      ],
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-gateway-2000-cow-box-computer",
@@ -14858,8 +14881,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/IFA_2005_Toshiba_HBS_A_001_HD-DVD_Player_%28Dual-Layer_HD-DVD_30GB%29_and_%28DVD-HD-DVD-Twin-Disc_5GB_15GB%29_%28by_HDTVTotalDOTcom%29.jpg/960px-IFA_2005_Toshiba_HBS_A_001_HD-DVD_Player_%28Dual-Layer_HD-DVD_30GB%29_and_%28DVD-HD-DVD-Twin-Disc_5GB_15GB%29_%28by_HDTVTotalDOTcom%29.jpg",
       "author": "marcus",
       "seo": {
-        "title": "Is HD DVD Still Around? Why It Lost to Blu-ray | 404 Memory Found",
-        "description": "HD DVD is dead: Toshiba quit on February 19, 2008, after Warner Bros. went Blu-ray exclusive. The retreat cost the company about $1.1 billion.",
+        "title": "HD DVD vs Blu-ray: Why Toshiba Lost, and Playing It Now",
+        "description": "Toshiba's HD-A1 launched at $499 in April 2006, and the retreat cost about $1.1 billion. What happened on January 4, 2008, and how to play the discs today.",
         "keywords": [
           "HD DVD",
           "is HD DVD still around",
@@ -14921,7 +14944,8 @@
         "HD DVD"
       ],
       "imageAlt": "The Toshiba HBS-A001 HD DVD player on display at IFA 2005 in Berlin, alongside HD DVD discs",
-      "imageCaption": "The Toshiba HBS-A001 HD DVD player shown at the IFA 2005 trade show in Berlin, an early look at the format Toshiba discontinued in February 2008."
+      "imageCaption": "The Toshiba HBS-A001 HD DVD player shown at the IFA 2005 trade show in Berlin, an early look at the format Toshiba discontinued in February 2008.",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-lotus-1-2-3-spreadsheet",
@@ -14936,8 +14960,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1-2-3_Floppy_Disk_Set.jpg/960px-1-2-3_Floppy_Disk_Set.jpg",
       "author": "theo",
       "seo": {
-        "title": "Is Lotus 1-2-3 Still Around? IBM Killed It in 2013 | 404 Memory Found",
-        "description": "Lotus 1-2-3 is discontinued: IBM stopped selling it on June 11, 2013 and ended support in 2014. It once held 70% of the spreadsheet market.",
+        "title": "Lotus 1-2-3: What Happened and How to Run It Today",
+        "description": "Lotus 1-2-3 sold for $495 in 1983 and held about 70% of the spreadsheet market by 1988. Why Excel won, who owns it now, and how to run the DOS version today.",
         "keywords": [
           "is lotus 1-2-3 still available",
           "who owns lotus 1-2-3",
@@ -15000,7 +15024,8 @@
       "linkPhrases": [
         "Lotus 1-2-3",
         "Lotus"
-      ]
+      ],
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "ipod-wasnt-first-mp3-player-heres-why-it-won",
@@ -15107,8 +15132,8 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Craig_Newmark_in_2006.jpg/960px-Craig_Newmark_in_2006.jpg",
       "author": "dana",
       "seo": {
-        "title": "Is Craigslist Still Around in 2026? Who Owns It Now | 404 Memory Found",
-        "description": "Craigslist is still online in 2026 and still owned by Craig Newmark and Jim Buckmaster, but revenue fell from $1.034 billion to $302 million.",
+        "title": "Who Owns Craigslist Now, and How Much It Still Makes",
+        "description": "Craigslist revenue fell from $1.034 billion in 2018 to $302 million in 2024. Who owns it, why the personals vanished, and why the site still looks like 1996.",
         "keywords": [
           "is craigslist still around",
           "who owns craigslist",
@@ -15169,7 +15194,8 @@
         "Craigslist"
       ],
       "imageAlt": "Craig Newmark, founder of Craigslist, photographed in 2006",
-      "imageCaption": "Craig Newmark, who started Craigslist as an email list in 1995, photographed in 2006."
+      "imageCaption": "Craig Newmark, who started Craigslist as an email list in 1995, photographed in 2006.",
+      "ctrRewrite": "2026-12-03"
     },
     {
       "id": "what-happened-to-nintendo-wii",
