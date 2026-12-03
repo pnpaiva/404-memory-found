@@ -22650,92 +22650,107 @@ A dial-up modem session was an ordinary voice phone call, so the negotiation bet
 
 ---
 
-# What Was the First Thing Sold Online? PizzaNet vs a CD
+# What Was the First Thing Ever Sold Online? Every Contender
 
 URL: https://404memoryfound.com/posts/first-online-purchase-pizza.html
 Author: Dana Reyes (404 Memory Found)
-Published: 2026-03-07  Updated: 2026-10-29
+Published: 2026-03-07  Updated: 2026-12-03
 Topics: Internet Culture, Then vs Now
 
-**Summary:** Pizza Hut's PizzaNet went live in Santa Cruz, California in August 1994 and took a large pepperoni, mushroom and extra cheese pizza as its first order, which is why Pizza Hut still calls it the world's first online purchase. The stronger claim belongs to the Net Market Company, which sold a Sting CD for $12.48 plus shipping on August 11, 1994, in the first secure credit card sale of a physical good. PizzaNet is long gone, and Pizza Hut itself was sold for $2.7 billion in 2026.
+**Summary:** The first thing sold online with payment made over the internet was a Sting CD: NetMarket sold Ten Summoner's Tales for $12.48 plus shipping on August 11, 1994, with the card number encrypted. Pizza Hut's PizzaNet, announced eleven days later, took web orders but was paid for at the door, and a Gateshead pensioner had ordered groceries by videotex in 1984. Which one counts depends on whether the money has to cross the network.
 
 **Key facts:**
+- First secure web sale: Sting's Ten Summoner's Tales CD, $12.48 plus shipping, NetMarket, August 11, 1994
+- Launched: PizzaNet announced August 22, 1994, by Pizza Hut and The Santa Cruz Operation
 - First PizzaNet order: A large pepperoni, mushroom and extra cheese pizza, Santa Cruz, California, 1994
-- Announced: August 22, 1994, by Pizza Hut and The Santa Cruz Operation
-- Earlier claim: A Sting CD sold by the Net Market Company for $12.48 plus shipping, August 11, 1994
-- Status today: PizzaNet is gone; Pizza Hut takes orders through its own site and app
-- Owner today: LongRange Capital outside mainland China since September 1, 2026, and Yum China Holdings inside it
-- Launched: August 22, 1994, as a pilot in Santa Cruz, California
+- Earliest home shopper: Jane Snowball, 72, Gateshead, England, groceries from Tesco by videotex, May 1984
+- Status today: PizzaNet takes no orders; Pizza Hut has been owned by LongRange Capital outside mainland China since September 1, 2026
 
-## What did PizzaNet actually sell in August 1994?
+## Which claim to the first online sale actually counts?
 
-PizzaNet was a pilot run out of a single Pizza Hut franchise in Santa Cruz, California. The software came from The Santa Cruz Operation, the Unix company based in the same town, and the two announced the program at SCO Forum on August 22, 1994 as a pilot that let computer users order pizza delivery from their local Pizza Hut over the internet.
+There are at least seven contenders for the first thing sold online, spread across 25 years, and each one wins under a different definition. The table below puts them in date order with the one question that settles most arguments: did the money itself cross the network?
 
-The form lived at pizza.net. A customer chose a size, checked off toppings, typed an address and a phone number, and submitted it. The order travelled to a Pizza Hut server in Wichita, Kansas running SCO software, and was relayed back to the Santa Cruz restaurant. Pizza Hut's own account of the launch says the first order to arrive that way was a large pepperoni, mushroom and extra cheese pizza.
+DateWhat changed handsNetworkPaid online?
 
-Two details get garbled in the retellings. PizzaNet was a web page, not a dial-up bulletin board, and using it meant having a graphical browser at a time when almost nobody did. NCSA Mosaic (https://404memoryfound.com/posts/what-happened-to-ncsa-mosaic-browser.html), released in 1993, was barely a year old.
+1971 to 1974A small amount of marijuana, Stanford students to MIT studentsARPANETNo, the network only arranged the deal
+1979Michael Aldrich's teleshopping demonstrationModified TV on a phone lineNo consumer sale yet
+May 1984Groceries from Tesco for Jane Snowball, 72, of Gateshead, EnglandVideotex over a phone lineNo, paid on delivery
+About July 1994 (the company's own later claim)Computer equipment from the Internet Shopping NetworkInternetDisputed
+August 11, 1994Sting's CD Ten Summoner's Tales, $12.48 plus shipping, from NetMarketWorld Wide WebYes, encrypted card number
+August 22, 1994A Pizza Hut pizza through PizzaNet, Santa Cruz, CaliforniaWorld Wide WebNo, paid at the door
+April 3, 1995Douglas Hofstadter's Fluid Concepts and Creative Analogies, Amazon's first customer orderWorld Wide WebYes
+September 1995A broken laser pointer, $14.83, on AuctionWeb (later eBay)World Wide WebNo, settled by mail
 
-## How PizzaNet worked without taking a single payment
-
-PizzaNet did not process money. There was no card field, no encryption and no merchant account behind it. The web form collected an order and a phone number, and a person at the Santa Cruz restaurant called the customer back to confirm before anyone touched dough. Payment happened at the door, in cash or on a card, the way it always had.
-
-The callback was a fraud control as much as a courtesy. An open web form with no identity check is an invitation to send forty pizzas to someone you dislike, and the staff worked that out fast.
-
-This matters for the record, because the fight over what came first is really a fight about definitions. If placing an order counts, PizzaNet is in the running. If the sale has to complete online, with the payment crossing the network, PizzaNet is not a sale at all. It is an early order form bolted onto an ordinary phone-and-cash transaction. Pizza Hut has never been shy about the claim regardless. Chief marketing officer Carrie Walsh said in a 2014 statement reported by NBC News that the company wanted to celebrate that "before consumers could buy books, clothes, music or vacation packages via the internet, they could place an online order for a Pizza Hut pizza."
+Read that way, the strict answer is the Sting CD. It is the earliest well-documented sale where a stranger typed a card number into a web page and the purchase completed over the internet, reported in The New York Times the next morning. So why does Pizza Hut still call its pizza the first online purchase, when the CD came first?
 
 ## Why a Sting CD beat the pizza by eleven days
 
-On August 11, 1994, the Net Market Company of Nashua, New Hampshire ran a transaction through its online store. Phil Brandenberger, a buyer in Philadelphia, paid $12.48 plus shipping for a compact disc of Sting's album Ten Summoner's Tales, and his card number crossed the network encrypted. The New York Times covered it the next day under the headline Attention Shoppers: Internet Is Open.
+NetMarket was four recent graduates working out of a house in Nashua, New Hampshire: Dan Kohn, Roger Lee, Guy H. T. Haskin and Eiji Hirai. On August 11, 1994, Phil Brandenberger, a friend of Kohn's in Philadelphia, bought Sting's Ten Summoner's Tales for $12.48 plus shipping, and his card number crossed the network scrambled by PGP encryption built into a copy of the X Mosaic browser.
 
-The line that stuck came from Daniel M. Kohn, the 21-year-old chief executive who told the paper: "Even if the N.S.A. was listening in, they couldn't get his credit card number." The point was never the CD. The point was that a stranger's card details could travel over a public network without being readable in transit, which is the foundation every online store since has been built on.
+The New York Times ran it the next day under the headline Attention Shoppers: Internet Is Open, and Kohn, then 21, supplied the line that stuck: "Even if the N.S.A. was listening in, they couldn't get his credit card number." PGP's author, Phil Zimmermann, called the sale "an important step towards the creation of digital cash."
 
-Eleven days later, Pizza Hut and SCO announced PizzaNet. On the ordinary reading, where a first sale means the first time money and goods changed hands through the network, the CD wins on the date and on the mechanism. The pizza is the better story, which is most of why it is the one that stuck. Retail on the web needed the encryption more than it needed the pepperoni.
+The point was never the CD. It was that card details could travel over a public network without being readable in transit, which every online store since has been built on. PizzaNet, announced eleven days later, did something far less ambitious, and the details of how it worked are where the pizza's claim starts to come apart.
 
-## Was anything bought or sold online before 1994?
+## What did PizzaNet actually sell in August 1994?
 
-Yes, if the definition is loosened, and it has been loosened in two directions.
+PizzaNet was a pilot announced by Pizza Hut and The Santa Cruz Operation, the Unix company, on August 22, 1994 at the SCO Forum conference. Customers in the Santa Cruz area opened a web form in Mosaic, picked a size and toppings, typed an address and phone number, and sent it to a central PizzaNet server at Pizza Hut headquarters in Wichita, Kansas, which relayed it by modem to the nearest restaurant.
 
-The oldest claim is a drug deal. In his 2005 book What the Dormouse Said, John Markoff reported that students at Stanford's artificial intelligence lab used ARPANET accounts in the early 1970s to arrange a sale of a small quantity of marijuana to counterparts at MIT. No money moved over the network. They used it to fix a meeting place, which makes it the first online negotiation rather than the first online sale.
+The joint press release quoted Jon Payne, Pizza Hut's director of point-of-sale development, promising "exciting new opportunities to offer home delivery services to our customers." Pizza Hut's own account says the first order was a large pepperoni, mushroom and extra cheese pizza.
 
-The second direction is commercial and much less romantic. Shopping over closed, subscription-only networks predates the web by a decade. CompuServe (https://404memoryfound.com/posts/what-happened-to-compuserve-online-service.html) ran a shopping mall where subscribers ordered real merchandise from real retailers through a dial-up service that was not the internet. By that standard the web in 1994 did not invent online shopping. It took online shopping out of a walled garden and put it somewhere anyone with a modem and a browser could reach, which is also why 1994 produced the first banner ad (https://404memoryfound.com/posts/first-banner-ad-hotwired-1994-history.html) ten weeks after the pizza.
+What PizzaNet never did was take money. There was no card field and no encryption. The release said the restaurant might phone first-time users to verify the order, and payment happened at delivery in cash or by card, exactly as it would have over the phone. Pizza Hut has never let that dent the claim: chief marketing officer Carrie Walsh said in 2014, as NBC News reported, that "before consumers could buy books, clothes, music or vacation packages via the internet, they could place an online order for a Pizza Hut pizza."
 
-## Who owns Pizza Hut today?
+If a web order with cash on delivery counts as the first online purchase, though, then a grandmother in northern England had beaten both of them by a decade.
 
-Pizza Hut has two owners, and neither of them is the company that held it through almost the whole of the chain's online life. Yum! Brands began a strategic review of the brand in November 2025, agreed to sell it in two pieces on June 16, 2026, and finished the job before the autumn.
+## The 72-year-old who shopped by TV remote in 1984
 
-Yum China Holdings bought the Pizza Hut brand in mainland China for about $1.2 billion, a deal it reported complete on August 7, 2026 in a filing with the Securities and Exchange Commission. The private equity firm LongRange Capital, founded by Bob Berlin in 2019, bought everything outside mainland China for about $1.5 billion, with a further $75 million payable to Yum! Brands as an earn-out by 2030. That purchase closed on September 1, 2026, and Eduardo Luz runs the business as interim chief executive.
+In May 1984, Jane Snowball, 72, of Gateshead in northeast England, ordered groceries from her local Tesco using a modified television connected over an ordinary phone line to a transaction-processing computer. The pilot ran in private homes and a sheltered housing development, and the equipment came from the English inventor Michael Aldrich, who had first demonstrated what he called teleshopping in 1979.
 
-Add the two together and Pizza Hut sold for $2.7 billion. So the answer people are searching for in 2026 is that Pizza Hut is owned by LongRange Capital outside mainland China and by Yum China Holdings inside it, and that Yum! Brands no longer owns any of it.
+Aldrich's archive quotes a September 1984 trade report that "in May this year the videotex system opened for business in a private home". Gateshead Council marked the 25th anniversary of her order at its Civic Centre in May 2009. She paid on delivery, so like PizzaNet it was online ordering rather than online payment, and it ran on a closed system rather than the internet.
 
-## Does PizzaNet still exist, and how is Pizza Hut doing now?
+The oldest claim of all is a drug deal. John Markoff reported in his 2005 book What the Dormouse Said that students at Stanford's artificial intelligence lab used ARPANET in the early 1970s to arrange a sale of marijuana to students at MIT. No money moved over the network, which makes it the first online negotiation rather than the first online sale. Closed subscription services such as CompuServe (https://404memoryfound.com/posts/what-happened-to-compuserve-online-service.html) also ran shopping malls through the 1980s. Which leaves the obvious follow-up: what did the big names sell first, once the web was open for business?
 
-PizzaNet is gone. It ran in one city for a pilot period, and the pizza.net form stopped being how anyone ordered a pizza long before most customers had heard of it. What replaced it is the thing PizzaNet was built to test: a national ordering site, then an app, then delivery marketplaces that route orders the restaurant never takes a phone call for.
+## What were the first things sold on Amazon and eBay?
 
-The chain that ran the famous 1994 order is shrinking in its home market. Pizza Hut closed 275 restaurants in the United States during 2026 through August 18, all of them franchised locations, according to a franchise disclosure document amended on October 8, 2026 and reported by Fast Company. The same filing projects only 33 new United States franchise openings for the year. Yum! Brands had announced in February 2026 that it planned to close about 250 underperforming American locations in the first half of the year, so the closures ran ahead of the plan.
+Amazon's first customer order came on April 3, 1995, months before the site opened to the public: a copy of Douglas Hofstadter's Fluid Concepts and Creative Analogies, bought by John Wainwright, an outside customer who was testing the site. Amazon later named a building on its Seattle campus after him, and the company's rocky early years are told in how Amazon survived the dot-com crash (https://404memoryfound.com/posts/how-amazon-survived-dot-com-crash.html).
 
-Globally the brand is still large, with just under 20,000 restaurants at the end of 2025, and Yum China expects to open more than 800 Pizza Hut locations a year in mainland China in 2027 and 2028. The pattern is the one that shows up again and again in companies that got to the web early, from Pets.com (https://404memoryfound.com/posts/why-pets-com-failed-dot-com-bubble.html) onward: being first online buys a line in the history books, not a permanent lead.
+eBay's first sale came that September, when Pierre Omidyar listed a broken laser pointer on his new AuctionWeb site over Labor Day weekend 1995. Bidding started at $1 and it sold for $14.83 to a Canadian buyer, Mark Fraser, who came forward in 2015. The full story is in the broken laser pointer that built eBay (https://404memoryfound.com/posts/ebay-broken-laser-pointer-to-global-marketplace.html).
+
+NetMarket itself did not stay a four-person startup. CUC International bought it, paid America Online $50 million in 1997 to run NetMarket on AOL (https://404memoryfound.com/posts/does-aol-still-exist-today.html)'s shopping channel, and its later owner Cendant spun it off in 2001 under a company called Trilegiant. Its original website is long gone, which raises the question collectors and the curious ask most often.
+
+## Can you still see PizzaNet or the NetMarket page today?
+
+PizzaNet stopped taking orders long ago, but Pizza Hut kept a copy of the page. Pizza Hut brought PizzaNet back online for the 20th anniversary in August 2014, and The History of the Web reported in July 2018 that the page was "still up for your viewing (but not ordering)". Search for pizzahut.com/assets/pizzanet in the Wayback Machine if the live copy does not load.
+
+The original August 22, 1994 press release survives word for word in the Interesting People mailing list archive, and The New York Times still serves its August 12, 1994 story on the Sting sale. NetMarket's own website is a dead link, and no screenshot of the 1994 checkout page is known to be in a public archive.
+
+The chain behind the famous pizza has changed hands too. Yum! Brands sold Pizza Hut in two pieces in 2026: the mainland China business to Yum China Holdings for about $1.2 billion, completed on August 7, and the rest of the world to the private equity firm LongRange Capital for about $1.5 billion, completed on September 1. Thirty-two years after PizzaNet, the pizza owns the legend and the Sting CD owns the record.
 
 ## Frequently Asked Questions
 
 ### What was the first thing sold online?
 
-The most commonly cited answer is a compact disc. On August 11, 1994, the Net Market Company sold a copy of Sting's Ten Summoner's Tales to a buyer in Philadelphia for $12.48 plus shipping, which The New York Times reported the next day as the first secure retail transaction on the internet. Pizza Hut's PizzaNet, whose first order was a large pepperoni, mushroom and extra cheese pizza, was announced eleven days later on August 22, 1994.
+The first secure online sale on the web was a copy of Sting's CD Ten Summoner's Tales, sold by NetMarket of Nashua, New Hampshire to Phil Brandenberger of Philadelphia on August 11, 1994, for $12.48 plus shipping. His card number was encrypted with PGP, and The New York Times reported the sale the next day. Earlier claims, such as a 1984 grocery order in Gateshead, England, did not take payment over the network.
 
 ### Was the first online purchase really a Pizza Hut pizza?
 
-Not by the usual test. Pizza Hut's PizzaNet, launched in Santa Cruz, California in August 1994, collected orders through a web form but took no payment online, and staff phoned each customer to confirm before money changed hands at the door. The Net Market sale of a Sting CD on August 11, 1994 moved the order and the encrypted card number over the network together, which is why it is usually credited first.
+Not by the usual test. Pizza Hut's PizzaNet was announced on August 22, 1994, eleven days after the NetMarket CD sale, and it collected orders through a web form while customers paid the driver in cash or by card at the door. Pizza Hut still calls it the first online purchase because the order, a large pepperoni, mushroom and extra cheese pizza, was placed on the web.
 
-### Who owns Pizza Hut now?
+### What was the first thing ever sold on Amazon?
 
-Pizza Hut is owned by LongRange Capital, a private equity firm that completed its roughly $1.5 billion purchase of the chain from Yum! Brands on September 1, 2026, with an earn-out of up to $75 million payable to Yum! by 2030. The mainland China business went separately to Yum China Holdings for about $1.2 billion in a transaction completed on August 7, 2026, which put the total price for Pizza Hut at $2.7 billion.
+The first book ordered by an Amazon customer was Fluid Concepts and Creative Analogies by Douglas Hofstadter, ordered on April 3, 1995 by John Wainwright while the site was still in testing. Amazon opened to the public later in 1995 and named a building on its Seattle campus after Wainwright.
 
 **Sources:**
 - Attention Shoppers: Internet Is Open (The New York Times, August 12, 1994): https://www.nytimes.com/1994/08/12/business/attention-shoppers-internet-is-open.html
-- SCO and Pizza Hut Announce Pilot Program (biz.sco.announce, August 1994): https://groups.google.com/g/biz.sco.announce/c/YSc-pXPPOig
+- PizzaNet, the killer app: Pizza Hut and SCO press release (Interesting People list, August 22, 1994): https://seclists.org/interesting-people/1994/Aug/57
+- NetMarket (Wikipedia): https://en.wikipedia.org/wiki/NetMarket
+- Finding Mrs Snowball (The Aldrich Archive): https://www.aldricharchive.co.uk/finding-mrs-snowball
+- PizzaNet (The History of the Web, July 2018): https://thehistoryoftheweb.com/postscript/pizzanet/
 - Pizza Hut Offers Big Discount to Celebrate 20th Anniversary of the World's First Online Purchase (NBC News, 2014): https://www.nbcnews.com/news/wbna53973791
+- The first ecommerce transaction wasn't a Pizza Hut pizza or weed, it was a Sting CD (The Next Web, 2015): https://thenextweb.com/news/the-first-ecommerce-transaction-wasnt-a-pizza-hut-pizza-or-weed-it-was-a-sting-cd
+- What Was the First Thing Sold on the Internet? (Smithsonian Magazine, 2015): https://www.smithsonianmag.com/smart-news/what-was-first-thing-sold-internet-180957414/
+- Fluid Concepts and Creative Analogies (Wikipedia): https://en.wikipedia.org/wiki/Fluid_Concepts_and_Creative_Analogies
 - Yum China Completes the Acquisition of Ownership of the Pizza Hut Brand in Mainland China (SEC Form 8-K exhibit, August 2026): https://www.sec.gov/Archives/edgar/data/0001673358/000119312526339048/yumc-ex99_1.htm
-- Pizza Hut store closures update: list of doomed locations grows in 2026 (Fast Company, October 2026): https://www.fastcompany.com/91627412/pizza-hut-store-closures-2026-list-doomed-locations-grows
-- Interesting People list: PizzaNet announcement (August 1994): https://seclists.org/interesting-people/1994/Aug/57
+- Yum Brands completes sale of Pizza Hut to LongRange Capital (QSR Magazine, September 2026): https://www.qsrmagazine.com/news/yum-brands-completes-sale-of-pizza-hut-to-longrange-capital/
 
 ---
 

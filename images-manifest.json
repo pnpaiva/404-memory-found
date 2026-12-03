@@ -1552,6 +1552,16 @@
   "thumb": "/img/thumb/nintendo-famicom-console-set-fl-a5974e.png",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Michael_Aldrich_2010.JPG/1280px-Michael_Aldrich_2010.JPG": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Michael_Aldrich_2010.JPG",
+  "ext": "jpg",
+  "file": "/img/michael-aldrich-2010-a69c44.jpg",
+  "height": 960,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/michael-aldrich-2010-a69c44.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/OAK_Butterfly_Butt.jpg/960px-OAK_Butterfly_Butt.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:OAK_Butterfly_Butt.jpg",
   "ext": "jpg",
