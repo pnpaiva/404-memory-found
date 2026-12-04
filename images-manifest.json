@@ -1754,6 +1754,16 @@
   "thumb": "/img/thumb/nasdaq-stock-market-display-06f4ed.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Webkinz_kids_by_David_Shankbone_2.jpg/1280px-Webkinz_kids_by_David_Shankbone_2.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Webkinz_kids_by_David_Shankbone_2.jpg",
+  "ext": "jpg",
+  "file": "/img/webkinz-kids-by-david-shankbone-2-b5e8b5.jpg",
+  "height": 1366,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/webkinz-kids-by-david-shankbone-2-b5e8b5.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Retro_CRT_Television.jpg/960px-Retro_CRT_Television.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Retro_CRT_Television.jpg",
   "ext": "jpg",
@@ -2545,6 +2555,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/sega-genesis-mk2-motherboard-01-5948e7.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Webkinz_kids_by_David_Shankbone.jpg/1280px-Webkinz_kids_by_David_Shankbone.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Webkinz_kids_by_David_Shankbone.jpg",
+  "ext": "jpg",
+  "file": "/img/webkinz-kids-by-david-shankbone-14853f.jpg",
+  "height": 1707,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/webkinz-kids-by-david-shankbone-14853f.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/IMac_Bondi_Blue.jpg/960px-IMac_Bondi_Blue.jpg": {
