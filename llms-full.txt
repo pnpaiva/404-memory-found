@@ -15945,14 +15945,14 @@ Yes. Under NetDragon's ownership, Neopets announced a blockchain metaverse proje
 
 URL: https://404memoryfound.com/posts/how-doom-changed-pc-gaming-internet.html
 Author: Marcus Vale (404 Memory Found)
-Published: 2026-04-05  Updated: 2026-09-20
+Published: 2026-04-05  Updated: 2026-12-05
 Topics: Gaming, Software & Apps
 
-**Summary:** Doom still exists, and Microsoft owns it: the company finalized its purchase of ZeniMax Media, the parent of Bethesda Softworks and id Software, on March 9, 2021. id Software released Doom: The Dark Ages on May 15, 2025, and the 1993 original is sold as Doom + Doom II for $9.99 on PC, PlayStation, Xbox and Nintendo Switch. The shareware release of December 10, 1993 crashed university networks and brought in about $100,000 a day.
+**Summary:** Doom still exists, and Microsoft owns it: the company finalized its purchase of ZeniMax Media, the parent of Bethesda Softworks and id Software, on March 9, 2021. id Software released Doom: The Dark Ages on May 15, 2025, and the 1993 original is sold as Doom + Doom II for $9.99 on PC, PlayStation, Xbox and Nintendo Switch. The shareware release of December 10, 1993, which turns 33 on December 10, 2026, crashed university networks and brought in about $100,000 a day.
 
 **Key facts:**
 - Released: December 10, 1993, by id Software, as shareware
-- Status today: Active series; Doom: The Dark Ages shipped May 15, 2025
+- Status today: Active series; Revelations expansion out July 7, 2026, next id game in development
 - Owner today: Microsoft, through ZeniMax Media and id Software
 - Price today: $9.99 for Doom + Doom II, released August 8, 2024
 - Price in 1993: $40 by mail for episodes two and three
@@ -15967,15 +15967,23 @@ The cause was technical rather than moral. The first release of Doom used broadc
 
 The registered version, with all three episodes, went out by mail order from the same week. The free first episode kept spreading on its own, through bulletin board systems, university file servers and floppy disks passed hand to hand.
 
+## How old is Doom in 2026?
+
+Doom turns 33 on December 10, 2026; id Software released the shareware first episode on December 10, 1993. The birthday lands at the end of a busy year for the series: id Software released Doom: The Dark Ages | Revelations, a story expansion, on July 7, 2026 for PC, Xbox and PlayStation 5, alongside a free Ripatorium 3.0 update for every player.
+
+The same month, Microsoft's Xbox layoffs reached id Software. On November 12, 2026, Xbox chief executive Asha Sharma said the studio is already working on its next game, built by its teams in Texas and Frankfurt with Hugo Martin returning as director. id Software has not said whether it is another Doom, only that "it'll be some time" before it shares more.
+
+Every game in that line traces back to a 1993 engine that did things nothing else on a desktop could.
+
 ## What could the Doom engine do that Wolfenstein 3D could not?
 
-Wolfenstein 3D, id Software's previous shooter, drew a world of flat floors, uniform ceiling heights and walls that met at right angles. It read as a maze because it was one.
+Wolfenstein 3D, id Software's previous shooter, drew flat floors, uniform ceiling heights and walls that met at right angles. Doom broke all three limits: rooms sat at different heights with stairs and lifts between them, floors and ceilings carried textures, and light levels changed from room to room and could flicker.
 
-Doom broke all three limits. Rooms could sit at different heights, with stairs and lifts between them. Floors and ceilings carried textures instead of staying blank. Light levels changed from room to room and could flicker, which is most of the reason the game frightens people rather than just occupying them.
+John Carmack got there with binary space partitioning, which chops a level into a tree of sub-spaces so the renderer only draws what the player can see. The levels are a two-dimensional map carrying height information, which is why the original engine cannot put one room directly above another, and why the game ran at speed on an ordinary office PC with no graphics acceleration at all.
 
-John Carmack got there with binary space partitioning, a technique that chops a level into a tree of sub-spaces so the renderer only draws what the player can actually see. The levels are not true three-dimensional geometry. They are a two-dimensional map carrying height information, which is why the original engine cannot put one room directly above another.
+Two later decisions made the engine outlive its hardware. Game content lived in separate data files called WADs, so anyone could build new levels without touching the code, and id Software released the source code, later relicensed under the GNU General Public License. Doom has since been rebuilt for graphing calculators, cash machines, office printers, car dashboards and a digital pregnancy test, although that last project kept only the test's plastic shell.
 
-The payoff was a game that ran at speed on an ordinary office PC of the period, with no graphics acceleration of any kind in the machine. Nothing else on a desktop moved like that, and the gap between Doom and everything around it on the shelf was obvious within about ten seconds of play.
+Volunteer mappers have shipped WADs since the mid-1990s, and the official 2024 re-release downloads community add-ons from inside the game. None of it would have happened if the free first episode had not spread so far, which leaves the question of how id Software made money giving it away.
 
 ## How did a free game make $100,000 a day?
 
@@ -15996,16 +16004,6 @@ That mode is why the campus notices exist at all. The Carnegie Mellon Computing 
 Off campus, deathmatch got people hauling desktop towers and CRT monitors into basements, offices and garages and taping network cable across the carpet. LAN parties (https://404memoryfound.com/posts/golden-age-of-lan-parties.html) existed in a small way before 1993. Doom is what turned them into a weekend habit with a packing list.
 
 The line from there to modern competitive shooters is short. id Software's Quake (https://404memoryfound.com/posts/what-happened-to-quake-online-fps.html) took the same idea from the local network onto the internet, the Half-Life mod scene turned it into Counter-Strike (https://404memoryfound.com/posts/what-happened-to-counter-strike-half-life-mod.html), and the scoring language Romero coined is still the one every shooter uses.
-
-## Why does Doom still turn up on printers and pregnancy tests?
-
-Two decisions made Doom outlive its hardware. The first was keeping the game's content in separate data files called WADs, so anyone could build new levels, textures and monsters without touching the engine. The second was releasing the engine's source code, which id Software later relicensed under the GNU General Public License.
-
-Once the code was public and the licence permissive, porting it became a hobby with no ceiling. Doom has been rebuilt for graphing calculators, cash machines, digital cameras, office printers, car dashboards and a digital pregnancy test, although that last project swapped out the test's processor and screen and kept only the plastic shell.
-
-The level scene never stopped either. Volunteer mappers have been shipping WADs continuously since the mid-1990s, and the official 2024 re-release ships with a browser that downloads community add-ons from inside the game, which is an unusual thing for a publisher to bless.
-
-The joke now runs the other way. A new processor is not properly launched until somebody has made Doom run on it, and that test says more about the engine's size and portability than any benchmark does.
 
 ## Is Doom still being made in 2026?
 
@@ -16037,6 +16035,9 @@ Doom brought in roughly $100,000 a day in shareware registrations in the weeks a
 - GOG, Release: DOOM + DOOM II: https://www.gog.com/en/news/release_doom_doom_ii
 - DoomWiki.org, Sales (PC Data figures and shareware revenue): https://doomwiki.org/wiki/Sales
 - DoomWiki.org, Doom in workplaces (the 1993 campus and office notices): https://doomwiki.org/wiki/Doom_in_workplaces
+- Shacknews, Doom: The Dark Ages Revelations DLC gets July release date (June 2026): https://www.shacknews.com/article/149510/doom-dark-ages-revelations
+- Beebom, DOOM developer id Software has a new game in the works after Xbox layoffs (November 2026): https://beebom.com/doom-developer-id-software-confirms-new-game-after-xbox-layoffs/
+- NoobFeed, id Software confirms its next game is in development (November 2026): https://www.noobfeed.com/news/id-software-doom-development
 
 ---
 
