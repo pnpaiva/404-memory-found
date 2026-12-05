@@ -14288,37 +14288,61 @@ Discord took most of IRC's casual and gaming users after arriving in the mid-201
 
 ---
 
-# Is There a New Tony Hawk Game? The Series in 2026
+# Is There a New Tony Hawk Game? What Hawk Says Comes Next
 
 URL: https://404memoryfound.com/posts/what-happened-to-tony-hawks-pro-skater.html
 Author: Marcus Vale (404 Memory Found)
-Published: 2026-04-09  Updated: 2026-10-01
+Published: 2026-04-09  Updated: 2026-12-05
 Topics: Gaming, Business Blunders
 
-**Summary:** No new Tony Hawk game has been announced as of October 2026. The newest release is Tony Hawk's Pro Skater 3 + 4, the Iron Galaxy remake that shipped on July 11, 2025 to positive reviews at $49.99. Activision still owns the series, and Microsoft has owned Activision since its $68.7 billion purchase closed on October 13, 2023.
+**Summary:** No new Tony Hawk game has been announced as of December 2026. The newest release is still Tony Hawk's Pro Skater 3 + 4, the Iron Galaxy remake that shipped on July 11, 2025 at $49.99, and in July 2026 Tony Hawk named Underground as the next game he would like remastered. Activision owns the series, and Microsoft has owned Activision since October 13, 2023.
 
 **Key facts:**
 - Launched: 1999, built by Neversoft for Activision
 - Latest game: Tony Hawk's Pro Skater 3 + 4, July 11, 2025, by Iron Galaxy
 - Owner today: Activision, owned by Microsoft since October 13, 2023
-- Price today: $49.99 for the Pro Skater 3 + 4 standard edition (2025)
-- Status in 2026: No new game announced; Iron Galaxy cut up to 90 jobs in April 2026
+- Where to play now: 3 + 4 on Game Pass and as a PS Plus monthly game until January 4, 2027
+- Status in 2026: No new game announced; Hawk says an Underground remaster is up to Activision
+
+## Is a new Tony Hawk game in development in 2026?
+
+Nothing has been announced. As of December 2026 the newest game in the series is still Tony Hawk's Pro Skater 3 + 4 from July 11, 2025, and Activision has not named a successor or given a release window.
+
+Hawk himself is the only steady source of signals, and he chooses his words carefully. Asked about more games in a July 2026 interview with Heavy, he said, "I don't have an answer for you on that, but I am open to to ideas." He went further on what should come next: "I think the next game that would be in line for a remaster would be Underground," adding that the decision is "in their court," meaning Activision's.
+
+That fits what he said a year earlier, when he told Screen Rant he would campaign for a remaster of Tony Hawk's Underground, the 2003 entry, while no talks had taken place. NME has since reported that an Underground remake is unlikely for now, because layoffs at Iron Galaxy reached the team that built 3 + 4.
+
+Those layoffs are the clearest signal in either direction. GameSpot reported that Iron Galaxy cut staff in April 2026 in a round that could reach 90 people, after 66 cuts in early 2025, with the studio saying it was "impossible for us to sustain the team size that we've carried this past year." With no new game on the calendar, the practical question for most fans is which of the old ones they can still play.
+
+## Where can you play every Tony Hawk game today?
+
+Only the two remakes are sold new. Everything older survives on original discs and cartridges, in one delisted digital release, or through a fan project. Here is what works as of December 2026.
+
+GameWhere it plays nowCatch
+
+Pro Skater 3 + 4 (2025)PS5, PS4, Xbox Series X|S, Xbox One, Switch, Switch 2, Windows; Game Pass; PS Plus monthly game December 1, 2026 to January 4, 2027Launched at $49.99; the Digital Deluxe Edition lists at $69.99 (December 2026)
+Pro Skater 1 + 2 (2020)PS4, PS5, Xbox One, Xbox Series X|S, Switch (since June 25, 2021), Windows (Steam since October 3, 2023)A planned July 2026 Game Pass arrival was pulled over licensing
+Pro Skater HD (2012)Only on accounts that bought it on Xbox 360, PS3 or SteamDelisted from Steam and other digital stores on July 17, 2017
+Underground 2 for PC (2004) with THUG ProWindows, through a free fan mod first released on August 10, 2013Unofficial; needs an installed copy of Underground 2
+Pro Skater 1 to 4, Underground and the rest (1999 to 2015)Original PlayStation, Nintendo 64 (https://404memoryfound.com/posts/nintendo-64-value-used-prices.html), Dreamcast, PS2, GameCube (https://404memoryfound.com/posts/why-nintendo-gamecube-lost-console-war.html), Xbox and later consolesNo digital re-release of the original versions
+
+The cheapest legal route this month is PlayStation Plus: all three tiers can claim Pro Skater 3 + 4 until January 4, 2027, Beebom reported when Sony announced the lineup on November 25, 2026. THUG Pro, which Wikipedia describes as a free total conversion of Underground 2, last updated in October 2023 and bundles levels from across the Neversoft era. To see why those Neversoft levels still matter, start with the studio that built them.
 
 ## Who made the 1999 original, and what became of Neversoft?
 
 Neversoft built it. The California studio had never shipped a sports game when Activision handed it a skateboarding license, and the result reached American stores in 1999 on Sony's PlayStation.
 
-The design was simple enough to explain in one sentence: a two minute clock, a list of goals, and a trick system loose enough that a first timer could chain a combo by accident. The soundtrack, heavy on punk and hip hop, did the rest. Ports followed to the Nintendo 64 (https://404memoryfound.com/posts/nintendo-64-value-used-prices.html), the Game Boy (https://404memoryfound.com/posts/what-happened-to-game-boy-nintendo-handheld.html) Color and Sega's Dreamcast (https://404memoryfound.com/posts/why-sega-stopped-making-consoles-dreamcast.html).
+The design was simple enough to explain in one sentence: a two minute clock, a list of goals, and a trick system loose enough that a first timer could chain a combo by accident. The soundtrack, heavy on punk and hip hop, did the rest. Ports followed to the Nintendo 64, the Game Boy (https://404memoryfound.com/posts/what-happened-to-game-boy-nintendo-handheld.html) Color and Sega's Dreamcast (https://404memoryfound.com/posts/why-sega-stopped-making-consoles-dreamcast.html).
 
-Neversoft made the series its own for a decade, then moved to Guitar Hero and Call of Duty support work. Engadget reported that the studio merged into Infinity Ward and became defunct on July 10, 2014, with studio head Joel Jewett and studio director Scott Pease leaving the industry after 20 years.
+Neversoft made the series its own for a decade, then moved to Guitar Hero and Call of Duty support work. Engadget reported that the studio merged into Infinity Ward and became defunct on July 10, 2014, with studio head Joel Jewett and studio director Scott Pease leaving the industry after 20 years. Long before that, the man whose name was on the box had made one decision that paid him for all of it.
 
-## How much did Tony Hawk make from the Activision deal?
+## The $500,000 buyout Tony Hawk turned down in 1999
 
 Before the first game shipped, Activision offered Hawk a one time buyout of his future royalties worth $500,000. He turned it down and took a cut of every copy instead. CNBC reported in February 2025 that he called that choice "the best financial decision of my life."
 
 The licensing agreement ran 16 years, from 1999 to 2015, and CNBC put the series at more than $1.4 billion in sales.
 
-Activision's own filings show the scale early. In its quarterly report for the period ended June 30, 2007, the company told investors it had released eight titles in the Tony Hawk franchise with cumulative net revenues of $1.2 billion, a figure that included Tony Hawk's Project 8 and Tony Hawk's Downhill Jam. Those two shipped in the same holiday quarter, which was the pace the series kept for most of a decade.
+Activision's own filings show the scale early. In its quarterly report for the period ended June 30, 2007, the company told investors it had released eight titles in the Tony Hawk franchise with cumulative net revenues of $1.2 billion, a figure that included Tony Hawk's Project 8 and Tony Hawk's Downhill Jam. That pace, a new game almost every holiday, is also what wore the series out by its last licensed year.
 
 ## How bad was Tony Hawk's Pro Skater 5 in 2015?
 
@@ -14326,47 +14350,39 @@ Bad enough to end the run. Tony Hawk's Pro Skater 5 arrived on September 29, 201
 
 The complaints were consistent: bugs, broken controls, flat visuals and missing design. Giant Bomb and GameSpot both scored it 3 out of 10. Much of the content shipped in a day one patch, which is how a skateboarding game about precision ended up remembered for skaters falling through the floor.
 
-After that the license lapsed and the series went quiet for five years. By the time the PlayStation 2 (https://404memoryfound.com/posts/playstation-2-best-selling-console-ever.html) generation ended, the audience that had bought a Tony Hawk game almost every holiday had already moved on, and the later entries had drifted toward open worlds, story modes and a plastic skateboard peripheral.
+After that the license lapsed and the series went quiet for five years. By the time the PlayStation 2 (https://404memoryfound.com/posts/playstation-2-best-selling-console-ever.html) generation ended, the audience that had bought a Tony Hawk game almost every holiday had already moved on, and the later entries had drifted toward open worlds, story modes and a plastic skateboard peripheral. The comeback, when it came, went back to the 1999 formula instead.
 
 ## Did the 1 + 2 and 3 + 4 remakes work?
 
-Yes, both times, and neither studio got to stay on the series. Tony Hawk's Pro Skater 1 + 2, rebuilt by Vicarious Visions, arrived on September 4, 2020, and Game Informer (https://404memoryfound.com/posts/who-owns-game-informer-now.html) reported inside two weeks that it had passed one million copies sold through, the fastest the franchise had ever reached that mark.
+Yes, both times, and neither studio got to stay on the series. Tony Hawk's Pro Skater 1 + 2, rebuilt by Vicarious Visions, arrived on September 4, 2020, and Game Informer (https://404memoryfound.com/posts/who-owns-game-informer-now.html) reported inside two weeks that it had passed one million copies sold through, the fastest the franchise had ever reached that mark. It reached Steam on October 3, 2023, after three years on the Epic Games Store, PC Gamer reported.
 
 Vicarious Visions did not make another one. NME reported that Activision moved the Albany, New York studio under Blizzard in January 2021 and completed the merger on April 12, 2022, after which the name was retired and the office became Blizzard Albany.
 
-The follow up went to Iron Galaxy, which shipped Tony Hawk's Pro Skater 3 + 4 on July 11, 2025 at $49.99 for the standard edition, across PlayStation, Xbox, Windows and both Switch models, and on Game Pass the same day. Reviews were positive. Design manager Mike Rossi told Game Informer in 2025 that his brief for the new Waterpark level was that it "needs to feel like it was left on the cutting-room floor." The sharpest complaint was structural, since Pro Skater 4's open ended career was replaced with the timed runs of the earlier games.
+The follow up went to Iron Galaxy, which shipped Tony Hawk's Pro Skater 3 + 4 on July 11, 2025 at $49.99 for the standard edition, across PlayStation, Xbox, Windows and both Switch models, and on Game Pass the same day. Critics liked it: Wikipedia's tally shows Metacritic scores from 81 on PC to 86 on Xbox Series X|S, and 87 percent of OpenCritic's critics recommending it.
 
-## Is a new Tony Hawk game in development in 2026?
-
-Nothing has been announced. As of October 2026 the newest game in the series is still Pro Skater 3 + 4 from July 2025, and Activision has not named a successor or given a window.
-
-Hawk himself has been the only steady source of signals, and he has been careful with them. On the first game's 25th anniversary in September 2024 he wrote, in a post NME quoted, "I'm not supposed to tease anything else about the future of the series, but there will be a future." That future turned out to be 3 + 4.
-
-He has since said he would campaign for a remaster of Tony Hawk's Underground, the 2003 entry, while making clear the decision belongs to Activision. NME has reported that an Underground remake probably is not happening, because the layoffs at Iron Galaxy reached the team that built 3 + 4.
-
-Those layoffs are the clearest signal in either direction. GameSpot reported that Iron Galaxy cut staff in April 2026 in a round that could reach 90 people, after 66 cuts in early 2025, with the studio saying it was "impossible for us to sustain the team size that we've carried this past year."
+Design manager Mike Rossi told Game Informer in 2025 that his brief for the new Waterpark level was that it "needs to feel like it was left on the cutting-room floor." The sharpest complaint was structural, since Pro Skater 4's open ended career was replaced with the timed runs of the earlier games. Whether a third remake ever follows is a decision for the company that owns the name now.
 
 ## Who owns Tony Hawk's Pro Skater today?
 
 Activision owns the series, and Microsoft owns Activision. GeekWire reported that the $68.7 billion purchase closed on October 13, 2023 after 21 months of regulatory review, which puts skateboarding in the same portfolio as Call of Duty and the Xbox hardware business (https://404memoryfound.com/posts/what-happened-to-original-xbox-microsoft-gaming.html).
 
-That ownership has not made the back catalog any simpler. Pro Skater 1 + 2 was listed for Game Pass in July 2026 and then pulled before it arrived; Microsoft told Pure Xbox the holdup was approvals from licensors, which is a live problem for a series built on licensed music and real skaters. Pro Skater 3 + 4 stayed on the service.
+That ownership has not made the back catalog any simpler. Pro Skater 1 + 2 was listed for Game Pass in July 2026 and then pulled less than a week before it was due; Microsoft cited a licensing issue, Insider Gaming reported, which is a live problem for a series built on licensed music and real skaters. Pro Skater 3 + 4 stayed on Game Pass, and in December 2026 it is also a PlayStation Plus monthly game, so a Microsoft owned series is being given away on Sony's console.
 
-Where to find one today: the original PlayStation and PlayStation 2 discs never got a digital re-release, so secondhand copies are the only way to play the versions people remember, and what they cost moves with condition and whether the case and manual survived. Sellers list boxed and loose discs on Etsy's Tony Hawk's Pro Skater listings (https://www.etsy.com/search?q=tony+hawk+pro+skater+playstation). The 2020 and 2025 remakes are the only versions sold new, at $49.99 for 3 + 4.
+Where to find one today: the original PlayStation and PlayStation 2 discs never got a digital re-release, so secondhand copies are the only way to play the versions people remember, and what they cost moves with condition and whether the case and manual survived. Sellers list boxed and loose discs on Etsy's Tony Hawk's Pro Skater listings (https://www.etsy.com/search?q=tony+hawk+pro+skater+playstation). Until Activision says otherwise, those 1999 discs and two remakes are the whole series, and the case for Underground is, in Hawk's words, in Activision's court.
 
 ## Frequently Asked Questions
 
 ### Is there a new Tony Hawk game coming in 2026?
 
-No new Tony Hawk game has been announced as of October 2026. The most recent release is Tony Hawk's Pro Skater 3 + 4, which Iron Galaxy shipped on July 11, 2025. GameSpot reported that Iron Galaxy cut as many as 90 jobs in April 2026, its second round after 66 cuts in early 2025.
+No new Tony Hawk game has been announced as of December 2026, and the most recent release is still Tony Hawk's Pro Skater 3 + 4 from July 11, 2025. In July 2026 Tony Hawk named Tony Hawk's Underground as the next game in line for a remaster but said the decision belongs to Activision. Iron Galaxy, the studio behind 3 + 4, cut as many as 90 jobs in April 2026.
+
+### How can you play the old Tony Hawk games today?
+
+The original Tony Hawk's Pro Skater games from 1999 to 2002 have no digital re-release, so they play only on their original discs and cartridges. Tony Hawk's Pro Skater 1 + 2 (2020) and 3 + 4 (2025) are sold on current PlayStation, Xbox, Switch and Windows, and Pro Skater HD was delisted on July 17, 2017. On PC, the free fan mod THUG Pro rebuilds Neversoft era levels inside Tony Hawk's Underground 2.
 
 ### Who owns Tony Hawk's Pro Skater now?
 
 Activision owns the Tony Hawk's Pro Skater series, and Microsoft has owned Activision since its $68.7 billion purchase closed on October 13, 2023. Tony Hawk's original licensing agreement with Activision ran from 1999 to 2015, and he licensed his name again for the 2020 and 2025 remakes.
-
-### How much money has the Tony Hawk game series made?
-
-Activision told investors that through June 30, 2007 it had released eight Tony Hawk titles with cumulative net revenues of $1.2 billion. CNBC reported in February 2025 that the series has made more than $1.4 billion in sales since 1999. Tony Hawk turned down a $500,000 buyout of his royalties before the first game shipped in 1999 and took a per copy cut instead.
 
 **Sources:**
 - Activision, Form 10-Q for the quarter ended June 30, 2007 (SEC EDGAR): https://www.sec.gov/Archives/edgar/data/718877/000110465907059722/a07-21150_110q.htm
@@ -14374,6 +14390,13 @@ Activision told investors that through June 30, 2007 it had released eight Tony 
 - OpenCritic, Tony Hawk's Pro Skater 5 review scores: https://opencritic.com/game/1545/tony-hawks-pro-skater-5
 - Game Informer, Tony Hawk's Pro Skater 3 + 4 preview, May 2025: https://gameinformer.com/preview/2025/05/08/honoring-two-of-the-most-critically-acclaimed-games-ever
 - GameSpot, More mass layoffs at Iron Galaxy, April 2026: https://www.gamespot.com/articles/video-game-industry-woes-continue-with-more-mass-layoffs-at-iron-galaxy/1100-6539478/
+- Heavy via Yahoo, Tony Hawk offers update on future of Activision Pro Skater games, July 2026: https://www.yahoo.com/entertainment/music/articles/tony-hawk-offers-future-activision-150008313.html
+- Beebom, PlayStation Plus December 2026 monthly games revealed: https://beebom.com/playstation-plus-december-2026-monthly-games-revealed/
+- Insider Gaming, Microsoft explains Tony Hawk 1 + 2 Game Pass removal, July 2026: https://insider-gaming.com/microsoft-explains-tony-hawk-12-xbox-game-pass-removal/
+- PC Gamer, Tony Hawk's Pro Skater 1 + 2 comes to Steam, 2023: https://pcgamer.com/tony-hawks-pro-skater-1-2-ollies-its-way-onto-steam-after-3-years-in-the-epic-games-slammer
+- Wikipedia, Tony Hawk's Pro Skater 3 + 4: https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_3_%2B_4
+- Wikipedia, Tony Hawk's Pro Skater HD: https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_HD
+- Wikipedia, THUG Pro: https://en.wikipedia.org/wiki/THUG_Pro
 
 ---
 
