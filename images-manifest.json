@@ -1391,6 +1391,16 @@
   "thumb": "/img/thumb/y2k-safe-dishwasher-cae5f5.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Closing.jpg/1280px-Closing.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Closing.jpg",
+  "ext": "jpg",
+  "file": "/img/closing-b093f8.jpg",
+  "height": 960,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/closing-b093f8.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/EverQuest_map_of_kael_drakkal.png/960px-EverQuest_map_of_kael_drakkal.png": {
   "commons": "https://commons.wikimedia.org/wiki/File:EverQuest_map_of_kael_drakkal.png",
   "ext": "jpg",
@@ -2473,6 +2483,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/tiger-game-com-fl-e5b4f6.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Queens_Blvd_East_04.jpg/1280px-Queens_Blvd_East_04.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Queens_Blvd_East_04.jpg",
+  "ext": "jpg",
+  "file": "/img/queens-blvd-east-04-3a3123.jpg",
+  "height": 960,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/queens-blvd-east-04-3a3123.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Garmin_eTrex_30.JPG/960px-Garmin_eTrex_30.JPG": {

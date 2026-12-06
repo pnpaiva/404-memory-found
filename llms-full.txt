@@ -9278,21 +9278,21 @@ The last full-size Kmart in the mainland United States, in Bridgehampton, New Yo
 
 ---
 
-# Is CompUSA Still Around in 2026? Zero Stores Left
+# Is CompUSA Still Around? Who Ended Up With the Name
 
 URL: https://404memoryfound.com/posts/is-compusa-still-around.html
 Author: Marcus Vale (404 Memory Found)
-Published: 2026-09-09  Updated: 2026-09-26
+Published: 2026-09-09  Updated: 2026-12-06
 Topics: Hardware, Business Blunders
 
-**Summary:** CompUSA is not still around. The Dallas chain was down to 103 stores when it was sold to a liquidator in December 2007, and the name stopped being a store at the end of 2012, when Systemax folded CompUSA into TigerDirect and wrote the brand off its books. In 2026 CompUSA is a dormant name with no stores, no retailer behind it, and one failed attempt to revive the website as a deal-referral site in 2020.
+**Summary:** CompUSA is not still around. The Dallas chain was down to 103 stores when it was sold to a liquidator in December 2007, and the name stopped being a store at the end of 2012, when Systemax folded CompUSA into TigerDirect and wrote the brand off its books. The only revival since was a deal-referral website announced by DealCentral in October 2018, and it was offline by 2023.
 
 **Key facts:**
 - Launched: 1984 as Soft Warehouse, Inc. in Dallas; renamed CompUSA in March 1991
-- Peak scale: 211 superstores in 42 states, $6.32 billion in net sales, fiscal 1999
+- Size in 1999: 211 superstores in 42 states, $6.32 billion in net sales, fiscal 1999
 - Stores left: None. The last 103 stores were sold to a liquidator in December 2007
-- Status today: Dormant brand. No CompUSA store since 2008, no CompUSA retailer since 2012
-- What replaced it: TigerDirect, which absorbed the CompUSA brand in the fourth quarter of 2012
+- Status today: Dormant brand. No store since 2008, no retailer since 2012, deals website offline by 2023
+- Owner today: No operating company; trademarks held by JASALI 645 Realty LLC since December 2013
 
 ## Does CompUSA still exist in 2026?
 
@@ -9300,7 +9300,14 @@ Not as a store and not as a company. There is no CompUSA location anywhere in th
 
 The name lasted longer than the buildings. Systemax, the parent company of TigerDirect, bought CompUSA's brand and website in early 2008 and put the logo back over a small group of stores and an online shop. That ended in the fourth quarter of 2012, when Systemax consolidated its United States consumer business under TigerDirect and wrote the CompUSA brand off its books.
 
-Since then CompUSA has been a name without a business. The last attempt to use it, in 2020, was not a retailer at all, and it did not sell a single computer.
+Since then CompUSA has been a name without a business. The last attempt to use it, announced in October 2018, was not a retailer at all, and it did not sell a single computer. The whole arc, from a Dallas software warehouse to a dead web address, fits in one table.
+
+## CompUSA timeline: from Soft Warehouse to a dead website
+
+CompUSA lived about 24 years as a store chain and another ten as a name that changed hands. These are the dates that matter, each taken from the company's filings, contemporary news or the announcements listed under Sources.
+
+DateWhat happened1984Founded in Dallas as Soft Warehouse, Inc.March 1991Renamed CompUSA; stock trades on the NYSE as CPUAugust 31, 1998Completes purchase of Computer City from TandyJune 1999211 superstores in 42 states, $6.32 billion in net salesFebruary 29, 2000Grupo Sanborns tender offer closes; Carlos Slim takes controlEarly 2007Closing of 126 of 225 stores announcedDecember 7, 2007Remaining 103 stores sold to Gordon Brothers affiliateJanuary 2008Systemax, owner of TigerDirect, buys the brand and websiteLate December 2012Brand folded into TigerDirect and written offDecember 2013Intellectual property sold to JASALI 645 Realty LLCOctober 2018DealCentral announces CompUSA.com as a deals siteBy 2023CompUSA.com offline
+The first half of that table is a growth story, and it is worth knowing how big the growth got before the closings began.
 
 ## How big did CompUSA get before it shrank?
 
@@ -9314,13 +9321,17 @@ Some of that reach was bought rather than built. On August 31, 1998, CompUSA com
 
 Carlos Slim did. On January 24, 2000, the Mexican financier's Grupo Sanborns announced a definitive agreement to buy every CompUSA share it did not already hold for $10.10 in cash, having controlled roughly 14.8 percent beforehand. The tender offer closed on February 29, 2000, and Grupo Sanborns announced the next day that about 69.5 million shares had been tendered, leaving its acquisition vehicle with roughly 89.9 percent of the company. Microsoft, SBC Communications and Telefonos de Mexico came in as minority investors.
 
-Ownership was never the problem. Margin was. PC prices fell year after year, and the profit in consumer electronics moved toward flat-panel televisions, where Circuit City (https://404memoryfound.com/posts/what-happened-to-circuit-city-electronics.html) and Best Buy were already undercutting each other. CompUSA cycled through chief executives and turnaround plans, closed stores through 2007, and still lost money on the ones that were left. By December of that year the owner had stopped funding it.
+Ownership was never the problem. Margin was. PC prices fell year after year, and the profit in consumer electronics moved toward flat-panel televisions, where Circuit City (https://404memoryfound.com/posts/what-happened-to-circuit-city-electronics.html) and Best Buy were already undercutting each other. CompUSA cycled through chief executives and turnaround plans and still lost money.
 
-## Why did CompUSA close its stores in December 2007?
+In early 2007 it cut the chain by more than half. Reuters reported on March 2, 2007 that CompUSA would close 126 of its 225 stores within 60 to 90 days, alongside a $440 million cash infusion. Chief executive Roman Ross blamed "changing conditions in the consumer retail electronics markets" and said the company had to shed stores with low performance. The 103 survivors kept losing money, and by December of that year the owner had stopped funding them.
 
-Because a liquidator bought it, not a retailer. On December 7, 2007, CompUSA was sold to Specialty Equity LLC, the Gordon Brothers affiliate, with 103 stores still trading. Bill Weinstein, the Gordon Brothers principal who took over as CompUSA's interim president, said "an orderly and expedited wind-down and asset sale process is the best option for CompUSA and its creditors at this juncture." Chief executive Roman Ross stayed on as an adviser.
+## December 7, 2007: a liquidator buys the last 103 stores
+
+CompUSA closed for good because a liquidator bought it, not a retailer. On December 7, 2007, CompUSA was sold to Specialty Equity LLC, the Gordon Brothers affiliate, with 103 stores still trading. Bill Weinstein, the Gordon Brothers principal who took over as CompUSA's interim president, said "an orderly and expedited wind-down and asset sale process is the best option for CompUSA and its creditors at this juncture." Chief executive Roman Ross stayed on as an adviser.
 
 That is what makes the ending different from the chains CompUSA competed against. There was no drawn-out Chapter 11, no reorganization plan and no fight over the whole company. Gordon Brothers treated CompUSA as a parts bin, shopping stores in strong retail markets, the technical-services business and the website as separate lots, and left it to each buyer to decide whether the name came along. The warehouse-sized boxes, the same format Fry's Electronics (https://404memoryfound.com/posts/what-happened-to-frys-electronics.html) built its business on, went dark over the following weeks.
+
+The name itself went to a buyer that already ran a computer business of its own.
 
 ## What did Systemax do with the CompUSA brand?
 
@@ -9328,13 +9339,23 @@ It ran the name beside its own for four years. Systemax, which already owned Tig
 
 Then it decided one was enough. In the fourth quarter of 2012 Systemax concluded that its North American consumer business would work better consolidated under TigerDirect, its largest brand, and took an impairment charge of about $35.3 million against the trademarks, domain names and goodwill of CompUSA and Circuit City. Both names were folded into TigerDirect in late December 2012.
 
-That charge is the closest thing CompUSA has to a death certificate. It put a number on what the name was worth to the last company that genuinely tried to sell computers with it, and that number went to zero on the books at the end of 2012.
+That charge is the closest thing CompUSA has to a death certificate. It put a number on what the name was worth to the last company that genuinely tried to sell computers with it, and that number went to zero on the books at the end of 2012. The trademarks themselves did not vanish, though, and someone else picked them up.
 
-## Has anyone tried to bring CompUSA back?
+## Who owns the CompUSA name now, and did anyone bring it back?
 
-Once, and not as a shop. In August 2020 DealCentral, LLC announced that a rebuilt CompUSA.com had entered beta, and the site sold nothing: it graded technology deals and sent shoppers elsewhere to buy them, with price alerts and stock alerts instead of shelves. "We want to be the first place that shoppers check for all of their tech needs," founder Yishai Grossman said in the announcement. That is the last commercial use the name has had.
+No operating retailer owns CompUSA in 2026. In December 2013 the intellectual property was sold to JASALI 645 Realty LLC, and US trademark records still list that company as the owner of several CompUSA marks, including the old "America's #1 Computer Superstore" slogan. Nothing public explains what the company does beyond holding them.
 
-Where to find CompUSA memorabilia today. The only supply is retail debris, most of it from people who worked in the stores or who cleared out a location as it closed: embroidered employee polo shirts, 1990s store charge cards, plastic shelf talkers and the occasional piece of signage. Searches for CompUSA items on Etsy (https://www.etsy.com/search?q=compusa+vintage) turn up a handful at a time, priced on condition and sentiment rather than on scarcity, and none of it is rare enough to treat as an investment.
+The one revival came five years later. On October 17, 2018, DealCentral, LLC announced that it had acquired the CompUSA brand and relaunched CompUSA.com as a site that rated tech deals and sent shoppers to other retailers to buy. "Acquiring CompUSA makes sense for us on so many levels," founder Yishai Grossman said in the release. Wikipedia describes the arrangement as a lease of the intellectual property rather than a sale.
+
+DealCentral announced a rebuilt beta of the site in August 2020, promising price alerts and stock alerts instead of shelves. "We want to be the first place that shoppers check for all of their tech needs," Grossman said then. By 2023 CompUSA.com no longer loaded, which ended the last commercial use the name has had.
+
+## Where can you still see a CompUSA today?
+
+Only in the buildings. The superstores averaged about 26,000 square feet in 1999, and some of those big boxes found new tenants after the signs came down. The old store on Queens Boulevard in Rego Park, Queens, was home to the Saint Paul's School of Nursing by June 2017.
+
+Where to find CompUSA memorabilia today. The only supply is retail debris, most of it from people who worked in the stores or who cleared out a location as it closed: embroidered employee polo shirts, 1990s store charge cards, plastic shelf talkers and the occasional piece of signage. Searches for CompUSA items on Etsy (https://www.etsy.com/search?q=compusa+vintage) turn up a handful at a time, priced on condition and sentiment rather than on scarcity.
+
+A polo shirt and a dead web address are all that remain of a chain that once sold more than $6 billion of computers a year.
 
 ## Frequently Asked Questions
 
@@ -9344,7 +9365,7 @@ CompUSA sold its remaining 103 stores in December 2007 to Specialty Equity LLC, 
 
 ### Who owns CompUSA now?
 
-No operating retailer owns CompUSA. Systemax retired the brand in the fourth quarter of 2012 and wrote it off, and the most recent holder to do anything with the name was DealCentral, LLC, which relaunched CompUSA.com as a deal-referral site in 2020 rather than as a store.
+No operating retailer owns CompUSA. Systemax retired the brand in 2012, the intellectual property was sold to JASALI 645 Realty LLC in December 2013, and DealCentral, LLC used the name for a deal-referral website from October 2018 until the site went offline by 2023.
 
 ### Did TigerDirect buy CompUSA?
 
@@ -9353,9 +9374,12 @@ Systemax, which owned TigerDirect, bought CompUSA's e-commerce business and bran
 **Sources:**
 - CompUSA Inc., Form 10-K for fiscal 1999, U.S. Securities and Exchange Commission: https://www.sec.gov/Archives/edgar/data/0000880323/000104746999035798/0001047469-99-035798.txt
 - CompUSA Inc., Schedule TO-C announcing the Grupo Sanborns agreement, January 2000, U.S. Securities and Exchange Commission: https://www.sec.gov/Archives/edgar/data/0000880323/000095012300000435/0000950123-00-000435.txt
+- NBC News (Reuters), "CompUSA closing 126 U.S. stores," March 2007: https://www.nbcnews.com/id/wbna17420182
 - Channel Insider, "CompUSA to Close All 103 Stores," December 2007: https://www.channelinsider.com/news-and-trends/compusa-to-close-all-103-stores/
 - Systemax Inc., Form 10-K for fiscal 2012, U.S. Securities and Exchange Commission: https://www.sec.gov/Archives/edgar/data/0000945114/000114036113012535/form10k.htm
+- PRWeb, "CompUSA Acquired by Startup Coupon and Deal Hunting Site DealCentral," October 2018: https://www.prweb.com/releases/compusa-acquired-by-startup-coupon-and-deal-hunting-site-dealcentral-829895305.html
 - PR Newswire, "CompUSA is Back! But Don't Come Looking for Compaq Computers, 3DFX Graphics Cards, or Blank CDs," August 2020: https://www.prnewswire.com/news-releases/compusa-is-back-but-dont-come-looking-for-compaq-computers-3dfx-graphics-cards-or-blank-cds-301117004.html
+- Wikipedia, "CompUSA": https://en.wikipedia.org/wiki/CompUSA
 
 ---
 
