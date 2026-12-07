@@ -1,8 +1,8 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "window": {
-  "start": "2026-11-02",
-  "end": "2026-11-29",
+  "start": "2026-11-09",
+  "end": "2026-12-06",
   "days": 28
  },
  "source": "GA4 Reports > Acquisition > Traffic acquisition, Session default channel group",
@@ -10,28 +10,28 @@
  "goal_real_visits": 200,
  "channels": {
   "Direct": {
-   "sessions": 434,
-   "engaged_sessions": 25
+   "sessions": 315,
+   "engaged_sessions": 27
   },
   "Organic Search": {
-   "sessions": 17,
-   "engaged_sessions": 11
+   "sessions": 34,
+   "engaged_sessions": 24
   },
   "AI Assistant": {
-   "sessions": 11,
-   "engaged_sessions": 4
-  },
-  "Unassigned": {
-   "sessions": 3,
-   "engaged_sessions": 0
+   "sessions": 9,
+   "engaged_sessions": 6
   },
   "Referral": {
    "sessions": 2,
    "engaged_sessions": 2
+  },
+  "Unassigned": {
+   "sessions": 2,
+   "engaged_sessions": 0
   }
  },
- "real_visits": 30,
- "real_engaged": 17,
+ "real_visits": 45,
+ "real_engaged": 32,
  "history": [
   {
    "date": "2026-11-30",
@@ -39,6 +39,13 @@
    "real_visits": 30,
    "real_engaged": 17,
    "sessions": 467
+  },
+  {
+   "date": "2026-12-07",
+   "window": "2026-11-09..2026-12-06",
+   "real_visits": 45,
+   "real_engaged": 32,
+   "sessions": 362
   }
  ]
 }
