@@ -10566,10 +10566,10 @@ An original 1998 Furby cost $35 new from Tiger Electronics. Collector guides pub
 
 URL: https://404memoryfound.com/posts/what-happened-to-sega-channel.html
 Author: Marcus Vale (404 Memory Found)
-Published: 2026-05-18  Updated: 2026-09-18
+Published: 2026-05-18  Updated: 2026-12-07
 Topics: Gaming, Hardware, Then vs Now
 
-**Summary:** Sega Channel was a cable subscription service that broadcast Sega Genesis games into a special adaptor, launching on December 12, 1994 with TCI and Time Warner and shutting down on July 31, 1998 after peaking at just over 250,000 subscribers. The service is gone and an original adaptor receives nothing today, but the library survived, because the Video Game History Foundation recovered 144 Sega Channel ROMs and Gaming Alexandria published them for free in December 2025.
+**Summary:** Sega Channel was a cable subscription service that broadcast Sega Genesis games into a special adaptor, launching on December 12, 1994 with TCI and Time Warner and shutting down on July 31, 1998 after peaking at just over 250,000 subscribers. The service is gone and an original adaptor receives nothing today, but the library survived, because the Video Game History Foundation recovered 144 Sega Channel ROMs and Gaming Alexandria published them for free in December 2025. December 12, 2026 is the 32nd anniversary of the launch.
 
 **Key facts:**
 - Launched: December 12, 1994, by Sega of America with TCI and Time Warner
@@ -10591,9 +10591,17 @@ The adaptor held 4 MB of RAM. The captured game ran out of that RAM exactly as a
 
 In Canada and South America the satellite stage was skipped entirely and data went straight into the cable headends.
 
+## How old is Sega Channel?
+
+Sega Channel turns 32 on December 12, 2026; it launched in the US on December 12, 1994, after national testing that began that June. The first cable system to offer it in full was TCI of Pennsylvania, which opened it to most of its 390,000 customers around Pittsburgh.
+
+The launch party was in somebody's house. Time Extension's history of the service puts the event at the home of the first customer, a family in Scott Township, Pennsylvania, with Pittsburgh Penguins star Mario Lemieux as the guest. TCI's press release from the day also names Lemieux and Scott Township.
+
+A search on December 7, 2026 found nothing planned by Sega for the date. The more useful birthday comes three days later: December 15, 2026 marks one year since the lost Sega Channel files went online for anyone to download. What those Pittsburgh families paid in 1994 is the next surprise.
+
 ## What did a Sega Channel subscription actually cost?
 
-About $15 a month in the United States, plus a one-time $25 activation fee that covered the adaptor and the installation. The figure moved a little by operator, and Canadian subscribers paid roughly Can$19 a month when the service crossed the border in late 1995.
+About $15 a month in the United States, plus a one-time $25 activation fee that covered the adaptor and the installation. The figure moved by operator: TCI of Pennsylvania charged $12.95 a month at the December 1994 launch, and Canadian subscribers paid roughly Can$19 a month when the service crossed the border in late 1995.
 
 Set against 1995 retail, that was cheap. A new Genesis cartridge ran close to $50, and a weekend rental cost a few dollars for two days, so fifteen dollars bought a rotating shelf of about fifty games.
 
@@ -10633,6 +10641,7 @@ The Video Game History Foundation spent two years on the recovery, starting in 2
 
 In December 2025 the foundation published the result, which was 144 recovered ROMs including close to a hundred unique system builds covering most versions of the service shipped between 1994 and mid-1997. The haul included the two games thought lost and a prototype Genesis web browser Sega had been building to push compressed web pages down the same cable pipe.
 
+What was recoveredExamples from the foundation's listSega Channel exclusivesGarfield: Caught in the Act - The Lost Levels, The Flintstones, Waterworld, Iron Hammer, BreakThru, The Berenstain Bears' A School DayCut-down and split versionsTest Drive versions of Comix Zone and Earthworm Jim; Sonic 3D Blast and Mortal Kombat 3 in two parts eachPrototypesPopeye in High Seas High-Jinks, Dan Marino Football, Shadows of the Wind, Wrath of the DemonMenus and system software97 unique pieces, from 1994 to mid-1997
 The files did not stay in a vault. "We've donated the data from the 144 new ROMs we recovered to the team at Gaming Alexandria," the foundation wrote in its December 2025 write-up, and Gaming Alexandria posted the collection on December 15, 2025 as free direct downloads and a torrent, playable in any Genesis emulator or on real hardware with a flash cartridge. If you want the standard routes to the rest of the catalogue, the options for playing Sega Genesis games in 2026 (https://404memoryfound.com/posts/sega-genesis-games-how-to-play-2026.html) are separate from this archive.
 
 A fan effort called Sega Channel Revival goes further and rebuilds the menu itself month by month for MiSTer FPGA hardware, Raspberry Pi and Analogue Pocket, hosted on the Internet Archive.
@@ -10659,6 +10668,8 @@ Yes. The original Sega Channel broadcast ended in 1998 and an adaptor plugged in
 - Telecompaper, Sega, TCI, TWE withdraw Sega Channel service (December 1997): https://www.telecompaper.com/news/sega-tci-twe-withdraw-sega-channel-service--124330
 - Electronic Gaming Monthly issue 73, August 1995 (Internet Archive): https://archive.org/details/Electronic_Gaming_Monthly_073_August_1995_U
 - Wikipedia, Sega Channel: https://en.wikipedia.org/wiki/Sega_Channel
+- TCI of Pennsylvania press release, December 12, 1994 (Sega Retro): https://segaretro.org/Press_release:_1994-12-12:_TCI_OF_PA_BECOMES_NATION%27S_FIRST_CABLE_SYSTEM_TO_LAUNCH_THE_SEGA_CHANNEL,_FEATURING_UNLIMITED_ACCESS_TO_POPULAR_VIDEO_GAMES
+- Time Extension, The Full Story Behind Sega Channel, Sega's Precursor To Game Pass: https://www.timeextension.com/features/the-full-story-behind-sega-channel-segas-precursor-to-game-pass
 
 ---
 
@@ -18612,10 +18623,10 @@ Amazon reported its first profitable quarter in the fourth quarter of 2001: net 
 
 URL: https://404memoryfound.com/posts/what-happened-to-sony-psp-handheld.html
 Author: Marcus Vale (404 Memory Found)
-Published: 2026-03-31  Updated: 2026-10-19
+Published: 2026-03-31  Updated: 2026-12-07
 Topics: Gaming, Hardware
 
-**Summary:** The Sony PSP is not supported in 2026. Sony stopped making it, closed the handheld's own store in July 2021, and now sells PSP downloads only through the PS3 and PS Vita stores, which Sony confirmed in July 2026 will close in stages ending July 2027. Sony's last published sales figure for the PSP is more than 76.4 million units, against 154.02 million for the Nintendo DS.
+**Summary:** The Sony PSP is not supported in 2026. Sony stopped making it, closed the handheld's own store in July 2021, and now sells PSP downloads only through the PS3 and PS Vita stores, which Sony confirmed in July 2026 will close in stages ending July 2027. Sony's last published sales figure for the PSP is more than 76.4 million units, against 154.02 million for the Nintendo DS. The PSP turns 22 on December 12, 2026, counted from its Japanese launch.
 
 **Key facts:**
 - Launched: December 12, 2004 in Japan; March 24, 2005 in the US
@@ -18635,6 +18646,16 @@ The scale problem shows up when you put the handheld next to Sony's own hit. The
 
 None of that made the PSP a failure. It outsold every handheld anyone had launched against Nintendo up to that point, including Sega's Game Gear (https://404memoryfound.com/posts/what-happened-to-sega-game-gear-handheld.html). It just never got close to the machine it was built to beat.
 
+## How old is the PSP in 2026?
+
+The Sony PSP turns 22 on December 12, 2026; it went on sale in Japan on December 12, 2004. American machines are a little younger, because the US launch came on March 24, 2005.
+
+The first day went about as well as a launch can. Sony had sent roughly 200,000 units to Japanese stores at 19,800 yen, about $188 at the time, and some buyers queued all night. “We have heard that the PSP has nearly sold out nationwide,” Sony spokesman Koichiro Katsurayama told Reuters in December 2004.
+
+A search on December 7, 2026 turned up no Sony event or reissue for the birthday. The company does have a handheld launch that week: a Japan-only PlayStation Portal with internal storage arrives on December 10, 2026 at 39,980 yen, roughly $253. It is not a new PSP. The Portal streams PS5 games over Wi-Fi, and this version works only with PlayStation accounts registered in Japan.
+
+The sold-out shelves in Tokyo hid a problem that showed up as soon as the PSP got an American price tag.
+
 ## Why did the Nintendo DS win the handheld war?
 
 Nintendo's investor relations site puts lifetime Nintendo DS hardware sales at 154.02 million units as of December 31, 2016, the point at which Nintendo stopped updating the line. That is roughly twice Sony's published PSP figure, and it still makes the Nintendo DS the best-selling handheld ever built.
@@ -18645,25 +18666,13 @@ Sony was also not chasing the same buyer. Its launch pitch sold the PSP as porta
 
 Nintendo was selling something people already understood. Two screens, a stylus, cheap batteries, and a software library aimed at anyone who had ever owned a Game Boy (https://404memoryfound.com/posts/what-happened-to-game-boy-nintendo-handheld.html). Sony was selling portable media in the same year the iPod (https://404memoryfound.com/posts/ipod-wasnt-first-mp3-player-heres-why-it-won.html) became the default answer for portable media.
 
-## What was UMD, and why did PSP movies fade?
+## The five PSP models, and the one that dropped Sony's own disc
 
-UMD stood for Universal Media Disc, a proprietary 1.8 GB optical disc Sony designed specifically for the PSP. Games shipped on it, and so did films. Sony's own launch bundle put a Spider-Man 2 UMD in the first million American Value Packs, which tells you how central the movie plan was.
+UMD stood for Universal Media Disc, a 1.8 GB optical disc Sony designed for the PSP. Games shipped on it, and so did films, but a UMD movie needed a PSP to play it while a DVD worked in any DVD player. Four of the five PSP models read the discs.
 
-Studios tried the format, then drifted away, and the discs became a novelty section that retailers quietly shrank. The clearest verdict came from Sony itself: when the PSP Go arrived, it had no UMD drive at all, and everything was downloaded to internal flash storage.
+ModelFirst soldWhat changedPlays UMD?PSP-1000December 2004 (US: March 2005)The original, with a 4.3-inch widescreenYesPSP-2000, Slim and LiteAugust 2007Thinner and lighter, 64 MB of RAM, video output to a TVYesPSP-3000October 2008Better screen, built-in microphoneYesPSP GoOctober 20093.8-inch sliding screen, 16 GB of storage, BluetoothNo, downloads onlyPSP-E1000, StreetOctober 2011, EuropeBudget model at 99.99 euros, no Wi-Fi, one speakerYesThe PSP Go is the odd one. Sony removed its own format from its own machine, and by April 2011 the Go was being discontinued outside North America. Its owners cannot fall back on used discs, so the fate of the download stores matters most to them.
 
-A hardware company does not remove its own format from its own product unless the format has stopped earning its place.
-
-UMD movies also had a structural problem. A film on UMD played on exactly one device, at 4.3 inches, and could not be ripped, lent, or watched on a television without extra hardware. A DVD cost less and played anywhere.
-
-## Which PSP models did Sony release?
-
-There were five. The PSP-1000 is the original, the heavy one, with the 4.3-inch 16:9 screen Sony built the whole pitch around. The PSP-2000, sold as Slim and Lite, cut weight and thickness and added video output. The PSP-3000 improved the screen and put a microphone in the chassis.
-
-Then Sony got strange. The PSP Go dropped the UMD drive, shrank the body, hid the controls behind a sliding screen, and sold only downloads. It is the rarest of the five today and the most expensive second-hand.
-
-The PSP-E1000 came last, a stripped-down budget model sold in Europe with no Wi-Fi and a single speaker. American buyers mostly never saw it, which is part of why the PSP lineup gets remembered as four machines rather than five.
-
-All five play UMD games except the PSP Go, and all five are long out of production. Sony has not manufactured a PSP in over a decade.
+Hardware sales ended in North America in January 2014 and in Japan that June. The last UMD game, Kamigami no Asobi InFinite, came out in Japan on April 21, 2016. After that, the only new PSP purchases Sony offered were downloads.
 
 ## Can you still buy PSP games in 2026?
 
@@ -18681,7 +18690,7 @@ What keeps the PSP running in 2026 is the homebrew scene. Custom firmware turns 
 
 ## What does a used PSP cost today?
 
-PriceCharting's tracked sales put a loose PSP-1000 in black at $79.99 and a complete boxed one at $153.07. The later models cost more, and the PSP Go is the one that stings: it trades above $140 loose, more than the machine cost new at several points in its life.
+PriceCharting's tracked sales put a loose PSP-1000 in black at $79.99 and a complete boxed one at $153.07. The later models cost more, and the PSP Go is the one that stings: it trades above $140 loose, even though it cannot play a single disc.
 
 Condition drives most of that spread. The analog nub wears out, the battery swells and the UMD door snaps, so a cheap listing is often a repair project. Limited editions run higher again, and the games are the affordable part of the hobby.
 
@@ -18708,6 +18717,9 @@ Sony released five PSP models between 2004 and the end of production: the origin
 - Video Games Chronicle: Sony is closing the PlayStation Store on PS3 and Vita, July 2026: https://videogameschronicle.com/news/sony-is-closing-the-playstation-store-on-ps3-and-vita/
 - PriceCharting: PSP console and game prices: https://www.pricecharting.com/console/psp
 - Wikipedia: PlayStation Portable: https://en.wikipedia.org/wiki/PlayStation_Portable
+- Reuters via NBC News: Sony PSP all but sold out in 1st day, December 13, 2004: https://www.nbcnews.com/id/wbna6705991
+- VGChartz: Japan-only PlayStation Portal launches December 10, November 2026: https://www.vgchartz.com/article/469592/playstation-portal-midnight-black-japan-only-launches-december-10/
+- Beebom: new PlayStation Portal model releases in Japan this week, December 7, 2026: https://beebom.com/playstation-ps-portal-japan-release-this-week/
 
 ---
 

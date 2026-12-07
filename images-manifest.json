@@ -2325,6 +2325,16 @@
   "thumb": "/img/thumb/virtualbox-windows-95-mit-office-95-17-01-2025-19-18-01-b074c2.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/PSP-Go-FL-Open.jpg/1280px-PSP-Go-FL-Open.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:PSP-Go-FL-Open.jpg",
+  "ext": "jpg",
+  "file": "/img/psp-go-fl-open-b198ab.jpg",
+  "height": 1192,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/psp-go-fl-open-b198ab.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Packard_Bell_EasyNote_TE_%282019%29_24.jpg/960px-Packard_Bell_EasyNote_TE_%282019%29_24.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Packard_Bell_EasyNote_TE_%282019%29_24.jpg",
   "ext": "jpg",
@@ -2373,6 +2383,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/kay-bee-mascot-6ee245.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Sega_Channel_adapter.jpg/1280px-Sega_Channel_adapter.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Sega_Channel_adapter.jpg",
+  "ext": "jpg",
+  "file": "/img/sega-channel-adapter-621462.jpg",
+  "height": 1707,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/sega-channel-adapter-621462.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/2023_Kaseta_VHS%2C_magnetofonowa_i_minikaseta.jpg/960px-2023_Kaseta_VHS%2C_magnetofonowa_i_minikaseta.jpg": {
