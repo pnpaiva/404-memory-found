@@ -980,6 +980,16 @@
   "thumb": "/img/thumb/palm-pilot-professional-01-44d22b.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tumblr_White_House_Correspondents_Dinner_Brunch_-_14134099323.jpg/1280px-Tumblr_White_House_Correspondents_Dinner_Brunch_-_14134099323.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Tumblr_White_House_Correspondents_Dinner_Brunch_-_14134099323.jpg",
+  "ext": "jpg",
+  "file": "/img/tumblr-white-house-correspondents-dinner-brunch-14134099323-19c15a.jpg",
+  "height": 934,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/tumblr-white-house-correspondents-dinner-brunch-14134099323-19c15a.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Tivo-remote.jpg/960px-Tivo-remote.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Tivo-remote.jpg",
   "ext": "jpg",
@@ -2423,6 +2433,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/hp-pre3-a0f8bd.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Matt_Mullenweg_at_WordCamp_Asia_2025_-_RSKY_-_10.jpg/1280px-Matt_Mullenweg_at_WordCamp_Asia_2025_-_RSKY_-_10.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Matt_Mullenweg_at_WordCamp_Asia_2025_-_RSKY_-_10.jpg",
+  "ext": "jpg",
+  "file": "/img/matt-mullenweg-at-wordcamp-asia-2025-rsky-10-5d24b8.jpg",
+  "height": 720,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/matt-mullenweg-at-wordcamp-asia-2025-rsky-10-5d24b8.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Kevin_Rose_-_TNW_Conference_2008_-_Day_1_%282402614721%29.jpg/960px-Kevin_Rose_-_TNW_Conference_2008_-_Day_1_%282402614721%29.jpg": {

@@ -1,7 +1,7 @@
 {
  "name": "The dead brand index",
  "source": "https://404memoryfound.com/dead-brand-index.html",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): free to reuse with credit and a link to the source page.",
  "count": 209,
  "brands": [
@@ -1344,8 +1344,8 @@
   },
   {
    "name": "Tumblr",
-   "started": "2007, by David Karp",
-   "status2026": "Online and free, about half a billion blogs, still unprofitable",
+   "started": "February 2007, by David Karp with developer Marco Arment",
+   "status2026": "Online and free, more than 500 million blogs, unprofitable as of October 2025",
    "owner2026": "Automattic, the company behind WordPress.com",
    "source": "https://404memoryfound.com/posts/what-happened-to-tumblr-yahoo-billion-dollar-mistake.html"
   },

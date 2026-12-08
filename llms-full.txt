@@ -13550,90 +13550,144 @@ Counter-Strike 1.6, the 2003 version of the original 2000 game, is still sold on
 
 ---
 
-# Who Owns Tumblr Now? Automattic Paid $3 Million
+# Who Owns Tumblr Now, and Is Your Old Blog Still There?
 
 URL: https://404memoryfound.com/posts/what-happened-to-tumblr-yahoo-billion-dollar-mistake.html
 Author: Dana Reyes (404 Memory Found)
-Published: 2026-04-13  Updated: 2026-09-22
+Published: 2026-04-13  Updated: 2026-12-08
 Topics: Internet Culture, Business Blunders
 
-**Summary:** Tumblr still exists. Automattic, the company behind WordPress.com, has owned it since August 2019, when Verizon sold the site for a reported $3 million. Yahoo had paid $1.1 billion for Tumblr in May 2013 and written off $482 million of that value by mid-2016.
+**Summary:** Automattic, the company behind WordPress.com, owns Tumblr and has since 2019, when Verizon sold it for a reported $3 million. Yahoo had paid $1.1 billion in 2013. Tumblr is still online in December 2026, and a blog you abandoned years ago may still be there, although possibly not at its old address.
 
 **Key facts:**
-- Launched: 2007, by David Karp
-- Bought by Yahoo: May 20, 2013, for $1.1 billion
+- Launched: February 2007, by David Karp with developer Marco Arment
+- Bought by Yahoo: Announced May 20, 2013, for $1.1 billion
 - Sold to Automattic: Announced August 12, 2019, for a reported $3 million
 - Owner today: Automattic, the company behind WordPress.com
-- Status today: Online and free, about half a billion blogs, still unprofitable
+- Status today: Online and free, more than 500 million blogs, unprofitable as of October 2025
 
-## What made Tumblr different from Twitter and Facebook?
+## How did Tumblr go from $1.1 billion to $3 million?
 
-Tumblr launched in 2007 as a short-form blogging tool built around one action: the reblog. A user could push someone else's post out to their own followers, add commentary on top of it, and leave the chain of attribution intact. Twitter's quote tweet arrived years later and worked differently.
+Tumblr has had three corporate owners since 2013, and it lost most of its value on paper before the first of them let go. The whole slide took six years.
 
-The dashboard showed posts from the blogs a user followed, in order, with no ranking system deciding what mattered. Small communities could form there without an algorithm having to approve of them first. Fandoms, fan artists, queer teenagers and anyone building a visual mood board found each other on it.
+DateWhat happenedFigure
+February 2007David Karp launches Tumblr75,000 users in two weeks
+May 2013Yahoo announces the purchase$1.1 billion
+2015 accountsYahoo's first Tumblr write-down$230 million
+Mid-2016Yahoo's second write-down$482 million
+June 2017Verizon completes its purchase of Yahoo's businessTumblr included
+August 2019Verizon sells Tumblr to AutomatticReported $3 million
+July 2023Automattic's chief executive reveals the lossesAbout $30 million a year
 
-The format also shaped how the web looked. GIF sets, image-first layouts and the aesthetic tags that later spread to Instagram and Pinterest were ordinary Tumblr behavior years before other platforms copied them. The same instinct that built LiveJournal's community culture (https://404memoryfound.com/posts/what-happened-to-livejournal-blogging-platform.html) a decade earlier showed up on Tumblr with better pictures and a faster reblog button.
+The 2019 price was never officially disclosed. TechCrunch's report on the day said Axios had put it "well below $20 million", and later coverage settled on $3 million. About 200 employees moved to Automattic with the site.
 
-## Why did Yahoo pay $1.1 billion for a blogging site?
+That makes the reported sale price less than one third of one percent of what Yahoo paid. So what did Yahoo think it was buying?
 
-Yahoo announced the deal on May 20, 2013. The price was $1.1 billion, substantially all of it in cash, and it was the largest acquisition Yahoo made under chief executive Marissa Mayer.
+## The promise "not to screw it up" that Yahoo put in writing
 
-The numbers in the announcement explain the appetite. Yahoo's press release described a site with "more than 300 million monthly unique visitors and 120,000 signups every day" that had "amassed more than 50 billion posts from 108 million blogs". Yahoo had lost mobile, lost search, and was losing the young audience that advertisers wanted. Tumblr had that audience and no established way to charge anyone for reaching it.
+Yahoo bought Tumblr for its audience. The May 20, 2013 press release described a site with "more than 300 million monthly unique visitors and 120,000 signups every day", and 108 million blogs holding more than 50 billion posts.
 
-The release also carried the sentence that followed the company around for the next six years: "Per the agreement and our promise not to screw it up, Tumblr will be independently operated as a separate business." David Karp stayed on as chief executive, and Yahoo said the product, the service and the brand would keep being developed separately.
+The same release carried the sentence that followed the deal around for years: "Per the agreement and our promise not to screw it up, Tumblr will be independently operated as a separate business." Karp stayed on as chief executive.
 
-## How much did Yahoo write off before selling?
+The accounts told the rest. Yahoo's annual report for 2015 took a $230 million goodwill impairment on Tumblr. In the quarter ended June 30, 2016 it added another $482 million: $395 million of goodwill and $87 million of intangible assets.
 
-Yahoo's own accounting caught up with the deal two years before Tumblr's worst moment. In the quarter ended June 30, 2016, the company recorded a non-cash impairment charge of $482 million against the Tumblr reporting unit: $395 million of goodwill and $87 million of intangible assets.
+Together that is $712 million, close to two thirds of the purchase price. Tumblr was one line in the larger story of how Yahoo itself changed hands (https://404memoryfound.com/posts/who-owns-yahoo-now.html), and Karp announced he was leaving in November 2017. The decision most users remember came a year after that.
 
-The filing attributed the charge to a combination of factors, among them a decrease in projected Tumblr operating results and in estimated future cash flows. Translated out of accounting language, Yahoo no longer believed Tumblr would earn back what had been paid for it, and it said so in a document filed with the Securities and Exchange Commission.
+## Why did Tumblr ban adult content in 2018?
 
-That write-down landed before the adult content ban, before the traffic collapse and before the fire sale. Tumblr was already an admitted loss while it was still busy. The same pattern ran through the rest of Yahoo's shopping list, and it is a large part of how Yahoo itself ended up on the block (https://404memoryfound.com/posts/who-owns-yahoo-now.html).
+The ban followed a crisis over the iPhone app. On November 16, 2018, users noticed Tumblr had vanished from Apple's App Store. Tumblr said a routine audit had found child sexual abuse material that was missing from the industry database it used to screen uploads, and that it had removed the content immediately.
 
-## What did the December 2018 adult content ban cost?
+On December 3, Tumblr announced a much wider rule: no adult content at all, effective December 17, 2018. Users soon complained that the automated filter was flagging posts that broke no rule.
 
-On December 17, 2018, under Verizon's ownership, Tumblr's ban on adult content took effect. The filter that enforced it was blunt. It caught artwork, fan work, discussions of sexuality and plenty of images with no nudity in them at all, on a site where sex-positive and LGBTQ communities had been a core constituency for a decade.
+The traffic fell quickly. SimilarWeb estimates reported in March 2019 went from 521 million monthly page views in December to 437 million in January and 370 million in February, a drop of 29 percent in two months.
 
-The response was immediate and measurable. SimilarWeb counted 521 million visits to Tumblr in December 2018, 437 million in January 2019 and 370 million in February 2019. That is about 150 million monthly visits gone in two months, close to a 30 percent drop, and the line never recovered.
+The ban was partly undone in November 2022. Tumblr's current guidelines, last modified in January 2026, say "Nudity and other kinds of adult material are generally welcome" if labeled, while visual depictions of sexually explicit acts are still not allowed. By then the rules belonged to a new owner, with a money problem of its own.
 
-Users did not move to one replacement. Fan writers went to Archive of Our Own and Discord. Adult creators went to Twitter and to subscription sites. Aesthetic blogs went to Instagram and Pinterest. The communities scattered in four directions at once, which is why no single site inherited what Tumblr had built.
+## Is Tumblr shutting down?
 
-## Is Tumblr still in business in 2026?
+No shutdown has been announced as of December 2026, and Tumblr is still shipping updates. Its November 30, 2026 changelog added browser notifications for all web users and brought a Comments tab to Android.
 
-Yes. Verizon, which had bought Yahoo's operating business, announced on August 12, 2019 that it was selling Tumblr to Automattic, the company behind WordPress.com. The reported price was about $3 million, and roughly 200 Tumblr employees moved across with the site.
+The worry has a real basis. In July 2023 Automattic chief executive Matt Mullenweg said Tumblr was losing about $30 million a year. That November he confirmed that 139 people would be moved to other Automattic projects. At the time Tumblr had 11.5 million monthly active users and only 27,000 subscribers.
 
-Tumblr runs today under Automattic and still hosts about half a billion blogs. What it does not do is make money. Speaking at WordCamp Canada in 2025, Automattic chief executive Matt Mullenweg called Tumblr his biggest failure so far and said that "as a business, it's costing so much more to run than it generates in revenue".
+At WordCamp Canada in October 2025, Mullenweg said of Tumblr: "It's probably my biggest failure or missed opportunity right now, but we're still working on it." A plan to move its blogs onto WordPress technology had been put on hold that summer, and Automattic's other products were covering the losses.
 
-The plan announced in 2024 to move Tumblr's back end onto WordPress infrastructure has been put on hold. Mullenweg said the cost of migrating half a billion blogs was hard to justify for a platform that is not profitable. Automattic keeps the site running on the earnings of its other products, and says it is not closing it.
+Users still have leverage. In March 2026 Tumblr changed how notes were counted on reblogs, met a wave of complaints, and reversed the change the next day. Six months later the fight moved to the boardroom.
 
-## What has changed for users since Automattic took over?
+## The 33 hours when Tumblr's owner lost its chief executive
 
-Automattic loosened the rules the 2018 ban imposed. Nudity and mature themes are allowed again behind content labels that let readers filter what they see, although visual depictions of sex are still off the platform. That is a partial reversal, not a return to how the site worked in 2017.
+On September 9, 2026, Automattic's board voted to put Mullenweg on paid leave and named chief financial officer Mark Davies interim chief executive. It never publicly said why.
 
-The product itself stayed recognizable. The dashboard is still chronological by default, the reblog still works the way it always did, and the site has not been rebuilt around a ranked feed. Automattic has also cut costs, including company-wide layoffs that reached Tumblr's staff.
+It did not last. Mullenweg controls about 84 percent of the vote, according to TechCrunch, and used it to take the company back. "Matt was away for only 33 hours and 20 minutes," Automattic said in a statement to TechCrunch that month.
 
-What has not come back is scale. Tumblr in 2026 is a working site with a committed user base and a fraction of the traffic it carried at the end of 2018. It sits in roughly the same position as Flickr after Yahoo let go of it (https://404memoryfound.com/posts/what-happened-to-flickr-yahoo-photo-sharing.html): still online, still useful to the people who stayed, no longer the place where internet culture gets made.
+Davies was let go, the directors involved resigned or were removed, and a new board was announced on September 25. Its members include Hugh Howey, the novelist who wrote the Silo series.
+
+For Tumblr, the practical result is that the same person is in charge of its future as before. A site that depends on one owner's patience is a good reason to check on anything you left there.
+
+## Is your old Tumblr blog still there?
+
+Probably, unless you or Tumblr deleted it, but the address may have changed. Tumblr asks people to use an account at least once a year, and says it may mark the others dormant. Its guidelines say dormant content will be "archived exactly as you left it", but the URL will be "released for someone else to use".
+
+So a stranger's posts at your old address do not prove that yours are gone. Try logging in with the email you used back then before you give up on it.
+
+Once you are in, save a copy. The export tool works only on the website, not in the apps:
+
+- Open Settings and choose the blog in the right sidebar.
+
+- Scroll to Export and click the export button for that blog.
+
+- Wait for processing to finish, then click Download backup to get a ZIP file.
+
+The file holds your posts, drafts, private posts, uploaded images and videos, and message conversations. It does not include posts you liked. Tumblr keeps each backup for only 3 days, allows 4 exports per blog per month, and makes you export every blog separately.
+
+Deleted accounts are harder. Under a policy announced on June 3, 2026, an account deleted after that date can be restored within 30 days by contacting support. A deleted side blog cannot. With the old posts safe, the remaining question is whether to start posting again.
+
+## What does Tumblr cost to use in 2026?
+
+Tumblr is free with ads, and the paid tier is optional. These were the prices in September 2026:
+
+PlanPriceWhat you get
+Free$0Blogs, reblogs, messages and exports, with ads
+Premium, monthly$6.99 a monthNo typical ads, higher posting limits, saved post collections, animated avatars
+Premium, yearly$69.99 a yearThe same perks, for about $14 less than 12 monthly payments
+
+The habits of the old site survive. You can still follow blogs and reblog with a comment on top, and Mullenweg promised in 2023 that a "Chronological feed will always be an option."
+
+Other blogging and photo sites of that era had their own second lives, including LiveJournal under its Russian owners (https://404memoryfound.com/posts/what-happened-to-livejournal-blogging-platform.html) and Flickr after Yahoo let go of it (https://404memoryfound.com/posts/what-happened-to-flickr-yahoo-photo-sharing.html). Tumblr's is the strangest bargain of the three: a billion-dollar purchase that ended up costing its latest owner far more to run than to buy.
 
 ## Frequently Asked Questions
 
-### Is Tumblr still around in 2026?
-
-Yes. Tumblr is still online in 2026 and still hosts about half a billion blogs. It has been owned by Automattic, the company behind WordPress.com, since August 2019, and it remains free to use.
-
 ### Who owns Tumblr now?
 
-Automattic owns Tumblr. Verizon announced the sale on August 12, 2019 at a reported price of about $3 million, six years after Yahoo bought Tumblr for $1.1 billion in May 2013. Automattic chief executive Matt Mullenweg said in 2025 that Tumblr still costs more to run than it generates in revenue.
+Automattic owns Tumblr in 2026, alongside WordPress.com and WooCommerce. It agreed to buy the site from Verizon on August 12, 2019. Automattic is led by WordPress co-founder Matt Mullenweg, who controls about 84 percent of the company's vote, according to TechCrunch in September 2026.
 
-### Why did Tumblr ban adult content in 2018?
+### Is Tumblr still around in 2026?
 
-Tumblr's adult content ban took effect on December 17, 2018, while the site was owned by Verizon. The filter that enforced it also caught artwork, fan work and discussions of sexuality. SimilarWeb counted 521 million visits to Tumblr in December 2018 and 370 million in February 2019.
+Yes, Tumblr is still around, with a website and mobile apps that were receiving updates in November 2026. Automattic counted more than 500 million blogs on it in October 2025, though that total is every blog hosted, not active users. The last active figure it shared was 11.5 million people a month, in November 2023.
+
+### Does Tumblr delete inactive blogs?
+
+Tumblr's guidelines say an account unused for a year may be marked dormant, not erased. The posts are archived as they were, but the blog's URL can be released to another user. Logging in at least once a year is what Tumblr asks for, and an export gives you a copy that does not depend on the site.
 
 **Sources:**
 - Yahoo! Inc., Form 8-K Exhibit 99.1: Yahoo! to Acquire Tumblr (May 20, 2013): https://www.sec.gov/Archives/edgar/data/0001011006/000119312513227769/d541686dex991.htm
+- Yahoo! Inc., Form 10-K for 2015 (first Tumblr goodwill impairment): https://www.sec.gov/Archives/edgar/data/0001011006/000119312516483790/d12894d10k.htm
 - Yahoo! Inc., Form 10-Q for the quarter ended June 30, 2016 (Tumblr impairment charges): https://www.sec.gov/Archives/edgar/data/0001011006/000119312516675348/d192816d10q.htm
-- Fast Company: Tumblr has lost 100 million monthly page views since banning porn (2019): https://www.fastcompany.com/90320659/tumblr-has-lost-100-million-monthly-page-views-since-banning-porn
+- Wikipedia: Tumblr (launch, ownership dates, 2018 ban and March 2026 reblog change): https://en.wikipedia.org/wiki/Tumblr
+- TechCrunch: Tumblr booted from App Store (November 2018): https://techcrunch.com/2018/11/19/tumblr-booted-from-app-store-due-to-child-porn
+- The Next Web: Tumblr's traffic after the adult content ban (March 2019): https://thenextweb.com/news/tumblr-traffic-dropped-by-nearly-100m-the-month-after-it-banned-porn
+- PinkNews: Tumblr suffers 150 million drop in traffic (March 2019): https://thepinknews.com/2019/03/14/tumblr-suffers-150-million-drop-traffic-porn-ban/
 - TechCrunch: Verizon is selling Tumblr to WordPress parent Automattic (August 2019): https://techcrunch.com/2019/08/12/verizon-is-selling-tumblr-to-wordpress-parent-automattic
+- TechCrunch: Tumblr is losing $30M each year, CEO says (July 2023): https://techcrunch.com/2023/07/12/tumblr-is-losing-30m-each-year-ceo-says
+- TechCrunch: Automattic CEO details Tumblr's future after re-org (November 2023): https://techcrunch.com/2023/11/10/automattic-ceo-matt-mullenweg-details-tumblrs-future-after-re-org/
+- TechCrunch: Automattic puts Tumblr migration to WordPress on hold (July 2025): https://techcrunch.com/2025/07/01/automattic-puts-tumblr-migration-to-wordpress-on-hold/
 - TechCrunch: Automattic CEO calls Tumblr his 'biggest failure' so far (October 2025): https://finance.yahoo.com/news/automattic-ceo-calls-tumblr-biggest-162150009.html
+- TechCrunch: Automattic confirms Mullenweg has returned as CEO (September 12, 2026): https://techcrunch.com/2026/09/12/automattic-confirms-mullenweg-has-returned-as-ceo-after-attempted-ouster-by-board/
+- TechCrunch: Automattic has a new board (September 25, 2026): https://techcrunch.com/2026/09/25/automattic-has-a-new-board-after-failed-attempt-to-put-ceo-on-leave/
+- Tumblr: Community Guidelines (dormancy and mature content): https://www.tumblr.com/policy/user-guidelines
+- Tumblr Help Center: Export your blog: https://help.tumblr.com/export-your-blog/
+- Tumblr: Changes blog (2026 updates and account recovery): https://changes.tumblr.com/
+- Tumblr Help Center: Tumblr Premium: https://help.tumblr.com/premium/
+- The Geeks Club: Tumblr pricing, checked September 22, 2026: https://www.thegeeksclub.com/platforms/tumblr/pricing/
 
 ---
 
