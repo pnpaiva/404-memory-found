@@ -2074,6 +2074,16 @@
   "thumb": "/img/thumb/petsmart-november-2024-sarah-stierch-bf3f8e.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/DECAlphaServer2100APed.jpg/1280px-DECAlphaServer2100APed.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:DECAlphaServer2100APed.jpg",
+  "ext": "jpg",
+  "file": "/img/decalphaserver2100aped-c45c01.jpg",
+  "height": 1367,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/decalphaserver2100aped-c45c01.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Doom_Disks_%282954946319%29.jpg/1280px-Doom_Disks_%282954946319%29.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Doom_Disks_%282954946319%29.jpg",
   "ext": "jpg",
@@ -2584,6 +2594,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/motorolastartac-db0125.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Laserdisc-rot01.JPG/1280px-Laserdisc-rot01.JPG": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Laserdisc-rot01.JPG",
+  "ext": "jpg",
+  "file": "/img/laserdisc-rot01-367920.jpg",
+  "height": 1007,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/laserdisc-rot01-367920.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Kmart_Bridgehampton%2C_NY_38_%2853493436922%29.jpg/960px-Kmart_Bridgehampton%2C_NY_38_%2853493436922%29.jpg": {
