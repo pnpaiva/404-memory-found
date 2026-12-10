@@ -2867,6 +2867,16 @@
   "thumb": "/img/thumb/first-web-server-48bc6f.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/1280px-GameCube-Set.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg",
+  "ext": "jpg",
+  "file": "/img/gamecube-set-d91745.jpg",
+  "height": 718,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/gamecube-set-d91745.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/960px-GameCube-Set.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg",
   "ext": "jpg",
@@ -3329,6 +3339,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/the-hollywood-antiques-store-in-eugene-oregon-414bef.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Xbox-Console-wDuke-R.jpg/1280px-Xbox-Console-wDuke-R.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-R.jpg",
+  "ext": "jpg",
+  "file": "/img/xbox-console-wduke-r-2706c6.jpg",
+  "height": 564,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/xbox-console-wduke-r-2706c6.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Commodore-64_front_and_back.JPG/960px-Commodore-64_front_and_back.JPG": {

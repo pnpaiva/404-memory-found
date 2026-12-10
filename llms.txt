@@ -125,7 +125,7 @@ Every article is written under a pen name by the site's editorial team, sourced 
 - [Why Netscape Navigator Lost to Internet Explorer](https://404memoryfound.com/posts/how-netscape-lost-the-browser-war.html): Netscape Navigator lost to Internet Explorer because Microsoft gave IE away inside Windows. Its usage fell from 76% in 1997 to 19% by 2000.
 - [Did Blockbuster Turn Down Netflix for $50 Million?](https://404memoryfound.com/posts/blockbuster-netflix-acquisition.html): Blockbuster did turn down Netflix for $50 million in 2000. Netflix booked $45.2 billion of revenue in 2025; EchoStar owns the Blockbuster name now.
 - [Did Yahoo Turn Down Google for $1 Million in 1998?](https://404memoryfound.com/posts/yahoo-rejected-google.html): Yahoo never bought Google and Google never bought Yahoo. The $1 million story is thinly sourced, and the real offer in 2002 was $3 billion.
-- [Did Microsoft Try to Buy Nintendo? The 1999 Letter](https://404memoryfound.com/posts/microsoft-tried-buy-nintendo.html): Microsoft tried to buy Nintendo in 1999 and Nintendo refused. The October 20 letter survives, and Nintendo is still independent in 2026.
+- [Did Microsoft Try to Buy Nintendo? The Letter and the Laugh](https://404memoryfound.com/posts/microsoft-tried-buy-nintendo.html): Microsoft tried to buy Nintendo in 1999 and Nintendo laughed it off. The October 20 letter survives, and Nintendo is still independent in 2026.
 
 ## Hardware
 - [Hasbro VideoNow: What the Players and Discs Are Worth Now](https://404memoryfound.com/posts/hasbro-videonow-worth.html): A used Hasbro VideoNow Color usually sells for about $19 to $40, discs for about $8 to $20. Sealed players and the VideoNow Jr. bring the most.
@@ -424,7 +424,7 @@ Every article is written under a pen name by the site's editorial team, sourced 
 - [Why the Nintendo GameCube Lost the Console War](https://404memoryfound.com/posts/why-nintendo-gamecube-lost-console-war.html): The Nintendo GameCube sold 21.74 million units to the PlayStation 2's 155 million and died in 2007. Its games returned on Switch 2 in June 2025.
 - [Tamagotchi at 30: Yes, Bandai Still Makes Them](https://404memoryfound.com/posts/tamagotchi-digital-pet-that-made-us-feel.html): Tamagotchi turns 30 on November 23, 2026, and Bandai still makes it. New models cost $44.99 to $59.99 and 1997 originals fetch $40 to $50.
 - [Why Sega Stopped Making Consoles After Dreamcast](https://404memoryfound.com/posts/why-sega-stopped-making-consoles-dreamcast.html): Sega stopped making consoles on January 31, 2001, after the Dreamcast sold 9.13 million units. It still builds none in 2026, and says it will not.
-- [Did Microsoft Try to Buy Nintendo? The 1999 Letter](https://404memoryfound.com/posts/microsoft-tried-buy-nintendo.html): Microsoft tried to buy Nintendo in 1999 and Nintendo refused. The October 20 letter survives, and Nintendo is still independent in 2026.
+- [Did Microsoft Try to Buy Nintendo? The Letter and the Laugh](https://404memoryfound.com/posts/microsoft-tried-buy-nintendo.html): Microsoft tried to buy Nintendo in 1999 and Nintendo laughed it off. The October 20 letter survives, and Nintendo is still independent in 2026.
 
 ## Software & Apps
 - [Is Mavis Beacon a Real Person? The 1987 Answer](https://404memoryfound.com/posts/mavis-beacon-real-person.html): Mavis Beacon is not a real person. The Software Toolworks invented her in 1987 and paid the model on the box a flat $500, with no royalties.
