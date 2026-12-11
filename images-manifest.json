@@ -139,6 +139,16 @@
   "thumb": "/img/thumb/shawn-fanning-joi-ito-d5ee1d.jpg",
   "width": 792
  },
+ "https://upload.wikimedia.org/wikipedia/commons/2/2b/Gizmondo_on_Regent_Street.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Gizmondo_on_Regent_Street.jpg",
+  "ext": "jpg",
+  "file": "/img/gizmondo-on-regent-street-bde8c8.jpg",
+  "height": 768,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/gizmondo-on-regent-street-bde8c8.jpg",
+  "width": 1024
+ },
  "https://upload.wikimedia.org/wikipedia/commons/2/2c/%D0%A4%D0%B8%D1%86%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%BA_%26_%D0%9D%D0%BE%D1%81%D0%B8%D0%BA_3.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D1%86%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%BA_%26_%D0%9D%D0%BE%D1%81%D0%B8%D0%BA_3.jpg",
   "ext": "jpg",
@@ -1130,6 +1140,16 @@
   "thumb": "/img/thumb/ps2-versions-104426.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Ferrari_Enzo_6.jpg/1280px-Ferrari_Enzo_6.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Ferrari_Enzo_6.jpg",
+  "ext": "jpg",
+  "file": "/img/ferrari-enzo-6-e46c27.jpg",
+  "height": 914,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/ferrari-enzo-6-e46c27.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Nokia_3310_original.JPG/960px-Nokia_3310_original.JPG": {
   "commons": "https://commons.wikimedia.org/wiki/File:Nokia_3310_original.JPG",
   "ext": "jpg",
@@ -1229,6 +1249,16 @@
   "requested": 1280,
   "status": "ok",
   "thumb": "/img/thumb/sega-genesis-mini-02-9c8ee5.jpg",
+  "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Gizmondo.jpg/1280px-Gizmondo.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Gizmondo.jpg",
+  "ext": "jpg",
+  "file": "/img/gizmondo-44777a.jpg",
+  "height": 837,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/gizmondo-44777a.jpg",
   "width": 1280
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Michael_Ian_Black_Storytellers_Tribeca-01.jpg/1280px-Michael_Ian_Black_Storytellers_Tribeca-01.jpg": {
