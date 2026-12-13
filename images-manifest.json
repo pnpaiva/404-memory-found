@@ -289,6 +289,16 @@
   "thumb": "/img/thumb/smart-net-advertisement-offering-service-packages-a7a95c.jpg",
   "width": 753
  },
+ "https://upload.wikimedia.org/wikipedia/commons/5/50/Inside_Montgomery_Ward_November_2011_%288674005612%29.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Inside_Montgomery_Ward_November_2011_%288674005612%29.jpg",
+  "ext": "jpg",
+  "file": "/img/inside-montgomery-ward-november-2011-8674005612-85ef1b.jpg",
+  "height": 720,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/inside-montgomery-ward-november-2011-8674005612-85ef1b.jpg",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/5/55/Bliss_hill_July_2017.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Bliss_hill_July_2017.jpg",
   "ext": "jpg",
@@ -358,6 +368,16 @@
   "status": "ok",
   "thumb": "/img/thumb/anbernic-rg40xx-71f92f.jpg",
   "width": 1280
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/6/6c/Montgomery_Ward_bicycle_advertisement%2C_Munsey%27s_Magazine%2C_April_1895.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Montgomery_Ward_bicycle_advertisement%2C_Munsey%27s_Magazine%2C_April_1895.jpg",
+  "ext": "jpg",
+  "file": "/img/montgomery-ward-bicycle-advertisement-munsey-s-magazine-apri-3a32cb.jpg",
+  "height": 465,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/montgomery-ward-bicycle-advertisement-munsey-s-magazine-apri-3a32cb.jpg",
+  "width": 956
  },
  "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sierra_and_LucasArts_%286121004054%29.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Sierra_and_LucasArts_%286121004054%29.jpg",
