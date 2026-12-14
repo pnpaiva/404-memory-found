@@ -5,9 +5,21 @@
     <link>https://404memoryfound.com/</link>
     <description>What happened to the gadgets, games, stores and websites of the 90s and 2000s: who owns them now, what they&#x27;re worth, and how to still play, use or visit them today.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://404memoryfound.com/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <item>
+      <title>Are AOL CDs Worth Anything? What Collectors Pay Now</title>
+      <link>https://404memoryfound.com/posts/aol-cds-worth-anything.html</link>
+      <guid isPermaLink="true">https://404memoryfound.com/posts/aol-cds-worth-anything.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Dana Reyes</dc:creator>
+      <description>Most AOL CDs sell for $1 to $2 in 2026. Co-branded discs, boxed editions and sealed tins bring more, and a few ultra-rare ones pass $100.</description>
+      <enclosure url="https://404memoryfound.com/pins/aol-cds-worth-anything.jpg" length="296972" type="image/jpeg"/>
+      <media:content url="https://404memoryfound.com/pins/aol-cds-worth-anything.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+      <category>Internet Culture</category>
+      <category>Money &amp; Tech</category>
+    </item>
     <item>
       <title>Gizmondo Value: What the Ferrari Crash Handheld Sells For</title>
       <link>https://404memoryfound.com/posts/gizmondo-handheld-worth.html</link>
@@ -237,18 +249,6 @@
       <media:content url="https://404memoryfound.com/pins/tiger-electronics-handhelds-value.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
       <category>Gaming</category>
       <category>Hardware</category>
-    </item>
-    <item>
-      <title>WinZip Price in 2026 vs the $29 It Asked in 1991</title>
-      <link>https://404memoryfound.com/posts/winzip-price-shareware-cost.html</link>
-      <guid isPermaLink="true">https://404memoryfound.com/posts/winzip-price-shareware-cost.html</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Theo Lindqvist</dc:creator>
-      <description>WinZip price in 2026: about $35 a year for Standard, more than the $29 the whole program cost outright in 1991. Corel still sells it, Vector-backed.</description>
-      <enclosure url="https://404memoryfound.com/pins/winzip-price-shareware-cost.jpg" length="273667" type="image/jpeg"/>
-      <media:content url="https://404memoryfound.com/pins/winzip-price-shareware-cost.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
-      <category>Software &amp; Apps</category>
-      <category>Then vs Now</category>
     </item>
   </channel>
 </rss>
