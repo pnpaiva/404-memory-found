@@ -1,13 +1,14 @@
-# Link report, 2026-12-07
+# Link report, 2026-12-15
 
-239 posts, 948 internal body links, 1573 distinct external URLs.
+242 posts, 955 internal body links, 1627 distinct external URLs.
 
 ## Broken internal links
 
 None.
 
-## Posts with fewer than two inbound body links (64)
+## Posts with fewer than two inbound body links (66)
 
+- 0 inbound: aol-cds-worth-anything
 - 0 inbound: aol-youve-got-mail-voice-elwood-edwards
 - 0 inbound: boston-market-locations-left
 - 0 inbound: broadcast-com-yahoo-billion-dollar-deal
@@ -15,17 +16,18 @@ None.
 - 0 inbound: divx-circuit-city-dvd-format
 - 0 inbound: flip-video-camcorder-cisco-shutdown
 - 0 inbound: flooz-com-internet-currency-collapse
+- 0 inbound: gizmondo-handheld-worth
 - 0 inbound: hasbro-videonow-worth
 - 0 inbound: is-kinkos-still-around
 - 0 inbound: is-toonami-still-on-tv
 - 0 inbound: mavis-beacon-real-person
 - 0 inbound: philips-cd-i-worth-today
 - 0 inbound: rainforest-cafe-locations-left
-- 0 inbound: sears-wish-book-archive-old-catalogs
 - 0 inbound: silly-bandz-worth-anything
 - 0 inbound: skymall-still-around-who-owns-it
 - 0 inbound: sony-aibo-robot-dog-today
 - 0 inbound: t-mobile-sidekick-danger-hiptop
+- 0 inbound: talkboy-home-alone-2-worth
 - 0 inbound: teddy-ruxpin-value-1985
 - 0 inbound: trapper-keeper-value-vintage
 - 0 inbound: webkinz-worth-anything
@@ -41,7 +43,6 @@ None.
 - 0 inbound: windows-movie-maker-still-available
 - 1 inbound: dial-up-modem-sound-explained
 - 1 inbound: does-yahoo-answers-still-exist
-- 1 inbound: ebay-broken-laser-pointer-to-global-marketplace
 - 1 inbound: etoys-com-who-owns-it-now
 - 1 inbound: everquest-still-active-2026
 - 1 inbound: funcoland-stores-what-happened
@@ -57,6 +58,7 @@ None.
 - 1 inbound: nextel-direct-connect-chirp-shutdown
 - 1 inbound: nortel-networks-bankruptcy-patents-sold
 - 1 inbound: payphones-left-united-states
+- 1 inbound: sears-wish-book-archive-old-catalogs
 - 1 inbound: sega-nomad-handheld-genesis
 - 1 inbound: sony-memory-stick-still-made
 - 1 inbound: virgin-megastore-stores-left
@@ -73,10 +75,8 @@ None.
 - 1 inbound: winzip-price-shareware-cost
 - 1 inbound: y2k-bug-what-actually-happened
 
-## Dead external links (83)
+## Dead external links (79)
 
-- ERR Remote end closed connection without response http://www.obsoletemedia.org/personal-video-disk/  (in hasbro-videonow-worth)
-- 502 https://aimgroup.com/2025/03/12/craigslist-revenue-drops-once-more-rival-mercari-unable-to-pull-in-front/  (in what-happened-to-craigslist-ugliest-website-worth-billions)
 - ERR [Errno -2] Name or service not known https://altaba.gcs-web.com/news-releases/news-release-details/yahoo-introduces-yahoo-answers-beta-service-enables-people-tap  (in does-yahoo-answers-still-exist)
 - ERR [Errno -2] Name or service not known https://altaba.gcs-web.com/node/28766/html  (in broadcast-com-yahoo-billion-dollar-deal)
 - ERR The read operation timed out https://corporate.comcast.com/news-information/news-feed/att-broadband-to-merge-with-comcast-corporation-in-72-billion-transaction  (in what-happened-to-excite-at-home-broadband)
@@ -96,6 +96,7 @@ None.
 - 503 https://money.cnn.com/2000/03/02/technology/palm/  (in what-happened-to-palm-pilot-pda)
 - 503 https://money.cnn.com/2000/04/26/deals/funco/  (in funcoland-stores-what-happened)
 - 503 https://money.cnn.com/2000/08/18/deals/kozmo/  (in what-happened-to-kozmo-com-delivery)
+- 503 https://money.cnn.com/2001/11/16/technology/gamecube/index.htm  (in microsoft-tried-buy-nintendo)
 - 503 https://money.cnn.com/2007/04/30/technology/flipvideo/index.htm  (in flip-video-camcorder-cisco-shutdown)
 - 503 https://money.cnn.com/2009/01/16/news/companies/circuit_city/index.htm  (in what-happened-to-circuit-city-electronics)
 - 503 https://money.cnn.com/2011/07/18/news/companies/borders_liquidation/index.htm  (in who-owns-borders-now-bookstore)
@@ -103,9 +104,7 @@ None.
 - 503 https://money.cnn.com/2015/12/07/media/skymall-returns-from-bankruptcy/index.html  (in skymall-still-around-who-owns-it)
 - 503 https://money.cnn.com/galleries/2010/technology/1003/gallery.dot_com_busts/7.html  (in flooz-com-internet-currency-collapse)
 - 503 https://money.cnn.com/magazines/fortune/fortune_archive/1995/06/12/203837/index.htm  (in packard-bell-computer-brand-today)
-- ERR Remote end closed connection without response https://obsoletemedia.org/iomega-zip-750/  (in what-happened-to-iomega-zip-drives)
 - ERR The read operation timed out https://serenescreen.com/about.html  (in what-happened-to-screensavers-flying-toasters)
-- ERR Remote end closed connection without response https://shmuplations.com/yokoi/  (in buy-working-game-boy-2026, what-happened-to-game-boy-nintendo-handheld)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=atari+2600  (in who-owns-atari-now)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=atari+lynx  (in what-happened-to-atari-lynx-handheld)
 - 404 https://stoneagegamer.com/catalogsearch/result/?q=cd-i  (in philips-cd-i-worth-today)
@@ -118,19 +117,19 @@ None.
 - 404 https://support.google.com/chat/answer/14310347  (in why-google-plus-actually-failed)
 - 404 https://support.google.com/glass-enterprise/customer/answer/13417888  (in why-google-glass-actually-failed)
 - 404 https://thenextweb.com/news/the-first-ecommerce-transaction-wasnt-a-pizza-hut-pizza-or-weed-it-was-a-sting-cd  (in first-online-purchase-pizza)
-- 503 https://wiki.archiveteam.org/index.php/Angelfire  (in what-happened-to-lycos-search-engine)
-- 503 https://wiki.archiveteam.org/index.php/Google_Reader  (in what-happened-to-google-reader-rss)
+- 404 https://thenextweb.com/news/tumblr-traffic-dropped-by-nearly-100m-the-month-after-it-banned-porn  (in what-happened-to-tumblr-yahoo-billion-dollar-mistake)
 - ERR [Errno -2] Name or service not known https://www.businessinsider.in/Microsoft-had-a-secret-genius-reason-for-making-an-encyclopedia-in-the-nineties/articleshow/49824616.cms  (in what-happened-to-microsoft-encarta)
 - ERR [Errno -2] Name or service not known https://www.businessinsider.in/sears-will-not-be-printing-its-iconic-holiday-wish-book-one-year-after-bringing-it-back-from-the-dead-take-a-look-at-the-catalogs-through-the-years-/articleshow/66381614.cms  (in sears-wish-book-archive-old-catalogs)
-- 404 https://www.c-span.org/program/senate-committee/video-game-violence/129470  (in what-happened-to-sega-cd-add-on)
 - ERR The read operation timed out https://www.callofduty.com/blog/2026/08/call-of-duty-modern-warfare-4-nintendo-switch-2-beta  (in microsoft-tried-buy-nintendo)
 - ERR The read operation timed out https://www.cbc.ca/news/science/betamax-death-sony-1.3312556  (in betamax-vs-vhs-format-war)
 - 404 https://www.federalregister.gov/documents/2018/03/15/2018-05201-modernization-of-payphone-compensation-rules  (in payphones-left-united-states)
-- 503 https://www.gog.com/blog/the-gog-preservation-program/  (in run-90s-pc-games-windows-11)
-- 503 https://www.gog.com/pressroom/making-games-live-forever-together/  (in run-90s-pc-games-windows-11)
+- ERR [Errno 104] Connection reset by peer https://www.gsmarena.com/motorola_razr_v3i-1352.php  (in motorola-razr-v3-coolest-phone-ever-made)
+- ERR [Errno 104] Connection reset by peer https://www.gsmarena.com/motorola_razr_v3xx-1648.php  (in motorola-razr-v3-coolest-phone-ever-made)
+- 503 https://www.gsmarena.com/motorola_v3-853.php  (in motorola-razr-v3-coolest-phone-ever-made)
+- ERR [Errno 104] Connection reset by peer https://www.gsmarena.com/nokia_3310-192.php  (in what-happened-to-nokia-3310)
 - ERR The read operation timed out https://www.itv.com/news/update/2012-06-13/greatly-saddened-habbo-hotel-ceo-suspends-chats-following-accusations/  (in is-habbo-hotel-still-around)
-- ERR timed out https://www.mediaplaynews.com/big-box-retailers-grapple-with-abandoned-redbox-kiosks-dvd-movies/  (in is-redbox-still-around-kiosks)
-- ERR timed out https://www.mediaplaynews.com/dvdinbox-carries-on-the-rental-by-mail-legacy-of-netflix/  (in netflix-dvd-mail-service-shutdown)
+- ERR The read operation timed out https://www.mactech.com/1998/02/27/md1-apple-discontinues-newton-os-development/  (in what-happened-to-apple-newton)
+- ERR The read operation timed out https://www.mactech.com/2001/08/01/sony-cuts-memory-stick-prices  (in sony-memory-stick-still-made)
 - ERR The read operation timed out https://www.nasdaq.com/press-release/capital-one-completes-acquisition-discover-2025-05-18  (in who-owns-sears-now-stores-left)
 - ERR The read operation timed out https://www.npr.org/2018/12/11/675529798/with-52-5-million-users-data-exposed-on-google-google-quickens-shutdown  (in why-google-plus-actually-failed)
 - ERR The read operation timed out https://www.npr.org/2023/12/15/1219737658/why-do-doctors-still-use-pagers  (in pagers-still-used-today)
@@ -144,7 +143,6 @@ None.
 - 404 https://www.sec.gov/Archives/edgar/data/0000850209/000085020997000006/0000850209-97-000006.txt/seq-2  (in is-woolworth-still-in-business)
 - 404 https://www.sec.gov/Archives/edgar/data/0000924919/000095017200001793/0002.txt  (in rainforest-cafe-locations-left)
 - 404 https://www.segasammy.co.jp/cms/wp-content/uploads/pdf/en/ir/20260512_q4_presentation_en.pdf  (in is-sega-still-making-games)
-- 502 https://www.sillybandzonline.com/product/mega-case-of-sillybandz-576-packs/  (in silly-bandz-worth-anything)
 - 404 https://www.thehenryford.org/collections-and-research/digital-collections/artifact/449925  (in why-pets-com-failed-dot-com-bubble)
 - 404 https://www.verizon.com/about/news/press-releases/new-york-last-state-see-payphone-price-change  (in payphones-left-united-states)
 - ERR The read operation timed out https://www.washingtonpost.com/archive/business/1990/11/03/dissident-prodigy-users-cut-off-from-network/0af0e589-5435-4395-95ec-27e99ad1fce3/  (in what-happened-to-prodigy-online-service)
