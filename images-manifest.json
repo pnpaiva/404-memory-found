@@ -1713,6 +1713,16 @@
   "thumb": "/img/thumb/creative-nomad-jukebox-2-ee2f8a.jpg",
   "width": 1280
  },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/AIM_logo.svg/1280px-AIM_logo.svg.png": {
+  "commons": "https://commons.wikimedia.org/wiki/File:AIM_logo.svg",
+  "ext": "png",
+  "file": "/img/aim-logo-93d8e9.png",
+  "height": 710,
+  "requested": 1280,
+  "status": "ok",
+  "thumb": "/img/thumb/aim-logo-93d8e9.png",
+  "width": 1280
+ },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/EMac.JPG/960px-EMac.JPG": {
   "commons": "https://commons.wikimedia.org/wiki/File:EMac.JPG",
   "ext": "jpg",

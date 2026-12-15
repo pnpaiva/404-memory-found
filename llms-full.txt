@@ -22438,86 +22438,147 @@ Apple Inc. is owned by its shareholders and trades on Nasdaq as AAPL, with index
 
 ---
 
-# Is AIM Still Around? AOL Instant Messenger in 2026
+# Can You Still Use AIM? How to Sign On in 2026
 
 URL: https://404memoryfound.com/posts/what-happened-to-aim-aol-instant-messenger.html
 Author: Theo Lindqvist (404 Memory Found)
-Published: 2026-03-22  Updated: 2026-10-29
+Published: 2026-03-22  Updated: 2026-12-15
 Topics: Software & Apps, Internet Culture
 
-**Summary:** AOL Instant Messenger, the chat client almost everyone called AIM, no longer exists. Oath, the Verizon unit that owned AOL, closed the service on December 15, 2017 after 20 years and never launched a replacement. The AOL brand behind it has belonged to the Italian software company Bending Spoons since January 2, 2026.
+**Summary:** You can still use AIM in 2026, just not AOL's version: AOL Instant Messenger shut down on December 15, 2017, and its accounts and buddy lists were deleted. Original AIM clients now sign on to volunteer revival servers such as NINA, or to an Open OSCAR Server you host yourself, after one change to the host setting.
 
 **Key facts:**
 - Launched: May 1997, by America Online
-- Status today: Shut down. No official service since December 15, 2017
+- Status today: AOL service shut December 15, 2017; revival servers run the old clients
 - Owner today: AOL brand held by Bending Spoons, deal completed January 2, 2026
+- Best client today: AIM 5.9.6089 on Windows 10 and 11, with one host change
 - Peak users: 36 million active users in 2001, about 500,000 monthly visitors by 2017
-- What replaced it: Phone texting, Facebook messaging, later Discord and iMessage
 
-## Who actually built AOL Instant Messenger?
+## Can you still use AIM in 2026?
 
-AOL Instant Messenger came off AOL's engineering floor rather than out of a product plan. Barry Appelman, an AOL engineer who had worked on early TCP/IP standards at IBM, built the Buddy List: the panel that showed which of your friends were signed on at that moment.
+Yes, but not on AOL's servers. AOL Instant Messenger itself has been offline since December 15, 2017, and the screen names and buddy lists stored there were not carried over anywhere. What works in 2026 is the original AIM software pointed at a volunteer-run server that speaks OSCAR, the protocol AIM always used.
 
-"Buddy List was done without telling anybody, because we didn't have any product management then," Appelman told Mashable in 2014, in an interview Smithsonian Magazine quoted again in 2022. "So I just decided to do it." His first version broke often enough that colleagues called it the Buggy List.
+There are two practical routes. NINA is a public revival network from the team behind Escargot, the MSN Messenger revival (https://404memoryfound.com/posts/what-happened-to-msn-messenger.html), and its home page said in December 2026 that "All services are free, even for new users!" Open OSCAR Server is free, MIT-licensed software you run yourself for a private network of friends.
 
-By 1997 he had it working and filed a US patent application for what the paperwork called "User definable on-line co-user lists." Strip the legal phrasing and that is the buddy list, and every contact panel in every messaging app since has worked the same way: a list of people, each one marked present or absent.
+RouteClients that workCost (Dec. 2026)Catch
+NINA public serverAIM 1.0 to 7.5, AIM 8, TOC and WebAPI clientsFreeNew registration; your old buddies are not there
+NINA in a browserThe AIM 8 web client at client.nina.chatFreeThe later AIM look, not the 2002 one
+Open OSCAR Server, self-hostedWindows AIM 1.x to 7.x, Pidgin, ICQ 98 to ICQ 5, iOS and Android AIMFree, MIT licenseYou run the server; only people you let in can sign on
 
-AOL released AOL Instant Messenger in May 1997. The decision that mattered was giving the client away to anyone with an internet connection instead of only to paying AOL subscribers. A teenager on a rival dial-up service could download it, pick a screen name and talk to AOL members for free. AIM grew fastest outside AOL's own walls, which is precisely what AOL's subscription business was not built to reward.
+The quickest of these needs one changed setting on the old sign-on screen.
 
-## How big did AIM get, and how fast did it empty out?
+## How do you sign on to AIM in 2026, step by step?
 
-AIM peaked as a desktop product. MIT Technology Review put the high point at 36 million active users in 2001, and reported that by the summer of 2017 the service was down to roughly 500,000 unique visitors a month. The collapse took 16 years, and almost nobody watched it happen.
+The NINA route works with the classic AIM 5.x clients most people remember. These steps follow NINA's own connection guide for AIM 1.0 through 5.9.
 
-The culture around it grew faster than the feature list. Screen names worked as pseudonyms years before real-name social networks arrived. Away messages were status updates before the phrase existed: song lyrics, inside jokes, a note that dinner was happening. The buddy icon was a profile picture. Sorting buddies into groups was the first social graph most American teenagers ever edited by hand.
+- Step 1: Register a screen name on NINA's registration page at nina.chat. Escargot users can sign on with their Escargot username and the password they use for MSN.
 
-AIM also normalized the small signals that chat apps still use: presence, typing indicators, one-to-one windows stacked across a desktop, file transfers between friends. MSN Messenger (https://404memoryfound.com/posts/what-happened-to-msn-messenger.html), Yahoo (https://404memoryfound.com/posts/does-yahoo-messenger-still-exist.html) Messenger and ICQ competed hard for the same users, and none of them held a monopoly. In American schools through the early 2000s, though, the default question was which screen name you used.
+- Step 2: Install an AIM client. NINA hosts the old installers on its download page; pick any version from 1.0 to 5.9.
 
-## Is AIM still in business in 2026?
+- Step 3: Change the host. On the sign-on window, click Setup, set the host name to login.oscar.nina.chat and leave the port at 5190.
 
-No. AOL Instant Messenger has not run since December 15, 2017. Oath, the Verizon unit that then owned both AOL and Yahoo, announced the shutdown on October 6, 2017 and gave users about ten weeks of notice. When the servers went dark, stored buddy lists and account data went with them.
+- Step 4: Run the NINA Patcher so every feature works. NINA warns that Windows Defender may flag the patcher as a false positive.
 
-"AIM tapped into new digital technologies and ignited a cultural shift, but the way in which we communicate with each other has profoundly changed," wrote Michael Albers, Oath's vice president of communications product, in the announcement Variety reported that week.
+- Step 5: Sign on and add your friends again by screen name, because nothing from AOL's old buddy lists survived.
 
-The brand behind it kept moving. Verizon sold its AOL and Yahoo businesses to Apollo Global Management in 2021, and AOL still exists (https://404memoryfound.com/posts/does-aol-still-exist-today.html) as a going concern. The Italian software company Bending Spoons agreed to buy AOL Holdco I LLC on October 29, 2025, and "the acquisition was completed on January 2, 2026," according to the Form F-1 registration statement Bending Spoons filed with the US Securities and Exchange Commission. No purchase price was disclosed.
+For AIM 6.0 to 7.5 the order changes: quit AIM completely, including the system tray icon, run the patcher and choose Patch All. On AIM 6.2 or later, open Settings on the sign-on window and set the host to kdc.uas.nina.chat on port 443.
 
-That filing describes AOL as an email service, news portal and search engine with roughly 8 million daily and 30 million monthly active users, and it covers the share sale that turned Bending Spoons into a public company trading on the Nasdaq under the ticker BSP. Not one of those users is on AIM. The trademark now sits inside a company that sells email subscriptions.
+AIM 8, the last Windows client, needs one line of its config.xml file changed to point at NINA, or it can be skipped entirely by opening client.nina.chat in a browser. Not every old installer behaves on a modern PC, though, which makes the version you pick matter more than the server.
 
-## What actually killed AIM?
+## Which AIM versions work on Windows 11, Mac and Linux?
 
-Three pressures arrived at once. The iPhone shipped in 2007, and the generation coming up behind AIM was going to communicate online mainly from a phone. Once American teenagers had texting on a handset, coming home and signing on stopped being the way you reached anybody.
+AIM 5.x is the version Open OSCAR Server's guide recommends for the classic early-2000s experience, and AIM 5.9.6089 is the build it uses on Windows 10 and 11. It needs two fixes there: delete the file aimapi.dll from C:\Program Files (x86)\AIM after installing, and set aim.exe to Windows XP compatibility mode.
 
-Social networks then absorbed the function. Facebook and MySpace (https://404memoryfound.com/posts/is-myspace-still-around-today.html) put messaging inside the place people already spent their evenings, so a separate client and a separate screen name became an extra step rather than the point. AIM shipped mobile apps, but it was answering a question the market had already moved past.
+VersionRuns onWhat it needsServers
+AIM 5.9.6089Windows 10 and 11Delete aimapi.dll, XP compatibility mode, new hostNINA, Open OSCAR
+AIM 5.1.3036Linux and FreeBSD through WineInstall under Wine, new hostNINA, Open OSCAR
+AIM 6.0 to 7.5WindowsNINA Patcher; port 443 host from 6.2NINA, Open OSCAR
+AIM 8Windows or a browserconfig.xml edit, or client.nina.chatNINA
+iOS and Android AIM appsOld phones with the app still installedWebAPI host api.nina.chatNINA, Open OSCAR
 
-AOL's own attention was the third pressure. The company spent the 2000s inside the AOL and Time Warner merger and the long unwinding that followed, and its revenue came from dial-up subscriptions rather than from a free chat client whose biggest gains came from people who were not customers. AIM was strategically awkward at AOL for its entire life, and by the 2010s it had shed so much of its audience that there was little left to defend.
+The phone apps are the surprise. NINA says it supports "all versions of AIM including mobile apps," and Open OSCAR Server lists the iOS and Android clients under the WebAPI protocol AOL built for them.
 
-## Can you still log in to an AIM screen name today?
+Mac users have the thinnest options. Open OSCAR Server's guide points to a separate community project for a Mac client rather than giving steps of its own. For anyone who would rather not depend on a stranger's server at all, the same Windows clients can sign on to one running on their own computer.
 
-Not the original one. AOL deleted the service and its account data in December 2017, so an old screen name and password open nothing. What exists instead are independent servers that speak OSCAR, the protocol the classic AIM clients used.
+## How do you run your own AIM server with Open OSCAR Server?
 
-The actively maintained one is Open OSCAR Server, an MIT-licensed reimplementation written in Go that began life as Retro AIM Server and that anyone can host. Decades-old Windows clients connect to it without modification, and it also answers the TOC protocols that third-party clients such as Gaim and early versions of Miranda used. Private hobby networks have run on the same protocol family for years.
+Open OSCAR Server began life as Retro AIM Server, a reimplementation of AOL's server written in Go, and it runs on Windows 10 and 11, macOS on Intel or Apple Silicon, and 64-bit Linux. Its README says the project "is entirely non-commercial and does not generate any revenue or accept donations," and that it is "not affiliated with, endorsed by, or associated with AOL or Yahoo (https://404memoryfound.com/posts/who-owns-yahoo-now.html)! Inc."
 
-These are reconstructions, not a restoration. The project's own README states that it is "not affiliated with, endorsed by, or associated with AOL or Yahoo! Inc." Nobody's buddy list is waiting on these servers unless two people agree to install a 2002 client on purpose. What they preserve is the behavior: the sign-on sound, the window stack, the away message sitting there all afternoon. ICQ (https://404memoryfound.com/posts/what-happened-to-icq-instant-messenger.html) fans have the same option, because the same protocol family served both services.
+- Step 1: Download the latest Windows release from the project's GitHub Releases page and unzip it. The folder holds the program and a settings.env file.
+
+- Step 2: Open settings.env in Notepad. The default listener is 127.0.0.1 on port 5190, which only works on the same PC; for friends on your home network, swap in the PC's local IP address from ipconfig.
+
+- Step 3: Start open_oscar_server.exe and allow it through SmartScreen and Windows Defender Firewall when asked.
+
+- Step 4: In AIM, click Setup, then Connection under Sign On/Off, and enter the same host and port.
+
+- Step 5: Sign on with any screen name and password. By default the server creates the account on the spot.
+
+That open door is fine on a home network and wrong on the public internet. Setting DISABLE_AUTH=false in settings.env makes the server demand real passwords, and accounts are then created through its Management API.
+
+The same server also accepts Pidgin, the Windows ICQ clients from ICQ 98 to ICQ 5 and TOC-era clients such as Gaim, which is why ICQ (https://404memoryfound.com/posts/what-happened-to-icq-instant-messenger.html) fans use it too. A new server starts empty, though, which leaves the question most returning users actually have.
+
+## Can you get your old screen name, buddy list or chats back?
+
+Your old buddy list is gone for good. Fortune reported in December 2017 that "there is no way to save or export them," and AOL deleted the account data when the service closed. No revival server holds a copy, so a familiar screen name on NINA is a brand-new registration with the old spelling.
+
+The mail side was left alone. Oath told users in 2017 that they could keep sending and receiving email at their @aim.com addresses, so an old AIM name may still open an inbox even though it opens no messenger.
+
+Chat logs are the one thing you may still own, because they were saved on your computer, not on AOL's servers. Classic AIM 5.x did not log by itself; add-ons such as DeadAIM did, and a 2004 Forensic Focus forum post places those files at Documents and Settings, then your Windows user name, then My Documents\AIM Logs and a folder for each screen name. Later AIM versions had an IM Archives setting that stayed off until you switched it on and saved finished chats to the Documents folder.
+
+- On an old Windows PC, or a drive pulled from one, search for a folder named AIM Logs and open the subfolder named after your screen name.
+
+- If you chatted through Pidgin instead, its logs are well-formed HTML files that any browser opens.
+
+- On a Mac that ran Adium, look under ~/Library/Application Support/Adium 2.0/Users/Default/Logs.
+
+Those files are often the only record left of a service that, for a decade, carried a large share of American teenagers' conversations.
+
+## From the "Buggy List" to 36 million users
+
+AIM came off AOL's engineering floor rather than out of a product plan. Barry Appelman, an AOL engineer who had worked on early TCP/IP standards at IBM, built the Buddy List, the panel that showed which friends were signed on at that moment.
+
+"Buddy List was done without telling anybody, because we didn't have any product management then," Appelman told Mashable in 2014, in an interview Smithsonian Magazine quoted again in 2022. His first version broke often enough that colleagues called it the Buggy List.
+
+AOL released AOL Instant Messenger in May 1997 and gave the client away to anyone with an internet connection, not only to paying AOL subscribers. AIM grew fastest outside AOL's own walls. MIT Technology Review put its high point at 36 million active users in 2001.
+
+Screen names worked as pseudonyms years before real-name social networks, and away messages were status updates before the phrase existed. By the summer of 2017, MIT Technology Review reported, the service was down to roughly 500,000 unique visitors a month, and the end came in a single announcement.
+
+## October 6, 2017: the ten weeks' notice that ended AIM
+
+Three pressures had worn AIM down. The iPhone shipped in 2007 and texting moved onto handsets; Facebook and MySpace (https://404memoryfound.com/posts/is-myspace-still-around-today.html) then put messaging where people already spent their evenings; and AOL, busy unwinding the Time Warner merger, earned its money from subscriptions rather than from a free client whose biggest gains came from non-customers.
+
+On October 6, 2017, Oath, the Verizon unit that then owned AOL, announced that AIM would close on December 15, 2017. "AIM tapped into new digital technologies and ignited a cultural shift, but the way in which we communicate with each other has profoundly changed," wrote Michael Albers, Oath's vice president of communications product, in the announcement Variety reported that week.
+
+The servers went dark on schedule, taking every buddy list with them. AOL itself carried on (https://404memoryfound.com/posts/does-aol-still-exist-today.html) under new owners, but it never built another messenger. Nine years on, the only AIM windows still opening are the ones hobbyists keep alive, one sign-on at a time.
 
 ## Frequently Asked Questions
 
 ### When did AIM shut down?
 
-AOL Instant Messenger shut down on December 15, 2017, after 20 years of service. Oath, the Verizon division that owned AOL at the time, announced the closure on October 6, 2017, and stored buddy lists and account data were deleted when the servers went off.
+AOL Instant Messenger shut down on December 15, 2017, about ten weeks after Oath, the Verizon unit that then owned AOL, announced the closure on October 6, 2017. Users could save chat logs before the deadline, but buddy lists could not be exported and were deleted with the accounts.
 
-### Can you still use AIM in 2026?
+### Can you still use AIM?
 
-There is no official AOL Instant Messenger service in 2026 and there has not been one since December 2017. Open OSCAR Server, an MIT-licensed project that people host themselves, lets classic AIM clients sign in again with a freshly created account, but it is not run by AOL and nothing brings back a buddy list from 2005.
+AOL Instant Messenger still works through revival servers rather than through AOL. NINA runs a free public network that accepts AIM 1.0 through AIM 8 after a host change, and Open OSCAR Server lets anyone host a private AIM server on Windows, macOS or Linux, where any screen name creates an account by default.
 
-### Who owns AOL now?
+### Can I recover my AIM screen name or chats?
 
-AOL has belonged to the Italian software company Bending Spoons since January 2, 2026, when it completed its purchase of AOL Holdco I LLC from the Apollo-backed Yahoo. AOL ran AOL Instant Messenger until December 15, 2017 and has offered no instant messenger since, so its new owner holds the AIM trademark and no AIM service.
+An AIM screen name, password and buddy list cannot be recovered from AOL, because the accounts were deleted when AIM closed on December 15, 2017. Chats survive only if they were logged on your own computer, usually in a folder named AIM Logs, and on NINA you can register a fresh account under a familiar name.
 
 **Sources:**
+- NINA: How to connect AIM clients: https://nina.chat/connect/aim/
+- Open OSCAR Server: README (GitHub): https://github.com/mk6i/open-oscar-server
+- Open OSCAR Server: AIM client setup guide (GitHub): https://github.com/mk6i/open-oscar-server/blob/main/docs/CLIENT.md
+- Open OSCAR Server: Windows setup guide (GitHub): https://raw.githubusercontent.com/mk6i/open-oscar-server/main/docs/WINDOWS.md
+- Fortune: AOL Instant Messenger Ends Friday (December 2017): https://fortune.com/2017/12/14/aol-instant-messenger-ends-friday/
 - Variety: RIP AIM: AOL Instant Messenger Is Shutting Down December 15 (2017): https://variety.com/2017/digital/news/rip-aim-1202582611/
 - Smithsonian Magazine: In the 25 Years Since Its Launch, AOL Instant Messenger Has Never Been 'Away': https://www.smithsonianmag.com/innovation/in-25-years-since-its-launch-aol-instant-messenger-has-never-been-away-180980086/
 - MIT Technology Review: AOL Instant Messenger Made Social Media What It Is Today (2017): https://medium.com/mit-technology-review/aol-instant-messenger-made-social-media-what-it-is-today-959ed17ab581
+- Forensic Focus forum: AIM logging question (2004): https://www.forensicfocus.com/forums/general/aim-logging-question/
+- Techwalla: How to Look Up Your AIM Chat History: https://www.techwalla.com/articles/how-to-look-up-your-aim-chat-history
+- Chat log formats: AIM, Pidgin and Adium (Jachimo): https://jachimo.github.io/research/chat-log-formats
 - Bending Spoons S.p.A., Form F-1 registration statement (U.S. SEC): https://www.sec.gov/Archives/edgar/data/0002004711/000110465926071170/tm2613674-7_f1.htm
-- Open OSCAR Server: AIM and ICQ compatible server project (GitHub): https://github.com/mk6i/open-oscar-server
 
 ---
 

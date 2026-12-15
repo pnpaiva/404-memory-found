@@ -1,7 +1,7 @@
 {
  "name": "The dead brand index",
  "source": "https://404memoryfound.com/dead-brand-index.html",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): free to reuse with credit and a link to the source page.",
  "count": 208,
  "brands": [
@@ -25,6 +25,13 @@
    "status2026": "Discontinued. Flash Player ended December 31, 2020 and was blocked from January 12, 2021",
    "owner2026": "Adobe, which bought Macromedia for about $3.4 billion in 2005",
    "source": "https://404memoryfound.com/posts/definitive-history-macromedia-flash.html"
+  },
+  {
+   "name": "AIM",
+   "started": "May 1997, by America Online",
+   "status2026": "AOL service shut December 15, 2017; revival servers run the old clients",
+   "owner2026": "AOL brand held by Bending Spoons, deal completed January 2, 2026",
+   "source": "https://404memoryfound.com/posts/what-happened-to-aim-aol-instant-messenger.html"
   },
   {
    "name": "AltaVista",
@@ -60,13 +67,6 @@
    "status2026": "Active: free AOL Mail, news portal and paid plans",
    "owner2026": "Bending Spoons (Milan), since January 2, 2026",
    "source": "https://404memoryfound.com/posts/does-aol-still-exist-today.html"
-  },
-  {
-   "name": "AOL Instant Messenger",
-   "started": "May 1997, by America Online",
-   "status2026": "Shut down. No official service since December 15, 2017",
-   "owner2026": "AOL brand held by Bending Spoons, deal completed January 2, 2026",
-   "source": "https://404memoryfound.com/posts/what-happened-to-aim-aol-instant-messenger.html"
   },
   {
    "name": "AOL Time Warner",
