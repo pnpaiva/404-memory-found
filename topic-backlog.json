@@ -2822,8 +2822,9 @@
         "tiger hitclips price"
       ],
       "format": "quick",
-      "status": "pending",
-      "source": "editor-discovery-2026-11-14"
+      "status": "published",
+      "source": "editor-discovery-2026-11-14",
+      "published_slug": "hitclips-tiger-electronics-value"
     },
     {
       "title": "Are Starting Lineup Figures Worth Anything Now?",
