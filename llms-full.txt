@@ -22007,10 +22007,10 @@ PDAs disappeared because phones absorbed them. Gartner counted about 13 million 
 
 URL: https://404memoryfound.com/posts/how-mapquest-lost-to-google-maps.html
 Author: Theo Lindqvist (404 Memory Found)
-Published: 2026-03-23  Updated: 2026-10-31
+Published: 2026-03-23  Updated: 2026-12-17
 Topics: Software & Apps, Business Blunders
 
-**Summary:** MapQuest still exists in 2026 and is owned by System1, a Los Angeles advertising and consumer internet company that bought it from Verizon in October 2019. The site has run continuously since 1996, and the MapQuest app reached the top of the free charts in the United States and Canada in September 2026 after it refused to rename Lake Ontario. The open question is the owner, not the product: System1 told the SEC in August 2026 that there is substantial doubt about its ability to continue as a going concern.
+**Summary:** MapQuest still exists in 2026 and is owned by System1, a Los Angeles advertising and consumer internet company that bought it from Verizon in October 2019. The site has run continuously since 1996, and the MapQuest app reached the top of the free charts in the United States and Canada in September 2026 after it refused to rename Lake Ontario. The open question is the owner, not the product: System1 told the SEC in August 2026 that there is substantial doubt about its ability to continue as a going concern. December 22, 2026 marks 27 years since AOL announced its $1.1 billion purchase of MapQuest, and System1 moved its shares off the New York Stock Exchange that same month.
 
 **Key facts:**
 - Owner today: System1, which bought it from Verizon in October 2019
@@ -22030,6 +22030,14 @@ The ritual that followed defined the era. You printed the pages, highlighted the
 
 By the time MapQuest.com Inc. was filing as a public company with the Securities and Exchange Commission in 1999, it was the default map of the American internet. No rival had the brand, the traffic or the address data to challenge it.
 
+## How old is MapQuest?
+
+MapQuest is 30 years old, and its sale to AOL turns 27 on December 22, 2026: America Online announced the all stock deal, worth about $1.1 billion, on December 22, 1999, less than four years after mapquest.com went live in February 1996.
+
+Nobody is celebrating the merger, but the thirtieth year has been the brand's busiest in two decades. In the third quarter of 2026 the MapQuest app reached No. 1 on both the App Store and the Google Play store and drew more than 3 million new installs, according to owner System1's results of November 12, 2026.
+
+That surge came while the owner itself was shrinking, which makes the 1999 deal that started MapQuest's run through four corporate owners worth retelling.
+
 ## Why did AOL pay $1.1 billion for a map site?
 
 On December 22, 1999, America Online announced it would buy MapQuest.com Inc. in an all stock deal worth about $1.1 billion, exchanging 0.31558 AOL shares for each MapQuest share. The merger closed the following year.
@@ -22042,19 +22050,13 @@ So MapQuest got maintained instead of reinvented, while a search company in Moun
 
 ## What did Google Maps do that MapQuest could not?
 
-Google Maps launched in 2005 with no marketing campaign to speak of, and it did one thing MapQuest's maps could not. You grabbed the map with the mouse and dragged it, and the map moved, with no page reload. The interface was built around background JavaScript requests, so new tiles loaded while you kept scrolling.
+Google Maps launched in 2005 with no marketing campaign to speak of, and it did one thing MapQuest's maps could not. You grabbed the map with the mouse and dragged it, and it moved with no page reload, because new tiles loaded in the background while you kept scrolling.
 
-Then came the parts MapQuest never answered. Google opened a mapping interface to outside developers, and real estate sites, restaurant finders and travel pages embedded Google maps by the thousand, each one an advertisement for Google's mapping. Street View followed, built on camera cars that drove and photographed the roads themselves.
+Then Google opened a mapping interface to outside developers, and real estate sites and restaurant finders embedded Google maps by the thousand. Street View followed, built on camera cars that photographed the roads themselves. MapQuest licensed its road data from third parties; Google collected its own, then kept collecting.
 
-MapQuest licensed its road data from third parties. Google went out and collected its own, then kept collecting. The gap was not the map on the screen. It was who owned the thing underneath it.
+The crossover came in January 2009. comScore's US figures that month put Google Maps at 42.2 million unique visitors against MapQuest's 41.5 million, the first time Google had led, almost four years after launch.
 
-## When did Google Maps actually pass MapQuest?
-
-January 2009. comScore's US figures that month put Google Maps at 42.2 million unique visitors against MapQuest's 41.5 million, the first time Google had led. The gap was under a million people, and it had taken Google almost four years to close it.
-
-It never reopened, and the reason was the phone rather than the desktop. Directions matter most when you are already out of the house, and by 2009 Google Maps shipped preinstalled on Android phones and was the default mapping app on the iPhone, a position it held until Apple shipped its own maps.
-
-MapQuest had mobile apps too. Being an app you have to hear about, find and download is a different business from being the app that is already on the phone. Standalone GPS units from TomTom and Garmin (https://404memoryfound.com/posts/what-happened-to-standalone-gps-tomtom-garmin-magellan.html) lost the same fight at the same time, for the same reason.
+The gap never reopened, and the reason was the phone. By 2009 Google Maps shipped preinstalled on Android and was the default map on the iPhone, and an app you have to find and download is a different business from the one already on the phone. Standalone GPS units from TomTom and Garmin (https://404memoryfound.com/posts/what-happened-to-standalone-gps-tomtom-garmin-magellan.html) lost the same fight at the same time, which makes MapQuest's survival the surprising part of the story.
 
 ## Is MapQuest still around in 2026?
 
@@ -22073,6 +22075,8 @@ The company is also selling the map rather than the page. In August 2026 MapQues
 That is the real status question, and the filings are blunt about it. In its quarterly report for the period ended June 30, 2026, System1 wrote that "our current cash and cash equivalents and net working capital position raise substantial doubt about our ability to continue as a going concern."
 
 The numbers behind that sentence: $40.5 million of unrestricted cash at the end of June 2026, and negative net working capital of $27.4 million. The company spent the first half of the year restructuring its borrowings, replacing $302.6 million of term loan and revolver debt with a new $150.0 million term loan running to 2031, plus convertible preferred stock and a one time cash payment to its lenders.
+
+The next quarter was worse. On November 12, 2026 System1 reported third quarter revenue of $26.0 million, repeated the going concern warning and announced it would leave the New York Stock Exchange for the over-the-counter OTCQB market, with its last NYSE trading day planned for early December 2026. "Our third quarter was challenging, as Google's AI overviews continued to siphon traffic from publishers," chief executive Michael Blend said in the results release.
 
 None of that touches whether mapquest.com answers a query tomorrow morning. It does mean the brand has a fair chance of changing hands again, as it has four times already: GeoSystems, AOL, Verizon, System1. A thirty year old mapping site that just topped the app charts is an asset somebody would buy.
 
@@ -22099,6 +22103,8 @@ Google Maps passed MapQuest in January 2009, when comScore measured 42.2 million
 - System1 investor relations: MapQuest opens its mapping platform to AI agents (August 5, 2026): https://ir.system1.com/news/news-details/2026/MapQuest-Opens-Its-Mapping-Platform-to-AI-Agents-with-a-New-Model-Context-Protocol-MCP-Server-Plus-1-Billion-Free-Transactions-to-Celebrate/default.aspx
 - U.S. Securities and Exchange Commission: System1, Inc., Form 10-Q for the quarter ended June 30, 2026: https://www.sec.gov/Archives/edgar/data/0001805833/000180583326000050/sst-20260630.htm
 - Wikipedia: MapQuest: https://en.wikipedia.org/wiki/MapQuest
+- U.S. Securities and Exchange Commission: System1 announces third quarter 2026 financial results (November 12, 2026): https://www.sec.gov/Archives/edgar/data/0001805833/000180583326000059/q32026-ex991pressreleaseea.htm
+- U.S. Securities and Exchange Commission: System1 announces intention to voluntarily delist from the NYSE (November 12, 2026): https://www.sec.gov/Archives/edgar/data/0001805833/000180583326000059/q32026-ex992pressreleaseno.htm
 
 ---
 
